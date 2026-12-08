@@ -1,0 +1,1171 @@
+Subject:
+ Gupshup: three decisions to defend margin and build independent AI execution
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8045458138920498763=="
+
+--===============8045458138920498763==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Gupshup: three decisions to defend margin and build independent AI execution
+
+Protect margin; prove the AI transition
+
+Bottom line: Meta now sells intelligence and charges for service traffic afte=
+r its free allowance; Sierra=E2=80=99s $30B valuation and Salesforce=E2=80=99=
+s consolidation raise the bar. Gupshup must protect its rails while proving d=
+ifferentiated, profitable enterprise AI. [1,2,3,4,5]
+
+Three things to act on
+1. Complete INR migration by Dec 31 (CFO/Ops). Reconcile eligible India-bille=
+d accounts and service/utility charges; reprice at renewal. Model absorbed co=
+st and churn before signing new deals. [1,6,7]
+2. Choose independent orchestration by Jan 31 (CEO/CPO). Use Meta Business Ag=
+ent where appropriate, but retain portable context, model choice, tools and c=
+ross-channel handoff. Pilot hybrid platform + consumption + verified outcome =
+pricing. [8,9,10,11,12,13]
+3. Reconcile AI economics before Q1 board (CFO/CEO). Management reports ~$350=
+M global revenue and ~25% AI-related share; isolate true recurring AI softwar=
+e, gross profit and retention. Do not sell an unsubstantiated ARR multiple. [=
+8,14]
+
+Competitor & funding watchlist
+Meta | $2/M tokens; Oct service pricing [1,9,5] =E2=80=94 Connector expansion=
+ or partner economics change =E2=86=92 refresh build/partner boundaries.
+Sierra | $1.75B raised at $30B (Nov 23) [2,15] =E2=80=94 Regional hiring, voi=
+ce or partner wins =E2=86=92 benchmark workflow reliability.
+Salesforce | Fin closed; Braze/Cresta pending [3,4] =E2=80=94 Bundled CRM, en=
+gagement and voice =E2=86=92 defend neutral integration.
+ElevenLabs / Retell | $22B tender / $100M run rate [16,17] =E2=80=94 Voice pr=
+ice cuts or local-language performance =E2=86=92 test landed cost.
+Twilio / Infobip | +16% organic Q3 / +571% holiday RCS traffic (Infobip netwo=
+rk) [18,19] =E2=80=94 Channel bundles =E2=86=92 accelerate RCS fallback and c=
+ost reporting.
+
+Key geographies & markets
+India: Defend enterprise; audit INR accounts; sell RCS, consent and multiling=
+ual voice. [1,6,20]
+Brazil / Mexico: Partner first; use Reserva as a reference and qualify Mexico=
+ separately. [21,22]
+Indonesia / Philippines: Pilot Indonesia via partners; Tonik makes Philippine=
+s fintech a credible test. [23,22]
+Gulf: Retail/travel/telco; avoid restricted UAE bank WhatsApp use pending loc=
+al legal review. [22,24]
+US / Europe / Africa: Selective RCS and agent-infrastructure pilots; no broad=
+ greenfield investment without pipeline evidence. [22,25]
+Recommendations are analyst judgments; proposed deadlines are not company com=
+mitments.
+
+Works Cited
+Evidence cutoff: December 8, 2026. Only sources cited in this email are liste=
+d; numbering is local to this version. No new live verification was performed=
+ for this edition.
+
+Platform policy & channel economics
+[1] Gupshup support | Oct 2026 service billing (https://support.gupshup.io/hc=
+/en-us/articles/62362400519705-WhatsApp-Service-Messages-Pricing-w-e-f-01-Oct=
+-2026) =E2=80=94 Primary vendor documentation; free service allowance, no fre=
+e utility category, waivers.
+[5] TechCrunch | Meta Business Agent global launch (https://techcrunch.com/20=
+26/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/) =E2=
+=80=94 Secondary launch coverage; reports $2 per million tokens.
+[6] Meta pricing updates / billing deadline (https://developers.facebook.com/=
+docs/whatsapp/pricing/updates-to-pricing) =E2=80=94 Original cited primary pa=
+ge inaccessible on refresh; eligibility and Dec 31 deadline corroborated by c=
+urrent provider documentation.
+[7] India rates and deadline corroboration (https://www.manysetter.com/guides=
+/whatsapp-api-pricing/india) =E2=80=A2 QTC India rate corroboration (https://=
+qtcinfotech.com/whatsapp-business-api-pricing-india/) =E2=80=94 Secondary pro=
+vider guide; use alongside Gupshup historical rate cards; =E2=82=B90.115 Indi=
+a service list rate also corroborated by QTC.
+[9] Meta Business Agent changelog | Dec 2 (https://developers.facebook.com/do=
+cumentation/meta-business-agent/changelog/) =E2=80=94 Primary docs; enterpris=
+e connectors and partner attribution, not commercial terms.
+
+Gupshup financials & valuation
+[8] Inc42 | Sep 23 2026 CEO interview (https://inc42.com/features/gupshup-ai-=
+rebuild-can-it-stay-ahead-of-the-platforms-it-runs-on/) =E2=80=94 Management =
+claims: $350M, profitability, 25% body / 25=E2=80=9330% summary, voice scale =
+and model selection. India FY25 financial figures reported.
+[14] Entrackr | Apr 2 2026 Fidelity mark (https://entrackr.com/news/fidelity-=
+slashes-gupshups-valuation-further-to-300-mn-11448042) =E2=80=94 Secondary re=
+porting of implied $280=E2=80=93300M; not transaction price.
+
+AI products, architecture & monetization
+[10] Gupshup pricing and voice platform (https://www.gupshup.ai/pricing) =E2=
+=80=A2 Voice product (https://www.gupshup.ai/voice-ai-agents) =E2=80=94 Publi=
+shed pay-as-you-go =E2=82=B91 AI message after 1,000; Superagent early access=
+. Product marketing, not negotiated rates.
+[11] Fin outcome pricing policy (https://fin.ai/help/en/articles/13975800-fin=
+-pricing-outcomes) =E2=80=94 Primary product documentation; $0.99 outcomes in=
+clude qualifying resolution or procedural handoff.
+[12] Gupshup | Agent developer documentation (https://console-docs.gupshup.io=
+/docs/introducing-ai-agents) =E2=80=A2 Tools (https://console-docs.gupshup.io=
+/docs/tools-beta) =E2=80=A2 Guardrails (https://console-docs.gupshup.io/docs/=
+ai-agent-guardrails) =E2=80=94 Primary docs; restricted developer-mode access=
+ noted.
+[13] Gupshup | Superagent and Superclaw launch (https://www.prnewswire.com/in=
+/news-releases/gupshup-launches-superagent-the-autonomous-ai-agent-for-custom=
+er-conversations-at-scale-302742115.html) =E2=80=94 Issuer release Apr 15 202=
+6; announced capabilities not observed performance.
+
+Competitor funding, M&A & performance
+[2] Sierra | Nov 23 2026 Series F (https://sierra.ai/blog/series-f-30b) =E2=
+=80=94 Primary issuer confirmation of $1.75B at $30B.
+[3] Salesforce | Fin acquisition announcement (https://investor.salesforce.co=
+m/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Fin=
+/default.aspx) =E2=80=A2 Fin completion Sep 10 (https://investor.salesforce.c=
+om/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.asp=
+x) =E2=80=94 Primary announced ~$3.6B consideration; closed Sep 10.
+[4] Salesforce | Oct 31 2026 10-Q (https://www.sec.gov/Archives/edgar/data/11=
+08524/000110852426000260/crm-20261031.htm) =E2=80=A2 Braze announcement Oct 2=
+0 (https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-De=
+finitive-Agreement-to-Acquire-Braze/default.aspx) =E2=80=94 Primary filing: B=
+raze ~$5.7B EV ($6B equity); Cresta ~$2.7B cash; both pending. Oct 20 announc=
+ement precise $5.66B EV.
+[15] TechCrunch | Nov 23 Sierra financing (https://techcrunch.com/2026/11/23/=
+sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-take=
+s-off/) =E2=80=94 Independent financing coverage; $400M run-rate revenue repo=
+rted.
+[16] ElevenLabs | Sep 30 2026 employee tender (https://elevenlabs.io/blog/ten=
+der-22bn) =E2=80=94 Issuer: $300M tender at $22B, 55% enterprise revenue; not=
+ primary funding.
+[17] Retell | Nov 12 2026 run rate (https://www.retellai.com/blog/retell-100m=
+-revenue-run-rate) =E2=80=94 Company-reported $100M annualized run rate, not =
+audited ARR; funding conflict in the original brief remains.
+[18] Twilio | Q3 2026 results and 10-Q (https://investors.twilio.com/node/150=
+81/ixbrl-viewer) =E2=80=A2 Twilio Q3 release (https://investors.twilio.com/ne=
+ws-releases/news-release-details/twilio-announces-third-quarter-2026-results)=
+ =E2=80=94 Primary filing: incremental A2P revenue $53.1M.
+
+Market adoption, RCS & regulation
+[19] Infobip | Dec 3 2026 Cyber Weekend (https://www.infobip.com/news/infobip=
+-processes-8-83-billion-cyber-weekend-messaging-interactions) =E2=80=94 Vendo=
+r network traffic: 8.83B, +18.9%; RCS +571% vs 2025 holiday period.
+[20] Infobip | Aug 18 India RCS (https://www.infobip.com/news/indias-rcs-adop=
+tion-surges-108-percent) =E2=80=94 Vendor network H1 growth; not total market=
+ share.
+[22] Infobip | 2026 messaging country overview (https://www.infobip.com/blog/=
+most-popular-messaging-apps-by-country) =E2=80=A2 Regional snapshot (https://=
+www.infobip.com/messaging-trends-report/regional-snapshot) =E2=80=A2 Mexico e=
+stimate (https://www.infobip.com/blog/whatsapp-statistics) =E2=80=94 Vendor e=
+stimates and mixed source methodology; not enterprise AI TAM.
+[24] Khaleej Times | UAE WhatsApp restrictions (https://www.khaleejtimes.com/=
+uae/whatsapp-in-uae-private-chats-not-exempt-from-laws-5-things-to-know) =E2=
+=80=94 Inherited restriction report; not refreshed in V2. Confirm local scope=
+ with counsel.
+[25] Gupshup | Dotgo acquisition Sep 2021 (https://www.gupshup.ai/resources/p=
+ress-releases/gupshup-acquires-leading-rcs-platform-dotgo/) =E2=80=94 Primary=
+ acquisition disclosure, not proof of current integration or Africa revenue.
+
+Customer evidence & vertical use cases
+[21] Gupshup | Reserva case study (https://www.gupshup.ai/resources/case-stud=
+ies/reserva/) =E2=80=94 Historical vendor-reported 7=C3=97 marketing ROI; sep=
+arate GenAI sales assistant.
+[23] Gupshup | Tonik case study (https://www.gupshup.ai/resources/case-studie=
+s/tonik-bank-transforms-banking-experience-with-gen-ai-chatbot-automating-res=
+olution-of-75-of-customer-queries/) =E2=80=94 Vendor-reported 4.3=C3=97 produ=
+ctivity / 75% automated queries; mobile app deployment in Philippines.
+
+--===============8045458138920498763==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============1582283239170706887=="
+
+--===============1582283239170706887==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+
+<html lang=3D"en"><head><meta charset=3D"utf-8"/><meta content=3D"width=3Ddev=
+ice-width, initial-scale=3D1" name=3D"viewport"/><meta name=3D"x-apple-disabl=
+e-message-reformatting"/><title>Gupshup: three decisions to defend margin and=
+ build independent AI execution</title></head>
+<body style=3D"margin:0;padding:0;background-color:#F5F3FA;-webkit-text-size-=
+adjust:100%;-ms-text-size-adjust:100%;">
+<!-- Subject: Gupshup: three decisions to defend margin and build independent=
+ AI execution -->
+<table bgcolor=3D"#F5F3FA" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"background-color:#F5F3FA;border-collapse:collap=
+se;" width=3D"100%"><tr><td align=3D"center" style=3D"padding:16px 0;">
+<!--[if mso]><table role=3D"presentation" width=3D"640" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0"><tr><td><![endif]-->
+<table bgcolor=3D"#FFFFFF" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"width:100%;max-width:640px;background-color:#FF=
+FFFF;border-collapse:collapse;" width=3D"100%"><tr><td style=3D"padding:0;"><=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" =
+style=3D"border-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D"#5E34F1=
+" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;lin=
+e-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D=
+"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-height:1p=
+x;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D"6" style=
+=3D"background-color:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=
+=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"backgro=
+und-color:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%=
+">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#=
+5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</t=
+d><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;heig=
+ht:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcol=
+or=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font=
+-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34=
+F1" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;l=
+ine-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=
+=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-height=
+:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D"6" styl=
+e=3D"background-color:#5E34F1;height:6px;font-size:1px;line-height:1px;" widt=
+h=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"backgr=
+ound-color:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667=
+%">=C2=A0</td><td bgcolor=3D"#6734E8" height=3D"6" style=3D"background-color:=
+#6734E8;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</=
+td><td bgcolor=3D"#7534DA" height=3D"6" style=3D"background-color:#7534DA;hei=
+ght:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgco=
+lor=3D"#8334CD" height=3D"6" style=3D"background-color:#8334CD;height:6px;fon=
+t-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#913=
+5BF" height=3D"6" style=3D"background-color:#9135BF;height:6px;font-size:1px;=
+line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#9F35B1" height=
+=3D"6" style=3D"background-color:#9F35B1;height:6px;font-size:1px;line-height=
+:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#AD35A3" height=3D"6" styl=
+e=3D"background-color:#AD35A3;height:6px;font-size:1px;line-height:1px;" widt=
+h=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#BB3595" height=3D"6" style=3D"backgr=
+ound-color:#BB3595;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667=
+%">=C2=A0</td><td bgcolor=3D"#C7368C" height=3D"6" style=3D"background-color:=
+#C7368C;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</=
+td><td bgcolor=3D"#D23684" height=3D"6" style=3D"background-color:#D23684;hei=
+ght:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgco=
+lor=3D"#DE377C" height=3D"6" style=3D"background-color:#DE377C;height:6px;fon=
+t-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#E93=
+874" height=3D"6" style=3D"background-color:#E93874;height:6px;font-size:1px;=
+line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#F4386C" height=
+=3D"6" style=3D"background-color:#F4386C;height:6px;font-size:1px;line-height=
+:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#FF3964" height=3D"6" styl=
+e=3D"background-color:#FF3964;height:6px;font-size:1px;line-height:1px;" widt=
+h=3D"4.1667%">=C2=A0</td></tr></table></td></tr><tr><td style=3D"padding:22px=
+ 28px 15px;font-family:Arial, Helvetica, sans-serif;font-size:15px;line-heigh=
+t:23px;color:#201B2D;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" role=3D"presentation" width=3D"100%"><tr><td style=3D"font-family:Arial, He=
+lvetica, sans-serif;font-weight:bold;font-size:25px;line-height:28px;color:#2=
+01B2D;"><a href=3D"https://www.gupshup.ai/" style=3D"color:#201B2D;text-decor=
+ation:none;"><img alt=3D"Gupshup.ai" height=3D"37" src=3D"cid:gupshup-logo" s=
+tyle=3D"display:block;width:164px;height:37px;border:0;outline:none;text-deco=
+ration:none;" width=3D"164"/></a></td><td align=3D"right" style=3D"font-famil=
+y:Arial, Helvetica, sans-serif;font-size:11px;line-height:16px;color:#625C70;=
+">DEC 8, 2026</td></tr></table></td></tr>
+<tr><td style=3D"padding:4px 28px 20px;font-family:Arial, Helvetica, sans-ser=
+if;font-size:15px;line-height:23px;color:#201B2D;"><p style=3D"font-size:11px=
+;line-height:16px;font-weight:bold;color:#5E34F1;letter-spacing:1px;margin:0 =
+0 7px;">EXECUTIVE COMPETITIVE BRIEF</p><h1 style=3D"font-family:Arial, Helvet=
+ica, sans-serif;font-size:27px;line-height:32px;margin:0;color:#201B2D;font-w=
+eight:bold;">Protect margin; prove the AI transition</h1></td></tr>
+<tr><td style=3D"padding:0 28px;font-family:Arial, Helvetica, sans-serif;font=
+-size:15px;line-height:23px;color:#201B2D;"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:colla=
+pse;" width=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=3D"background-color:#5=
+E34F1;width:4px;font-size:1px;" width=3D"4">=C2=A0</td><td bgcolor=3D"#F6F3FF=
+" style=3D"padding:13px 15px;font-family:Arial, Helvetica, sans-serif;font-si=
+ze:15px;line-height:23px;color:#201B2D;background-color:#F6F3FF;"><strong>Bot=
+tom line: </strong>Meta now sells intelligence and charges for service traffi=
+c after its free allowance; Sierra=E2=80=99s $30B valuation and Salesforce=E2=
+=80=99s consolidation raise the bar. Gupshup must protect its rails while pro=
+ving differentiated, profitable enterprise AI.<sup style=3D"font-size:10px;li=
+ne-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"=
+https://support.gupshup.io/hc/en-us/articles/62362400519705-WhatsApp-Service-=
+Messages-Pricing-w-e-f-01-Oct-2026" rel=3D"noopener noreferrer" style=3D"colo=
+r:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" titl=
+e=3D"Gupshup support | Oct 2026 service billing">1</a>,<a href=3D"https://sie=
+rra.ai/blog/series-f-30b" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;=
+text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Sierr=
+a | Nov 23 2026 Series F">2</a>,<a href=3D"https://investor.salesforce.com/ne=
+ws/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Fin/def=
+ault.aspx" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration=
+:underline;font-weight:bold;" target=3D"_blank" title=3D"Salesforce | Fin acq=
+uisition announcement">3</a>,<a href=3D"https://www.sec.gov/Archives/edgar/da=
+ta/1108524/000110852426000260/crm-20261031.htm" rel=3D"noopener noreferrer" s=
+tyle=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"=
+_blank" title=3D"Salesforce | Oct 31 2026 10-Q">4</a>,<a href=3D"https://tech=
+crunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-g=
+lobally/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:=
+underline;font-weight:bold;" target=3D"_blank" title=3D"TechCrunch | Meta Bus=
+iness Agent global launch">5</a></sup></td></tr></table></td></tr>
+<tr><td style=3D"padding:23px 28px 9px;font-family:Arial, Helvetica, sans-ser=
+if;font-size:15px;line-height:23px;color:#201B2D;"><h2 style=3D"font-family:A=
+rial, Helvetica, sans-serif;font-size:17px;line-height:23px;color:#5E34F1;mar=
+gin:0;font-weight:bold;">Three things to act on</h2></td></tr>
+<tr><td style=3D"padding:0 28px;font-family:Arial, Helvetica, sans-serif;font=
+-size:15px;line-height:23px;color:#201B2D;"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:colla=
+pse;border-bottom:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"width:3=
+2px;padding:9px 6px 9px 0;color:#5E34F1;font-family:Arial, Helvetica, sans-se=
+rif;font-size:15px;font-weight:bold;line-height:23px;" valign=3D"top" width=
+=3D"32">01</td><td style=3D"padding:9px 0;font-family:Arial, Helvetica, sans-=
+serif;font-size:15px;line-height:23px;color:#201B2D;" valign=3D"top">Complete=
+ INR migration by Dec 31 (CFO/Ops). Reconcile eligible India-billed accounts =
+and service/utility charges; reprice at renewal. Model absorbed cost and chur=
+n before signing new deals.<sup style=3D"font-size:10px;line-height:0;vertica=
+l-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https://support.gup=
+shup.io/hc/en-us/articles/62362400519705-WhatsApp-Service-Messages-Pricing-w-=
+e-f-01-Oct-2026" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-deco=
+ration:underline;font-weight:bold;" target=3D"_blank" title=3D"Gupshup suppor=
+t | Oct 2026 service billing">1</a>,<a href=3D"https://developers.facebook.co=
+m/docs/whatsapp/pricing/updates-to-pricing" rel=3D"noopener noreferrer" style=
+=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_bla=
+nk" title=3D"Meta pricing updates / billing deadline">6</a>,<a href=3D"https:=
+//www.manysetter.com/guides/whatsapp-api-pricing/india" rel=3D"noopener noref=
+errer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" ta=
+rget=3D"_blank" title=3D"India rates and deadline corroboration">7</a></sup><=
+/td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;font-family:Arial, Helvetica, sans-serif;font=
+-size:15px;line-height:23px;color:#201B2D;"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:colla=
+pse;border-bottom:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"width:3=
+2px;padding:9px 6px 9px 0;color:#5E34F1;font-family:Arial, Helvetica, sans-se=
+rif;font-size:15px;font-weight:bold;line-height:23px;" valign=3D"top" width=
+=3D"32">02</td><td style=3D"padding:9px 0;font-family:Arial, Helvetica, sans-=
+serif;font-size:15px;line-height:23px;color:#201B2D;" valign=3D"top">Choose i=
+ndependent orchestration by Jan 31 (CEO/CPO). Use Meta Business Agent where a=
+ppropriate, but retain portable context, model choice, tools and cross-channe=
+l handoff. Pilot hybrid platform + consumption + verified outcome pricing.<su=
+p style=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;fo=
+nt-weight:bold;"><a href=3D"https://inc42.com/features/gupshup-ai-rebuild-can=
+-it-stay-ahead-of-the-platforms-it-runs-on/" rel=3D"noopener noreferrer" styl=
+e=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_bl=
+ank" title=3D"Inc42 | Sep 23 2026 CEO interview">8</a>,<a href=3D"https://dev=
+elopers.facebook.com/documentation/meta-business-agent/changelog/" rel=3D"noo=
+pener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weigh=
+t:bold;" target=3D"_blank" title=3D"Meta Business Agent changelog | Dec 2">9<=
+/a>,<a href=3D"https://www.gupshup.ai/pricing" rel=3D"noopener noreferrer" st=
+yle=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_=
+blank" title=3D"Gupshup pricing and voice platform">10</a>,<a href=3D"https:/=
+/fin.ai/help/en/articles/13975800-fin-pricing-outcomes" rel=3D"noopener noref=
+errer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" ta=
+rget=3D"_blank" title=3D"Fin outcome pricing policy">11</a>,<a href=3D"https:=
+//console-docs.gupshup.io/docs/introducing-ai-agents" rel=3D"noopener norefer=
+rer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" targ=
+et=3D"_blank" title=3D"Gupshup | Agent developer documentation">12</a>,<a hre=
+f=3D"https://www.prnewswire.com/in/news-releases/gupshup-launches-superagent-=
+the-autonomous-ai-agent-for-customer-conversations-at-scale-302742115.html" r=
+el=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;f=
+ont-weight:bold;" target=3D"_blank" title=3D"Gupshup | Superagent and Supercl=
+aw launch">13</a></sup></td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;font-family:Arial, Helvetica, sans-serif;font=
+-size:15px;line-height:23px;color:#201B2D;"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:colla=
+pse;border-bottom:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"width:3=
+2px;padding:9px 6px 9px 0;color:#5E34F1;font-family:Arial, Helvetica, sans-se=
+rif;font-size:15px;font-weight:bold;line-height:23px;" valign=3D"top" width=
+=3D"32">03</td><td style=3D"padding:9px 0;font-family:Arial, Helvetica, sans-=
+serif;font-size:15px;line-height:23px;color:#201B2D;" valign=3D"top">Reconcil=
+e AI economics before Q1 board (CFO/CEO). Management reports ~$350M global re=
+venue and ~25% AI-related share; isolate true recurring AI software, gross pr=
+ofit and retention. Do not sell an unsubstantiated ARR multiple.<sup style=3D=
+"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:=
+bold;"><a href=3D"https://inc42.com/features/gupshup-ai-rebuild-can-it-stay-a=
+head-of-the-platforms-it-runs-on/" rel=3D"noopener noreferrer" style=3D"color=
+:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=
+=3D"Inc42 | Sep 23 2026 CEO interview">8</a>,<a href=3D"https://entrackr.com/=
+news/fidelity-slashes-gupshups-valuation-further-to-300-mn-11448042" rel=3D"n=
+oopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-wei=
+ght:bold;" target=3D"_blank" title=3D"Entrackr | Apr 2 2026 Fidelity mark">14=
+</a></sup></td></tr></table></td></tr>
+<tr><td style=3D"padding:23px 28px 9px;font-family:Arial, Helvetica, sans-ser=
+if;font-size:15px;line-height:23px;color:#201B2D;"><h2 style=3D"font-family:A=
+rial, Helvetica, sans-serif;font-size:17px;line-height:23px;color:#5E34F1;mar=
+gin:0;font-weight:bold;">Competitor &amp; funding watchlist</h2></td></tr>
+<tr><td style=3D"padding:10px 28px;background-color:#FFFFFF;font-family:Arial=
+, Helvetica, sans-serif;font-size:15px;line-height:23px;color:#201B2D;"><p st=
+yle=3D"font-weight:bold;font-size:14px;line-height:21px;margin:0 0 3px;"><str=
+ong>Meta | $2/M tokens; Oct service pricing</strong><sup style=3D"font-size:1=
+0px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a hr=
+ef=3D"https://support.gupshup.io/hc/en-us/articles/62362400519705-WhatsApp-Se=
+rvice-Messages-Pricing-w-e-f-01-Oct-2026" rel=3D"noopener noreferrer" style=
+=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_bla=
+nk" title=3D"Gupshup support | Oct 2026 service billing">1</a>,<a href=3D"htt=
+ps://developers.facebook.com/documentation/meta-business-agent/changelog/" re=
+l=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;fo=
+nt-weight:bold;" target=3D"_blank" title=3D"Meta Business Agent changelog | D=
+ec 2">9</a>,<a href=3D"https://techcrunch.com/2026/06/03/metas-ai-agent-for-w=
+hatsapp-business-is-now-available-globally/" rel=3D"noopener noreferrer" styl=
+e=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_bl=
+ank" title=3D"TechCrunch | Meta Business Agent global launch">5</a></sup></p>=
+<p style=3D"font-size:14px;line-height:21px;margin:0;color:#625C70;">=E2=80=
+=94 Connector expansion or partner economics change =E2=86=92 refresh build/p=
+artner boundaries.</p></td></tr>
+<tr><td style=3D"padding:10px 28px;background-color:#FFFFFF;font-family:Arial=
+, Helvetica, sans-serif;font-size:15px;line-height:23px;color:#201B2D;"><p st=
+yle=3D"font-weight:bold;font-size:14px;line-height:21px;margin:0 0 3px;"><str=
+ong>Sierra | $1.75B raised at $30B (Nov 23)</strong><sup style=3D"font-size:1=
+0px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a hr=
+ef=3D"https://sierra.ai/blog/series-f-30b" rel=3D"noopener noreferrer" style=
+=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_bla=
+nk" title=3D"Sierra | Nov 23 2026 Series F">2</a>,<a href=3D"https://techcrun=
+ch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand=
+-for-ai-in-cx-takes-off/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;=
+text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"TechC=
+runch | Nov 23 Sierra financing">15</a></sup></p><p style=3D"font-size:14px;l=
+ine-height:21px;margin:0;color:#625C70;">=E2=80=94 Regional hiring, voice or =
+partner wins =E2=86=92 benchmark workflow reliability.</p></td></tr>
+<tr><td style=3D"padding:10px 28px;background-color:#FFFFFF;font-family:Arial=
+, Helvetica, sans-serif;font-size:15px;line-height:23px;color:#201B2D;"><p st=
+yle=3D"font-weight:bold;font-size:14px;line-height:21px;margin:0 0 3px;"><str=
+ong>Salesforce | Fin closed; Braze/Cresta pending</strong><sup style=3D"font-=
+size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;"=
+><a href=3D"https://investor.salesforce.com/news/news-details/2026/Salesforce=
+-Signs-Definitive-Agreement-to-Acquire-Fin/default.aspx" rel=3D"noopener nore=
+ferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" t=
+arget=3D"_blank" title=3D"Salesforce | Fin acquisition announcement">3</a>,<a=
+ href=3D"https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/c=
+rm-20261031.htm" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-deco=
+ration:underline;font-weight:bold;" target=3D"_blank" title=3D"Salesforce | O=
+ct 31 2026 10-Q">4</a></sup></p><p style=3D"font-size:14px;line-height:21px;m=
+argin:0;color:#625C70;">=E2=80=94 Bundled CRM, engagement and voice =E2=86=92=
+ defend neutral integration.</p></td></tr>
+<tr><td style=3D"padding:10px 28px;background-color:#FAF8FE;font-family:Arial=
+, Helvetica, sans-serif;font-size:15px;line-height:23px;color:#201B2D;"><p st=
+yle=3D"font-weight:bold;font-size:14px;line-height:21px;margin:0 0 3px;"><str=
+ong>ElevenLabs / Retell | $22B tender / $100M run rate</strong><sup style=3D"=
+font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:b=
+old;"><a href=3D"https://elevenlabs.io/blog/tender-22bn" rel=3D"noopener nore=
+ferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" t=
+arget=3D"_blank" title=3D"ElevenLabs | Sep 30 2026 employee tender">16</a>,<a=
+ href=3D"https://www.retellai.com/blog/retell-100m-revenue-run-rate" rel=3D"n=
+oopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-wei=
+ght:bold;" target=3D"_blank" title=3D"Retell | Nov 12 2026 run rate">17</a></=
+sup></p><p style=3D"font-size:14px;line-height:21px;margin:0;color:#625C70;">=
+=E2=80=94 Voice price cuts or local-language performance =E2=86=92 test lande=
+d cost.</p></td></tr>
+<tr><td style=3D"padding:10px 28px;background-color:#FFFFFF;font-family:Arial=
+, Helvetica, sans-serif;font-size:15px;line-height:23px;color:#201B2D;"><p st=
+yle=3D"font-weight:bold;font-size:14px;line-height:21px;margin:0 0 3px;"><str=
+ong>Twilio / Infobip | +16% organic Q3 / +571% holiday RCS traffic (Infobip n=
+etwork)</strong><sup style=3D"font-size:10px;line-height:0;vertical-align:sup=
+er;color:#5E34F1;font-weight:bold;"><a href=3D"https://investors.twilio.com/n=
+ode/15081/ixbrl-viewer" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;te=
+xt-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Twilio =
+| Q3 2026 results and 10-Q">18</a>,<a href=3D"https://www.infobip.com/news/in=
+fobip-processes-8-83-billion-cyber-weekend-messaging-interactions" rel=3D"noo=
+pener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weigh=
+t:bold;" target=3D"_blank" title=3D"Infobip | Dec 3 2026 Cyber Weekend">19</a=
+></sup></p><p style=3D"font-size:14px;line-height:21px;margin:0;color:#625C70=
+;">=E2=80=94 Channel bundles =E2=86=92 accelerate RCS fallback and cost repor=
+ting.</p></td></tr>
+<tr><td style=3D"padding:23px 28px 9px;font-family:Arial, Helvetica, sans-ser=
+if;font-size:15px;line-height:23px;color:#201B2D;"><h2 style=3D"font-family:A=
+rial, Helvetica, sans-serif;font-size:17px;line-height:23px;color:#5E34F1;mar=
+gin:0;font-weight:bold;">Key geographies &amp; markets</h2></td></tr>
+<tr><td style=3D"padding:5px 28px;font-family:Arial, Helvetica, sans-serif;fo=
+nt-size:15px;line-height:23px;color:#201B2D;"><p style=3D"font-size:14px;line=
+-height:22px;margin:0;"><strong>India: </strong>Defend enterprise; audit INR =
+accounts; sell RCS, consent and multilingual voice.<sup style=3D"font-size:10=
+px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a hre=
+f=3D"https://support.gupshup.io/hc/en-us/articles/62362400519705-WhatsApp-Ser=
+vice-Messages-Pricing-w-e-f-01-Oct-2026" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank"=
+ title=3D"Gupshup support | Oct 2026 service billing">1</a>,<a href=3D"https:=
+//developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing" rel=3D"no=
+opener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weig=
+ht:bold;" target=3D"_blank" title=3D"Meta pricing updates / billing deadline"=
+>6</a>,<a href=3D"https://www.infobip.com/news/indias-rcs-adoption-surges-108=
+-percent" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:=
+underline;font-weight:bold;" target=3D"_blank" title=3D"Infobip | Aug 18 Indi=
+a RCS">20</a></sup></p></td></tr>
+<tr><td style=3D"padding:5px 28px;font-family:Arial, Helvetica, sans-serif;fo=
+nt-size:15px;line-height:23px;color:#201B2D;"><p style=3D"font-size:14px;line=
+-height:22px;margin:0;"><strong>Brazil / Mexico: </strong>Partner first; use =
+Reserva as a reference and qualify Mexico separately.<sup style=3D"font-size:=
+10px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a h=
+ref=3D"https://www.gupshup.ai/resources/case-studies/reserva/" rel=3D"noopene=
+r noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bo=
+ld;" target=3D"_blank" title=3D"Gupshup | Reserva case study">21</a>,<a href=
+=3D"https://www.infobip.com/blog/most-popular-messaging-apps-by-country" rel=
+=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;fon=
+t-weight:bold;" target=3D"_blank" title=3D"Infobip | 2026 messaging country o=
+verview">22</a></sup></p></td></tr>
+<tr><td style=3D"padding:5px 28px;font-family:Arial, Helvetica, sans-serif;fo=
+nt-size:15px;line-height:23px;color:#201B2D;"><p style=3D"font-size:14px;line=
+-height:22px;margin:0;"><strong>Indonesia / Philippines: </strong>Pilot Indon=
+esia via partners; Tonik makes Philippines fintech a credible test.<sup style=
+=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-weig=
+ht:bold;"><a href=3D"https://www.gupshup.ai/resources/case-studies/tonik-bank=
+-transforms-banking-experience-with-gen-ai-chatbot-automating-resolution-of-7=
+5-of-customer-queries/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;te=
+xt-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Gupshup=
+ | Tonik case study">23</a>,<a href=3D"https://www.infobip.com/blog/most-popu=
+lar-messaging-apps-by-country" rel=3D"noopener noreferrer" style=3D"color:#5E=
+34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"=
+Infobip | 2026 messaging country overview">22</a></sup></p></td></tr>
+<tr><td style=3D"padding:5px 28px;font-family:Arial, Helvetica, sans-serif;fo=
+nt-size:15px;line-height:23px;color:#201B2D;"><p style=3D"font-size:14px;line=
+-height:22px;margin:0;"><strong>Gulf: </strong>Retail/travel/telco; avoid res=
+tricted UAE bank WhatsApp use pending local legal review.<sup style=3D"font-s=
+ize:10px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;">=
+<a href=3D"https://www.infobip.com/blog/most-popular-messaging-apps-by-countr=
+y" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underli=
+ne;font-weight:bold;" target=3D"_blank" title=3D"Infobip | 2026 messaging cou=
+ntry overview">22</a>,<a href=3D"https://www.khaleejtimes.com/uae/whatsapp-in=
+-uae-private-chats-not-exempt-from-laws-5-things-to-know" rel=3D"noopener nor=
+eferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" =
+target=3D"_blank" title=3D"Khaleej Times | UAE WhatsApp restrictions">24</a><=
+/sup></p></td></tr>
+<tr><td style=3D"padding:5px 28px;font-family:Arial, Helvetica, sans-serif;fo=
+nt-size:15px;line-height:23px;color:#201B2D;"><p style=3D"font-size:14px;line=
+-height:22px;margin:0;"><strong>US / Europe / Africa: </strong>Selective RCS =
+and agent-infrastructure pilots; no broad greenfield investment without pipel=
+ine evidence.<sup style=3D"font-size:10px;line-height:0;vertical-align:super;=
+color:#5E34F1;font-weight:bold;"><a href=3D"https://www.infobip.com/blog/most=
+-popular-messaging-apps-by-country" rel=3D"noopener noreferrer" style=3D"colo=
+r:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" titl=
+e=3D"Infobip | 2026 messaging country overview">22</a>,<a href=3D"https://www=
+.gupshup.ai/resources/press-releases/gupshup-acquires-leading-rcs-platform-do=
+tgo/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:unde=
+rline;font-weight:bold;" target=3D"_blank" title=3D"Gupshup | Dotgo acquisiti=
+on Sep 2021">25</a></sup></p></td></tr>
+<tr><td style=3D"padding:16px 28px 20px;font-family:Arial, Helvetica, sans-se=
+rif;font-size:15px;line-height:23px;color:#201B2D;"><p style=3D"font-size:11p=
+x;line-height:17px;color:#625C70;margin:0;">Recommendations are analyst judgm=
+ents; proposed deadlines are not company commitments.</p></td></tr>
+<tr><td style=3D"padding:0 28px 12px;font-family:Arial, Helvetica, sans-serif=
+;font-size:15px;line-height:23px;color:#201B2D;"><h2 style=3D"border-top:2px =
+solid #5E34F1;padding-top:17px;margin:0 0 9px;font-family:Arial, Helvetica, s=
+ans-serif;font-size:17px;line-height:23px;color:#5E34F1;">Works Cited</h2><p =
+style=3D"font-size:11px;line-height:17px;color:#625C70;margin:0;">Evidence cu=
+toff: December 8, 2026. Only sources cited in this email are listed; numberin=
+g is local to this version. No new live verification was performed for this e=
+dition.</p><p style=3D"font-size:11px;line-height:17px;color:#625C70;margin:5=
+px 0 0;">Sources grouped by focus area. Superscript numbers open the first li=
+sted source directly; additional supporting links are retained below.</p></td=
+></tr><tr><td style=3D"padding:3px 28px 9px;font-family:Arial, Helvetica, san=
+s-serif;"><h3 style=3D"margin:6px 0 8px;padding:8px 10px;background-color:#F3=
+EFFF;border-left:3px solid #5E34F1;color:#5E34F1;font-size:13px;line-height:1=
+9px;font-family:Arial, Helvetica, sans-serif;">Platform policy &amp; channel =
+economics (5)</h3><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4=
+;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;col=
+or:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-1" name=3D"ref-1" style=3D"c=
+olor:#5E34F1;font-weight:bold;text-decoration:none;">[1]</a> <a href=3D"https=
+://support.gupshup.io/hc/en-us/articles/62362400519705-WhatsApp-Service-Messa=
+ges-Pricing-w-e-f-01-Oct-2026" rel=3D"noopener noreferrer" style=3D"color:#5E=
+34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Gup=
+shup support | Oct 2026 service billing</a> =E2=80=94 Primary vendor document=
+ation; free service allowance, no free utility category, waivers.</div><div s=
+tyle=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helv=
+etica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap=
+:anywhere;"><a id=3D"ref-5" name=3D"ref-5" style=3D"color:#5E34F1;font-weight=
+:bold;text-decoration:none;">[5]</a> <a href=3D"https://techcrunch.com/2026/0=
+6/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/" rel=3D"=
+noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overflo=
+w-wrap:anywhere;" target=3D"_blank">TechCrunch | Meta Business Agent global l=
+aunch</a> =E2=80=94 Secondary launch coverage; reports $2 per million tokens.=
+</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family=
+:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;o=
+verflow-wrap:anywhere;"><a id=3D"ref-6" name=3D"ref-6" style=3D"color:#5E34F1=
+;font-weight:bold;text-decoration:none;">[6]</a> <a href=3D"https://developer=
+s.facebook.com/docs/whatsapp/pricing/updates-to-pricing" rel=3D"noopener nore=
+ferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhe=
+re;" target=3D"_blank">Meta pricing updates / billing deadline</a> =E2=80=94 =
+Original cited primary page inaccessible on refresh; eligibility and Dec 31 d=
+eadline corroborated by current provider documentation.</div><div style=3D"pa=
+dding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, san=
+s-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;=
+"><a id=3D"ref-7" name=3D"ref-7" style=3D"color:#5E34F1;font-weight:bold;text=
+-decoration:none;">[7]</a> <a href=3D"https://www.manysetter.com/guides/whats=
+app-api-pricing/india" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;tex=
+t-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">India rates=
+ and deadline corroboration</a> =E2=80=A2 <a href=3D"https://qtcinfotech.com/=
+whatsapp-business-api-pricing-india/" rel=3D"noopener noreferrer" style=3D"co=
+lor:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_bla=
+nk">QTC India rate corroboration</a> =E2=80=94 Secondary provider guide; use =
+alongside Gupshup historical rate cards; =E2=82=B90.115 India service list ra=
+te also corroborated by QTC.</div><div style=3D"padding:8px 12px;border-top:1=
+px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line=
+-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-9" name=3D"r=
+ef-9" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[9]</a> =
+<a href=3D"https://developers.facebook.com/documentation/meta-business-agent/=
+changelog/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoratio=
+n:underline;overflow-wrap:anywhere;" target=3D"_blank">Meta Business Agent ch=
+angelog | Dec 2</a> =E2=80=94 Primary docs; enterprise connectors and partner=
+ attribution, not commercial terms.</div></td></tr><tr><td style=3D"padding:3=
+px 28px 9px;font-family:Arial, Helvetica, sans-serif;"><h3 style=3D"margin:6p=
+x 0 8px;padding:8px 10px;background-color:#F3EFFF;border-left:3px solid #5E34=
+F1;color:#5E34F1;font-size:13px;line-height:19px;font-family:Arial, Helvetica=
+, sans-serif;">Gupshup financials &amp; valuation (2)</h3><div style=3D"paddi=
+ng:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-s=
+erif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><=
+a id=3D"ref-8" name=3D"ref-8" style=3D"color:#5E34F1;font-weight:bold;text-de=
+coration:none;">[8]</a> <a href=3D"https://inc42.com/features/gupshup-ai-rebu=
+ild-can-it-stay-ahead-of-the-platforms-it-runs-on/" rel=3D"noopener noreferre=
+r" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" =
+target=3D"_blank">Inc42 | Sep 23 2026 CEO interview</a> =E2=80=94 Management =
+claims: $350M, profitability, 25% body / 25=E2=80=9330% summary, voice scale =
+and model selection. India FY25 financial figures reported.</div><div style=
+=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetic=
+a, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:any=
+where;"><a id=3D"ref-14" name=3D"ref-14" style=3D"color:#5E34F1;font-weight:b=
+old;text-decoration:none;">[14]</a> <a href=3D"https://entrackr.com/news/fide=
+lity-slashes-gupshups-valuation-further-to-300-mn-11448042" rel=3D"noopener n=
+oreferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:any=
+where;" target=3D"_blank">Entrackr | Apr 2 2026 Fidelity mark</a> =E2=80=94 S=
+econdary reporting of implied $280=E2=80=93300M; not transaction price.</div>=
+</td></tr><tr><td style=3D"padding:3px 28px 9px;font-family:Arial, Helvetica,=
+ sans-serif;"><h3 style=3D"margin:6px 0 8px;padding:8px 10px;background-color=
+:#F3EFFF;border-left:3px solid #5E34F1;color:#5E34F1;font-size:13px;line-heig=
+ht:19px;font-family:Arial, Helvetica, sans-serif;">AI products, architecture =
+&amp; monetization (4)</h3><div style=3D"padding:8px 12px;border-top:1px soli=
+d #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height=
+:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-10" name=3D"ref-10"=
+ style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[10]</a> <a h=
+ref=3D"https://www.gupshup.ai/pricing" rel=3D"noopener noreferrer" style=3D"c=
+olor:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_bl=
+ank">Gupshup pricing and voice platform</a> =E2=80=A2 <a href=3D"https://www.=
+gupshup.ai/voice-ai-agents" rel=3D"noopener noreferrer" style=3D"color:#5E34F=
+1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Voice =
+product</a> =E2=80=94 Published pay-as-you-go =E2=82=B91 AI message after 1,0=
+00; Superagent early access. Product marketing, not negotiated rates.</div><d=
+iv style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, =
+Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-=
+wrap:anywhere;"><a id=3D"ref-11" name=3D"ref-11" style=3D"color:#5E34F1;font-=
+weight:bold;text-decoration:none;">[11]</a> <a href=3D"https://fin.ai/help/en=
+/articles/13975800-fin-pricing-outcomes" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_=
+blank">Fin outcome pricing policy</a> =E2=80=94 Primary product documentation=
+; $0.99 outcomes include qualifying resolution or procedural handoff.</div><d=
+iv style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, =
+Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-=
+wrap:anywhere;"><a id=3D"ref-12" name=3D"ref-12" style=3D"color:#5E34F1;font-=
+weight:bold;text-decoration:none;">[12]</a> <a href=3D"https://console-docs.g=
+upshup.io/docs/introducing-ai-agents" rel=3D"noopener noreferrer" style=3D"co=
+lor:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_bla=
+nk">Gupshup | Agent developer documentation</a> =E2=80=A2 <a href=3D"https://=
+console-docs.gupshup.io/docs/tools-beta" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_=
+blank">Tools</a> =E2=80=A2 <a href=3D"https://console-docs.gupshup.io/docs/ai=
+-agent-guardrails" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-de=
+coration:underline;overflow-wrap:anywhere;" target=3D"_blank">Guardrails</a> =
+=E2=80=94 Primary docs; restricted developer-mode access noted.</div><div sty=
+le=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvet=
+ica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:a=
+nywhere;"><a id=3D"ref-13" name=3D"ref-13" style=3D"color:#5E34F1;font-weight=
+:bold;text-decoration:none;">[13]</a> <a href=3D"https://www.prnewswire.com/i=
+n/news-releases/gupshup-launches-superagent-the-autonomous-ai-agent-for-custo=
+mer-conversations-at-scale-302742115.html" rel=3D"noopener noreferrer" style=
+=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=
+=3D"_blank">Gupshup | Superagent and Superclaw launch</a> =E2=80=94 Issuer re=
+lease Apr 15 2026; announced capabilities not observed performance.</div></td=
+></tr><tr><td style=3D"padding:3px 28px 9px;font-family:Arial, Helvetica, san=
+s-serif;"><h3 style=3D"margin:6px 0 8px;padding:8px 10px;background-color:#F3=
+EFFF;border-left:3px solid #5E34F1;color:#5E34F1;font-size:13px;line-height:1=
+9px;font-family:Arial, Helvetica, sans-serif;">Competitor funding, M&amp;A &a=
+mp; performance (7)</h3><div style=3D"padding:8px 12px;border-top:1px solid #=
+EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18=
+px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-2" name=3D"ref-2" styl=
+e=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[2]</a> <a href=3D=
+"https://sierra.ai/blog/series-f-30b" rel=3D"noopener noreferrer" style=3D"co=
+lor:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_bla=
+nk">Sierra | Nov 23 2026 Series F</a> =E2=80=94 Primary issuer confirmation o=
+f $1.75B at $30B.</div><div style=3D"padding:8px 12px;border-top:1px solid #E=
+AE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18p=
+x;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-3" name=3D"ref-3" style=
+=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[3]</a> <a href=3D"=
+https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Defin=
+itive-Agreement-to-Acquire-Fin/default.aspx" rel=3D"noopener noreferrer" styl=
+e=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=
+=3D"_blank">Salesforce | Fin acquisition announcement</a> =E2=80=A2 <a href=
+=3D"https://investor.salesforce.com/news/news-details/2026/Salesforce-Complet=
+es-Acquisition-of-Fin/default.aspx" rel=3D"noopener noreferrer" style=3D"colo=
+r:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank=
+">Fin completion Sep 10</a> =E2=80=94 Primary announced ~$3.6B consideration;=
+ closed Sep 10.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE=
+5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;=
+color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-4" name=3D"ref-4" style=
+=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[4]</a> <a href=3D"=
+https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-202610=
+31.htm" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:un=
+derline;overflow-wrap:anywhere;" target=3D"_blank">Salesforce | Oct 31 2026 1=
+0-Q</a> =E2=80=A2 <a href=3D"https://investor.salesforce.com/news/news-detail=
+s/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx" r=
+el=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;o=
+verflow-wrap:anywhere;" target=3D"_blank">Braze announcement Oct 20</a> =E2=
+=80=94 Primary filing: Braze ~$5.7B EV ($6B equity); Cresta ~$2.7B cash; both=
+ pending. Oct 20 announcement precise $5.66B EV.</div><div style=3D"padding:8=
+px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif=
+;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=
+=3D"ref-15" name=3D"ref-15" style=3D"color:#5E34F1;font-weight:bold;text-deco=
+ration:none;">[15]</a> <a href=3D"https://techcrunch.com/2026/11/23/sierra-do=
+ubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/" r=
+el=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;o=
+verflow-wrap:anywhere;" target=3D"_blank">TechCrunch | Nov 23 Sierra financin=
+g</a> =E2=80=94 Independent financing coverage; $400M run-rate revenue report=
+ed.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-fam=
+ily:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2=
+D;overflow-wrap:anywhere;"><a id=3D"ref-16" name=3D"ref-16" style=3D"color:#5=
+E34F1;font-weight:bold;text-decoration:none;">[16]</a> <a href=3D"https://ele=
+venlabs.io/blog/tender-22bn" rel=3D"noopener noreferrer" style=3D"color:#5E34=
+F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Eleve=
+nLabs | Sep 30 2026 employee tender</a> =E2=80=94 Issuer: $300M tender at $22=
+B, 55% enterprise revenue; not primary funding.</div><div style=3D"padding:8p=
+x 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;=
+font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=
+=3D"ref-17" name=3D"ref-17" style=3D"color:#5E34F1;font-weight:bold;text-deco=
+ration:none;">[17]</a> <a href=3D"https://www.retellai.com/blog/retell-100m-r=
+evenue-run-rate" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-deco=
+ration:underline;overflow-wrap:anywhere;" target=3D"_blank">Retell | Nov 12 2=
+026 run rate</a> =E2=80=94 Company-reported $100M annualized run rate, not au=
+dited ARR; funding conflict in the original brief remains.</div><div style=3D=
+"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, =
+sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhe=
+re;"><a id=3D"ref-18" name=3D"ref-18" style=3D"color:#5E34F1;font-weight:bold=
+;text-decoration:none;">[18]</a> <a href=3D"https://investors.twilio.com/node=
+/15081/ixbrl-viewer" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-=
+decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Twilio | Q3 2=
+026 results and 10-Q</a> =E2=80=A2 <a href=3D"https://investors.twilio.com/ne=
+ws-releases/news-release-details/twilio-announces-third-quarter-2026-results"=
+ rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline=
+;overflow-wrap:anywhere;" target=3D"_blank">Twilio Q3 release</a> =E2=80=94 P=
+rimary filing: incremental A2P revenue $53.1M.</div></td></tr><tr><td style=
+=3D"padding:3px 28px 9px;font-family:Arial, Helvetica, sans-serif;"><h3 style=
+=3D"margin:6px 0 8px;padding:8px 10px;background-color:#F3EFFF;border-left:3p=
+x solid #5E34F1;color:#5E34F1;font-size:13px;line-height:19px;font-family:Ari=
+al, Helvetica, sans-serif;">Market adoption, RCS &amp; regulation (5)</h3><di=
+v style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, H=
+elvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-w=
+rap:anywhere;"><a id=3D"ref-19" name=3D"ref-19" style=3D"color:#5E34F1;font-w=
+eight:bold;text-decoration:none;">[19]</a> <a href=3D"https://www.infobip.com=
+/news/infobip-processes-8-83-billion-cyber-weekend-messaging-interactions" re=
+l=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;ov=
+erflow-wrap:anywhere;" target=3D"_blank">Infobip | Dec 3 2026 Cyber Weekend</=
+a> =E2=80=94 Vendor network traffic: 8.83B, +18.9%; RCS +571% vs 2025 holiday=
+ period.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#=
+201B2D;overflow-wrap:anywhere;"><a id=3D"ref-20" name=3D"ref-20" style=3D"col=
+or:#5E34F1;font-weight:bold;text-decoration:none;">[20]</a> <a href=3D"https:=
+//www.infobip.com/news/indias-rcs-adoption-surges-108-percent" rel=3D"noopene=
+r noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:=
+anywhere;" target=3D"_blank">Infobip | Aug 18 India RCS</a> =E2=80=94 Vendor =
+network H1 growth; not total market share.</div><div style=3D"padding:8px 12p=
+x;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-=
+size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"re=
+f-22" name=3D"ref-22" style=3D"color:#5E34F1;font-weight:bold;text-decoration=
+:none;">[22]</a> <a href=3D"https://www.infobip.com/blog/most-popular-messagi=
+ng-apps-by-country" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-d=
+ecoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Infobip | 2026=
+ messaging country overview</a> =E2=80=A2 <a href=3D"https://www.infobip.com/=
+messaging-trends-report/regional-snapshot" rel=3D"noopener noreferrer" style=
+=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=
+=3D"_blank">Regional snapshot</a> =E2=80=A2 <a href=3D"https://www.infobip.co=
+m/blog/whatsapp-statistics" rel=3D"noopener noreferrer" style=3D"color:#5E34F=
+1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Mexico=
+ estimate</a> =E2=80=94 Vendor estimates and mixed source methodology; not en=
+terprise AI TAM.</div><div style=3D"padding:8px 12px;border-top:1px solid #EA=
+E5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px=
+;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-24" name=3D"ref-24" styl=
+e=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[24]</a> <a href=
+=3D"https://www.khaleejtimes.com/uae/whatsapp-in-uae-private-chats-not-exempt=
+-from-laws-5-things-to-know" rel=3D"noopener noreferrer" style=3D"color:#5E34=
+F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Khale=
+ej Times | UAE WhatsApp restrictions</a> =E2=80=94 Inherited restriction repo=
+rt; not refreshed in V2. Confirm local scope with counsel.</div><div style=3D=
+"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, =
+sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhe=
+re;"><a id=3D"ref-25" name=3D"ref-25" style=3D"color:#5E34F1;font-weight:bold=
+;text-decoration:none;">[25]</a> <a href=3D"https://www.gupshup.ai/resources/=
+press-releases/gupshup-acquires-leading-rcs-platform-dotgo/" rel=3D"noopener =
+noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:an=
+ywhere;" target=3D"_blank">Gupshup | Dotgo acquisition Sep 2021</a> =E2=80=94=
+ Primary acquisition disclosure, not proof of current integration or Africa r=
+evenue.</div></td></tr><tr><td style=3D"padding:3px 28px 9px;font-family:Aria=
+l, Helvetica, sans-serif;"><h3 style=3D"margin:6px 0 8px;padding:8px 10px;bac=
+kground-color:#F3EFFF;border-left:3px solid #5E34F1;color:#5E34F1;font-size:1=
+3px;line-height:19px;font-family:Arial, Helvetica, sans-serif;">Customer evid=
+ence &amp; vertical use cases (2)</h3><div style=3D"padding:8px 12px;border-t=
+op:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;=
+line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-21" name=
+=3D"ref-21" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[2=
+1]</a> <a href=3D"https://www.gupshup.ai/resources/case-studies/reserva/" rel=
+=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;ove=
+rflow-wrap:anywhere;" target=3D"_blank">Gupshup | Reserva case study</a> =E2=
+=80=94 Historical vendor-reported 7=C3=97 marketing ROI; separate GenAI sales=
+ assistant.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;=
+font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;colo=
+r:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-23" name=3D"ref-23" style=3D"=
+color:#5E34F1;font-weight:bold;text-decoration:none;">[23]</a> <a href=3D"htt=
+ps://www.gupshup.ai/resources/case-studies/tonik-bank-transforms-banking-expe=
+rience-with-gen-ai-chatbot-automating-resolution-of-75-of-customer-queries/" =
+rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;=
+overflow-wrap:anywhere;" target=3D"_blank">Gupshup | Tonik case study</a> =E2=
+=80=94 Vendor-reported 4.3=C3=97 productivity / 75% automated queries; mobile=
+ app deployment in Philippines.</div></td></tr>
+<tr><td style=3D"padding:18px 28px 25px;font-family:Arial, Helvetica, sans-se=
+rif;font-size:15px;line-height:23px;color:#201B2D;"><p style=3D"font-size:11p=
+x;line-height:17px;color:#625C70;margin:0;">Research snapshot =C2=B7 December=
+ 8, 2026</p></td></tr>
+<tr><td style=3D"padding:0;"><table border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=3D"10=
+0%"><tr><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F=
+1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td=
+ bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D=
+"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" h=
+eight=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D"6"=
+ style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"b=
+ackground-color:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-c=
+olor:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=
+=A0</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F=
+1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td=
+ bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D=
+"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#5E34F1" h=
+eight=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#6734E8" height=3D"6"=
+ style=3D"background-color:#6734E8;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#7534DA" height=3D"6" style=3D"b=
+ackground-color:#7534DA;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">=C2=A0</td><td bgcolor=3D"#8334CD" height=3D"6" style=3D"background-c=
+olor:#8334CD;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=
+=A0</td><td bgcolor=3D"#9135BF" height=3D"6" style=3D"background-color:#9135B=
+F;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td=
+ bgcolor=3D"#9F35B1" height=3D"6" style=3D"background-color:#9F35B1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D=
+"#AD35A3" height=3D"6" style=3D"background-color:#AD35A3;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#BB3595" h=
+eight=3D"6" style=3D"background-color:#BB3595;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#C7368C" height=3D"6"=
+ style=3D"background-color:#C7368C;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">=C2=A0</td><td bgcolor=3D"#D23684" height=3D"6" style=3D"b=
+ackground-color:#D23684;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">=C2=A0</td><td bgcolor=3D"#DE377C" height=3D"6" style=3D"background-c=
+olor:#DE377C;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=
+=A0</td><td bgcolor=3D"#E93874" height=3D"6" style=3D"background-color:#E9387=
+4;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td=
+ bgcolor=3D"#F4386C" height=3D"6" style=3D"background-color:#F4386C;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td><td bgcolor=3D=
+"#FF3964" height=3D"6" style=3D"background-color:#FF3964;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">=C2=A0</td></tr></table></td></tr></=
+table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table></body></html>
+
+--===============1582283239170706887==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="gupshup-logo.png"
+Content-ID: <gupshup-logo>
+MIME-Version: 1.0
+
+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
+RK5CYII=
+
+--===============1582283239170706887==--
+
+--===============8045458138920498763==--

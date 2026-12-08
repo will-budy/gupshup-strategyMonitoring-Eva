@@ -1,0 +1,10 @@
+GUPSHUP EXECUTIVE EMAILS — DEPLOYMENT V5
+Choose ONE email. Content and evidence cutoff unchanged from V3 / revised DOCX.
+
+REVIEW: Open Gupshup_Email_A.html, B.html or C.html in your browser. The updated supplied PNG logo (sparkle mark) is embedded. Each Works Cited focus-area group is closed on initial load and can be opened independently. No JavaScript is required. Click any superscript number to open the first listed external source directly in a new tab. For references with multiple supporting links, the remaining links are available in the relevant group. Citation numbering is unchanged and local to each email, so group order is not numerical.
+
+SEND: Use the corresponding .eml where draft import is supported (original logo is an embedded CID MIME attachment), or use *_Hosted_Logo.html in your email platform. Upload assets/gupshup-logo.png to an approved HTTPS asset host, replace the relative logo path with that public HTTPS URL, then import the HTML. The relative logo path works locally only. The send versions have the same grouped bibliography but display it expanded, because interactive details/summary controls are not reliably supported by Gmail, Outlook and other email clients. All superscripts still link directly to the source. Plain-text alternatives have grouped references with full URLs. Sender and recipient are not set. No email has been sent.
+
+Updated Gupshup logo: the provided PNG screenshot was cropped to remove surrounding white space, preserving its native pixels and proportions. Both the cropped logo and untouched original PNG are included. The previous SVG is removed to prevent accidental reuse. Existing gradient, fluid email tables, inline styling and Outlook width fallback retained. Live inbox test sends remain outstanding; links and research content are carried forward without a new live verification.
+
+VALIDATION: A 25 references / 38 direct superscript links; B 20 / 29; C 26 / 37. All 104 superscripts mapped to their corresponding first source URL. All reference descriptions, supporting URLs and email body text retained.

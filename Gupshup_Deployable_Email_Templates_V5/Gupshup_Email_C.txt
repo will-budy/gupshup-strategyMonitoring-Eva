@@ -1,0 +1,66 @@
+Gupshup: build three repeatable agent products on top of interoperable rails
+
+Win the customer workflow, not the chatbot
+
+Bottom line: Superagent and Superclaw are promising, but platform breadth is not proof of reliability. Existing customer evidence supports vertical tests in service, commerce and finance; measure verified outcomes and repeatable deployment. [1,2,3,4,5]
+
+Three things to act on
+1. Ship a reliability benchmark (CPO/Engineering, Jan 31). Compare Meta-native, Superagent and a third-party stack on the same tasks: tool success, policy compliance, cross-channel state, voice latency, cost and human handoff. Preserve INR migration as a non-negotiable Dec 31 Ops gate. [6,7,8,1,2]
+2. Package three vertical plays (CRO/PMM, Feb 28). Hospitality support/booking, retail conversion and fintech servicing. Use Treebo (60% fewer calls), Reserva (7× marketing ROI) and Tonik (4.3× productivity) as vendor-reported proof points, not causal AI-only results. [3,4,5]
+3. Make hybrid monetization testable (CPO/CFO, Mar 31). ₹1 per AI message after allowance and Fin’s $0.99 per outcome imply different units. Pilot verified resolution/booking pricing plus channel pass-through; instrument gross profit and reopen rates. [9,10]
+
+Competitor & funding watchlist
+Meta | enterprise connectors and partner attribution [8] — If native workflows close the gap, compete on neutral execution and audit.
+Sierra / Decagon | $30B / $4.5B funding valuations (Nov / Jan) [11,12,13] — Benchmark memory, tools and regression tests; track regional launches.
+ElevenLabs / Retell | $22B tender / $100M run rate [14,15] — Compare multilingual speech, handoffs and latency at equal quality.
+Salesforce | Fin closed; Cresta/Braze pending [16,17] — Build CRM-neutral integrations and vertical deployment templates.
+Infobip / Route Mobile / Jio | +571% holiday RCS traffic, Heltar acquisition, local RCS rates [18,19,20] — Test fallback, carrier support and partner-led solutions.
+
+Key geographies & markets
+India: Launch multilingual support and collections pilots; compliance gate. [21,22,23]
+Brazil / Mexico: Portuguese/Spanish commerce; partner and localize payments. [4,24]
+Indonesia / Philippines: Local-language voice in Indonesia; fintech/BPO service in Philippines. [5,24]
+Gulf: Arabic/English hospitality and retail; validate channel restrictions. [24,25]
+US / Europe / Africa: Developer-led RCS/voice and incumbent integrations; no broad expansion yet. [24,26]
+Recommendations are analyst judgments; proposed deadlines are not company commitments.
+
+Works Cited
+Evidence cutoff: December 8, 2026. Only sources cited in this email are listed; numbering is local to this version. No new live verification was performed for this edition.
+
+Platform policy & channel economics
+[6] Gupshup support | Oct 2026 service billing (https://support.gupshup.io/hc/en-us/articles/62362400519705-WhatsApp-Service-Messages-Pricing-w-e-f-01-Oct-2026) — Primary vendor documentation; free service allowance, no free utility category, waivers.
+[7] Meta pricing updates / billing deadline (https://developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing) — Original cited primary page inaccessible on refresh; eligibility and Dec 31 deadline corroborated by current provider documentation.
+[8] Meta Business Agent changelog | Dec 2 (https://developers.facebook.com/documentation/meta-business-agent/changelog/) — Primary docs; enterprise connectors and partner attribution, not commercial terms.
+[20] Inc42 | Jio iPhone RCS rates (https://inc42.com/buzz/jio-introduces-new-rcs-business-messaging-rates-for-iphone-users-in-india/) — Inherited pricing reporting; not refreshed in V2.
+
+AI products, architecture & monetization
+[1] Gupshup | Agent developer documentation (https://console-docs.gupshup.io/docs/introducing-ai-agents) • Tools (https://console-docs.gupshup.io/docs/tools-beta) • Guardrails (https://console-docs.gupshup.io/docs/ai-agent-guardrails) — Primary docs; restricted developer-mode access noted.
+[2] Gupshup | Superagent and Superclaw launch (https://www.prnewswire.com/in/news-releases/gupshup-launches-superagent-the-autonomous-ai-agent-for-customer-conversations-at-scale-302742115.html) — Issuer release Apr 15 2026; announced capabilities not observed performance.
+[9] Gupshup pricing and voice platform (https://www.gupshup.ai/pricing) • Voice product (https://www.gupshup.ai/voice-ai-agents) — Published pay-as-you-go ₹1 AI message after 1,000; Superagent early access. Product marketing, not negotiated rates.
+[10] Fin outcome pricing policy (https://fin.ai/help/en/articles/13975800-fin-pricing-outcomes) — Primary product documentation; $0.99 outcomes include qualifying resolution or procedural handoff.
+[23] Gupshup | acquisition announcements (https://www.gupshup.ai/resources/press-releases/gupshup-acquires-active-ai-the-leading-conversational-ai-platform-for-banks-and-fintech-companies/) • AskSid (https://www.gupshup.ai/resources/press-releases/gupshup-acquires-asksid-the-leading-conversational-ai-platform-for-ecommerce-and-retail-companies/) • OneDirect (https://www.gupshup.ai/resources/press-releases/gupshup-acquires-onedirect-pr/) — Primary Active.Ai.
+[26] Gupshup | Dotgo acquisition Sep 2021 (https://www.gupshup.ai/resources/press-releases/gupshup-acquires-leading-rcs-platform-dotgo/) — Primary acquisition disclosure, not proof of current integration or Africa revenue.
+
+Gupshup financials & strategy
+[21] Inc42 | Sep 23 2026 CEO interview (https://inc42.com/features/gupshup-ai-rebuild-can-it-stay-ahead-of-the-platforms-it-runs-on/) — Management claims: $350M, profitability, 25% body / 25–30% summary, voice scale and model selection. India FY25 financial figures reported.
+
+Competitor funding, M&A & performance
+[11] Sierra | Nov 23 2026 Series F (https://sierra.ai/blog/series-f-30b) — Primary issuer confirmation of $1.75B at $30B.
+[12] TechCrunch | Nov 23 Sierra financing (https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/) — Independent financing coverage; $400M run-rate revenue reported.
+[13] SiliconANGLE | Decagon Series D (https://siliconangle.com/2026/01/28/decagon-ai-raises-250m-4-5b-valuation-scale-ai-concierge) — Inherited funding coverage; not refreshed in V2.
+[14] ElevenLabs | Sep 30 2026 employee tender (https://elevenlabs.io/blog/tender-22bn) — Issuer: $300M tender at $22B, 55% enterprise revenue; not primary funding.
+[15] Retell | Nov 12 2026 run rate (https://www.retellai.com/blog/retell-100m-revenue-run-rate) — Company-reported $100M annualized run rate, not audited ARR; funding conflict in the original brief remains.
+[16] Salesforce | Fin acquisition announcement (https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Fin/default.aspx) • Fin completion Sep 10 (https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx) — Primary announced ~$3.6B consideration; closed Sep 10.
+[17] Salesforce | Oct 31 2026 10-Q (https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm) • Braze announcement Oct 20 (https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx) — Primary filing: Braze ~$5.7B EV ($6B equity); Cresta ~$2.7B cash; both pending. Oct 20 announcement precise $5.66B EV.
+[19] MediaNews4U | Route Mobile / Heltar (https://www.medianews4u.com/?p=2512174) — Inherited acquisition reporting; not refreshed in V2.
+
+Market adoption, RCS & regulation
+[18] Infobip | Dec 3 2026 Cyber Weekend (https://www.infobip.com/news/infobip-processes-8-83-billion-cyber-weekend-messaging-interactions) — Vendor network traffic: 8.83B, +18.9%; RCS +571% vs 2025 holiday period.
+[22] Infobip | Aug 18 India RCS (https://www.infobip.com/news/indias-rcs-adoption-surges-108-percent) — Vendor network H1 growth; not total market share.
+[24] Infobip | 2026 messaging country overview (https://www.infobip.com/blog/most-popular-messaging-apps-by-country) • Regional snapshot (https://www.infobip.com/messaging-trends-report/regional-snapshot) • Mexico estimate (https://www.infobip.com/blog/whatsapp-statistics) — Vendor estimates and mixed source methodology; not enterprise AI TAM.
+[25] Khaleej Times | UAE WhatsApp restrictions (https://www.khaleejtimes.com/uae/whatsapp-in-uae-private-chats-not-exempt-from-laws-5-things-to-know) — Inherited restriction report; not refreshed in V2. Confirm local scope with counsel.
+
+Customer evidence & vertical use cases
+[3] Gupshup | Treebo case study (https://www.gupshup.ai/resources/case-studies/treebo-club/) — Historical vendor-reported 60% call reduction; not necessarily Meta Business Agent or AI-only causal result.
+[4] Gupshup | Reserva case study (https://www.gupshup.ai/resources/case-studies/reserva/) — Historical vendor-reported 7× marketing ROI; separate GenAI sales assistant.
+[5] Gupshup | Tonik case study (https://www.gupshup.ai/resources/case-studies/tonik-bank-transforms-banking-experience-with-gen-ai-chatbot-automating-resolution-of-75-of-customer-queries/) — Vendor-reported 4.3× productivity / 75% automated queries; mobile app deployment in Philippines.
