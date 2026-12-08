@@ -1,0 +1,193 @@
+Subject: Gupshup competitor watchlist: who can take the customer workflow, and what to do about each
+
+COMPETITOR & FUNDING WATCHLIST | Who can take the customer workflow
+DEC 8, 2026
+
+Bottom line: Meta now sells the agent on the channel Gupshup resells; Sierra's $30B round resets the AI-agent bar; Salesforce is bundling CRM, engagement and agents; and CPaaS leaders grow 5-16% organically while Gupshup's India entity revenue fell 5.3% in FY25. Each entry says what it means and what to consider. [1,2,3,4,5,6]
+
+WATCHLIST: SIGNAL, SO WHAT, WHAT TO CONSIDER
+
+01. Meta: channel owner now sells the agent
+   Business Agent is global at $2 per 1M tokens, about $0.04-0.05 a message at 20-25k tokens (illustrative). Since 1 Oct the first 1,000 service messages per number are free and the rest are billable; the 2 Dec changelog adds enterprise connectors and partner attribution. [7,8,9]
+   SO WHAT? Meta is Gupshup's supplier and a competitor for the same enterprise agent budget; its price sets the ceiling for basic automation.
+   CONSIDER: Draw the build/partner line: use Meta's agent where it is enough; keep context, tools, handoff and audit portable.
+   Watch: connector expansion, partner economics, and 1 Jan 2027 USD rate cuts for India and Indonesia. [1]
+
+02. Sierra: sets the AI-agent bar
+   $1.75B Series F at $30B on 23 Nov, six months after $950M at above $15B; run-rate revenue above $400M (reported, unaudited); outcome-based pricing; funding earmarked for Europe and Asia, with no India presence found. [2,10,11,12]
+   SO WHAT? The best-funded direct rival in chat and voice agents. It prices per outcome, so it frames what buyers expect to pay.
+   CONSIDER: Set triggers on India or Southeast Asia hiring, a voice product and partner wins; benchmark workflow reliability before it arrives.
+   Watch: regional hiring, voice launch, partner or vertical wins.
+
+03. Decagon and Parloa: well funded, West-focused
+   Decagon raised $250M at $4.5B in January and runs chat, email and voice on one engine; Parloa raised $350M at $3B in January for the US and Europe. Neither shows an India presence in sources found. Decagon's ARR is unverified: one aggregator cites about $35M, which is low confidence. [13,14,15]
+   SO WHAT? Two more funded agent vendors raise the enterprise bar, but both aim at the US and Europe; India, Southeast Asia and the Gulf are less contested.
+   CONSIDER: Treat them as product-expectation benchmarks; revisit if either opens a Bengaluru or Singapore office.
+   Watch: Decagon's next round (reported, unconfirmed), regional launches.
+
+04. Salesforce: consolidating agents, engagement and CRM
+   Fin (Intercom) bought for about $3.6B, closed 10 Sep; Braze signed 20 Oct at about $5.66B enterprise value and Cresta at about $2.7B, both pending per the 31 Oct 10-Q. Fin charges $0.99 per outcome. [16,17,18,3,19]
+   SO WHAT? Independent agent vendors with channels and voice are getting scarce, and CRM-native bundles will pressure neutral platforms.
+   CONSIDER: Build CRM-neutral integrations and decide, segment by segment, whether Salesforce is a distribution partner or a competitor.
+   Watch: Braze and Cresta closing; bundled pricing; restrictions on third-party integrations.
+
+05. ElevenLabs: the voice leader sells direct
+   $500M Series D at $11B in February (ARR above $330M at end-2025). A $300M employee tender at $22B on 30 Sep is a secondary sale, not new capital. Enterprise is 55% of revenue per the company, and it has a go-to-market team in Bengaluru. [20,21]
+   SO WHAT? It sets the voice-quality benchmark and has an India sales presence, so it can sell agents directly to Gupshup's voice customers.
+   CONSIDER: Test landed cost and language quality against Gupshup voice on matched calls; decide partner or compete.
+   Watch: price cuts, Indic and Arabic language launches, enterprise agent products.
+
+06. Retell and Vapi: per-minute voice builders
+   Retell reports a $100M annualized run rate (12 Nov, company-reported, not audited ARR); Vapi raised $50M at about $500M in May. Both price per minute. Gupshup's voice platform lets customers pick speech and language models; Knowlarity's roughly 500M monthly calls are telephony, not AI calls. [22,23,24,25]
+   SO WHAT? Developer-led voice builders set the per-minute price floor and win fast pilots.
+   CONSIDER: Position Knowlarity as distribution for agents; avoid a per-minute price war.
+   Watch: per-minute price cuts, local-language quality, telephony distribution deals.
+
+07. Twilio: the benchmark for communications economics
+   Q3 revenue $1.56B, up 20% reported and 16% organic; $53.1M of the increase is A2P carrier-fee pass-through. Gartner Leader. [4,26]
+   SO WHAT? The closest developer-first rival on WhatsApp, RCS and conversational AI, growing in the mid-teens organically.
+   CONSIDER: Compare Gupshup's growth on net revenue, not gross billings.
+   Watch: software attach, gross margin, regional RCS and voice bundles.
+
+08. Infobip: profitable scale in Gupshup's markets
+   2025 revenue $2.34B, adjusted EBITDA $200.6M (+42%, about 8.6% of revenue by our arithmetic) and its first net profit; AgentOS with outcome-based pricing; SocketLabs bought in July. Holiday-weekend traffic hit 8.83B interactions (+18.9%) with RCS up 571% from an undisclosed base; H1 India RCS traffic rose 108% on its network. [27,28,29,30]
+   SO WHAT? The most direct overlap in emerging markets and a Gartner Leader, with outcome-priced agents arriving.
+   CONSIDER: Track outcome-priced bundles in India and Southeast Asia.
+   Watch: outcome-priced bundles, regional RCS volume, further acquisitions.
+
+09. Sinch: messaging margins under pressure
+   Q3 net sales SEK 7,085M, up 5% organic; gross margin about 34.6%; adjusted EBITDA margin 13.7%; North America Tier-1 RCS coverage complete; Jonas Dahlberg confirmed CEO on 16 Nov. A Pathwire acquisition appears in one draft watchlist but is unverified. [5,31]
+   SO WHAT? A Gartner Leader growing 5% organically shows how hard pure messaging growth is. Gupshup faces the same pressure.
+   CONSIDER: Do not compete on message volume; compete on workflow value.
+   Watch: North America RCS traffic, margin trend, Pathwire confirmation.
+
+10. Route Mobile, Jio Haptik, Tanla: the India squeeze
+   Route Mobile (Proximus Global) bought Heltar, an AI chatbot and voice company, on 13 Jul and is a new Gartner Leader, though Proximus Global Q3 revenue fell 2.0%. Jio charges for iPhone RCS from 1 Sep, and Jio Haptik sells small-business WhatsApp and voice agents from INR 10,000. Tanla's Q2 FY27 revenue rose 25.3% (search-level), with digital platforms only 7.7%. Gupshup's India entity FY25 revenue fell 5.3% and profit 51.9%. [32,33,26,34,35,36,6]
+   SO WHAT? Gupshup's home market is squeezed from below by Jio's small-business bundle and from the carrier side by roll-ups, and Gartner placement favors rivals.
+   CONSIDER: Sell enterprise multilingual voice, consent tooling and RCS; leave small-business bots to Meta and Jio.
+   Watch: Airtel and Vi RCS pricing, further India roll-ups, Gartner coverage.
+
+11. Yellow.ai, Kore.ai, Cognigy, Ada: platforms folding into suites
+   Yellow.ai agreed a SPAC merger on 3 Aug at about $550M pro forma (about $300M pre-money on $34.8M revenue). NiCE bought Cognigy for $955M and launched speech-to-speech on 12 Nov. Ada is merging with Dialpad (4 Nov) after reporting 12x voice ARR growth. Kore.ai took a strategic investment from AllianceBernstein on 27 Jan. [37,38,39,40]
+   SO WHAT? Standalone conversational platforms are being absorbed into suites or listed, so buyers will have fewer independent options.
+   CONSIDER: Track the SPAC close and Yellow.ai's planned BPO acquisitions in India.
+   Watch: Yellow.ai SPAC close, Dialpad-Ada integration, new suite deals.
+
+12. Bird, Bandwidth, Vonage, Plivo: price floor and possible exits
+   Bird cut headcount from over 1,000 to about 120, raised a $450M debt facility for shareholder liquidity and repositioned around AI agents. Bandwidth's Q3 revenue was $234M (+22%), including about $76M of implied pass-through surcharge. Vonage (Ericsson) is back among Gartner's Leaders. Plivo is reported at $0.0077 per US SMS segment (May 2026; unverified, no source opened). [41,42,26]
+   SO WHAT? Bird shows how a lean, AI-run operation can undercut incumbents. This group sets the SMS price floor and may supply exits.
+   CONSIDER: Do not chase SMS price; watch Bird for a sale or asset sale.
+   Watch: Bird sale or exit, SMS price moves, Ericsson's Vonage decisions.
+
+VALUATION MARKS: KEEP DENOMINATORS SEPARATE
+- Sierra [10]: $30B Series F, Nov 2026 / >$400M run-rate revenue = < 75x
+- ElevenLabs [20]: $11B Series D, Feb 2026 / >$330M ARR, end-2025 = < 33x
+- Salesforce / Fin [16]: ~$3.6B acquisition, Sep 2026 / ~$400M ARR (secondary) = ~ 9x
+- Yellow.ai [37]: ~$300M pre-money in SPAC / $34.8M revenue, FY to Jan 2026 = ~ 8.6x
+- Gupshup [6]: $280-300M Fidelity mark / ~$350M claimed revenue = ~ 0.8-0.86x
+Keep deal type and denominator separate. ElevenLabs' $22B tender is not divided by 2025 ARR. The Gupshup mark is investor-implied, not a financing, and its revenue is a management claim. Multiples are our arithmetic.
+
+TRIGGERS FOR THE NEXT QUARTER
+- 31 Dec 2026: Gupshup India accounts must be on INR billing; non-INR accounts stop delivering from 1 Jan 2027. [1]
+- 1 Jan 2027: Meta's USD rate card lowers India and Indonesia rates; the INR card leaves India unchanged. [1]
+- Q1 2027 (fiscal Q1 FY28 for Cresta): Salesforce closes Braze and Cresta; Cresta close is expected in Salesforce's first fiscal quarter of 2028. [3]
+- Pending: Yellow.ai SPAC close and first trading multiple. [37]
+- Ongoing: Sierra India, Southeast Asia, voice or partner moves; Airtel and Vi RCS charges; Decagon's next round (unconfirmed). [10,34,13]
+
+Recommendations are analyst judgments, not company commitments. Figures are as of 8 Dec 2026; sources marked search-level were not opened in full.
+
+WORKS CITED (evidence cutoff Dec 8, 2026)
+
+Platform policy & channel economics
+[1] Meta | WhatsApp pricing updates - Primary documentation: INR billing deadline (31 Dec 2026), 1 Jan 2027 USD rate changes for India and Indonesia.
+    https://developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing
+[7] TechCrunch | Meta Business Agent global launch - Secondary launch coverage dated 3 Jun 2026; reports $2 per million tokens.
+    https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/
+[8] Gupshup support | Oct 2026 service billing - Primary vendor documentation: first 1,000 service messages per number free; no free utility category; waivers.
+    https://support.gupshup.io/hc/en-us/articles/62362400519705-WhatsApp-Service-Messages-Pricing-w-e-f-01-Oct-2026
+[9] Meta Business Agent changelog | Dec 2 - Primary documentation: enterprise connectors and partner attribution; not commercial terms.
+    https://developers.facebook.com/documentation/meta-business-agent/changelog/
+
+AI-agent leaders & consolidation
+[2] Sierra | Series F announcement - Primary issuer: $1.75B at $30B, 23 Nov 2026.
+    https://sierra.ai/blog/series-f-30b
+[3] Salesforce | 31 Oct 2026 10-Q - Primary filing: Braze about $5.7B EV and Cresta about $2.7B cash, both pending.
+    https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm
+[10] TechCrunch | Sierra Series F - Independent coverage; run-rate revenue above $400M reported, not audited.
+    https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/
+[11] TechCrunch | Sierra $950M round - Independent coverage: $950M at above $15B, 4 May 2026 (another outlet reports $15.8B).
+    https://techcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-gets-serious
+[12] CMSWire | Sierra Series F - Secondary; customers, outcome pricing and Europe/Asia expansion plans. India not mentioned.
+    https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/
+[13] SiliconANGLE | Decagon $4.5B - Secondary: $250M Series D at $4.5B, 28 Jan 2026; chat, email and voice on one engine. A later $5B round is unconfirmed.
+    https://siliconangle.com/2026/01/28/decagon-ai-raises-250m-4-5b-valuation-scale-ai-concierge
+[14] Parloa | $350M Series D - Company page: $350M at $3B, 15 Jan 2026; US and Europe focus.
+    https://www.parloa.com/parloa-in-the-press/parloa-valued-at-3-billion-with-350m-series-d/
+[15] Sacra | Decagon profile - Aggregator; the ~$35M ARR figure is low confidence and unconfirmed by the company.
+    https://sacra.com/c/decagon/
+[16] Salesforce | Fin acquisition - Primary announcement: about $3.6B.
+    https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Fin/default.aspx
+[17] Salesforce | Fin completion - Primary: closed 10 Sep 2026.
+    https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx
+[18] Salesforce | Braze agreement - Primary announcement, 20 Oct 2026; about $5.66B enterprise value; pending.
+    https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx
+[19] Fin | outcome pricing policy - Primary product documentation: $0.99 per outcome; outcomes include a qualifying resolution or procedural handoff.
+    https://fin.ai/help/en/articles/13975800-fin-pricing-outcomes
+[37] CMSWire | Yellow.ai SPAC - Secondary: about $550M pro forma, about $300M pre-money, $34.8M revenue (year to Jan 2026); pending close.
+    https://www.cmswire.com/contact-center/inside-yellow-ais-550m-ipo-target-and-vision-to-transform-legacy-call-centers-with-ai/
+[38] CMSWire | NiCE Cognigy - Secondary: $955M acquisition (closed Sep 2025); speech-to-speech launch 12 Nov 2026.
+    https://www.cmswire.com/contact-center/nice-launches-next-generation-cognigy-with-reusable-skills-and-decision-tracing/
+[39] CMSWire | Ada and Dialpad - Secondary: merger announced 4 Nov 2026, terms undisclosed; deal-value reports of $430M and $600M are unverified.
+    https://www.cmswire.com/contact-center/dialpad-merges-with-ada-to-forge-agentic-cx-platform/
+[40] Kore.ai | AllianceBernstein investment - Primary release, 27 Jan 2026; amount undisclosed.
+    https://www.kore.ai/news/kore-ai-secures-strategic-growth-investment-from-alliancebernstein-to-scale-the-next-phase-of-agentic-enterprise-ai
+
+Voice AI
+[20] ElevenLabs | Series D - Primary issuer: $500M at $11B (Feb 2026); ARR above $330M at end-2025; Bengaluru go-to-market team.
+    https://elevenlabs.io/blog/series-d
+[21] ElevenLabs | employee tender - Primary issuer: $300M employee tender at $22B, 30 Sep 2026; secondary sale, not new capital; 55% enterprise revenue.
+    https://elevenlabs.io/blog/tender-22bn
+[22] Retell | $100M run rate - Company-reported annualized run rate, 12 Nov 2026; not audited ARR. Its funding total is inconsistent across sources.
+    https://www.retellai.com/blog/retell-100m-revenue-run-rate
+[23] TechCrunch | Vapi valuation - Independent coverage, 12 May 2026: $50M round at about $500M (valuation from one anonymous source).
+    https://techcrunch.com/2026/05/12/vapi-hits-500m-valuation-as-amazon-ring-chose-its-ai-platform-over-40-rivals/
+[24] Gupshup | voice AI agents - Vendor product page; selectable speech and language models. Marketing, not performance evidence.
+    https://www.gupshup.ai/voice-ai-agents
+
+CPaaS & messaging infrastructure
+[4] Twilio | Q3 2026 results - Primary: $1.56B revenue, +20% reported, +16% organic; $53.1M incremental A2P fee effect.
+    https://investors.twilio.com/news-releases/news-release-details/twilio-announces-third-quarter-2026-results
+[5] Sinch | Q3 2026 report - Primary release (5 Nov 2026): SEK 7,085M net sales, +5% organic; gross margin about 34.6%; adjusted EBITDA margin 13.7%.
+    https://www.placera.se/pressmeddelanden/sinch-sinch-reports-third-quarter-2026-results-continued-profitable-growth-with-americas-as-the-engine-20261105
+[26] CX Today | Gartner 2026 CPaaS Magic Quadrant - Secondary coverage: Leaders include Twilio, Infobip, Sinch, Vonage and Proximus Global (Route Mobile); Gupshup not listed. Absence is a coverage signal, not a product verdict.
+    https://www.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-2026/
+[27] ICT Business | Infobip profitability - Secondary (4 Sep 2026): 2025 revenue $2.34B; adjusted EBITDA $200.6M; first net profit; AgentOS.
+    https://www.ictbusiness.biz/business/infobip-shifts-from-growth-to-profits
+[28] Infobip | SocketLabs acquisition - Company release, Jul 2026; price undisclosed.
+    https://infobip.com/news/infobip-acquires-socketlabs
+[29] Infobip | Cyber Weekend traffic - Vendor network data (3 Dec 2026): 8.83B interactions, +18.9%; RCS +571% from an undisclosed base.
+    https://www.infobip.com/news/infobip-processes-8-83-billion-cyber-weekend-messaging-interactions
+[30] Infobip | India RCS growth - Vendor network data (18 Aug 2026): H1 India RCS traffic +108% on its network; not total market share.
+    https://www.infobip.com/news/indias-rcs-adoption-surges-108-percent
+[31] TelecomTV | Sinch CEO appointment - Search-level source, not opened in full: Jonas Dahlberg named permanent CEO on 16 Nov 2026.
+    https://www.telecomtv.com/content/apis/jonas-dahlberg-appointed-ceo-of-sinch-56701/
+[41] Tech.eu | Bird debt facility - Secondary (23 Sep 2026): $450M debt for shareholder liquidity; headcount from over 1,000 to about 120; revenue figures differ by source.
+    https://tech.eu/2026/09/23/bird-raises-450m-in-debt-headcount-cut-from-1000-to-120/
+[42] Bandwidth | Q3 2026 results - Primary filing: revenue $234M, +22%; GAAP gross margin 36%; implied pass-through surcharge revenue about $76M (our arithmetic).
+    https://www.sec.gov/Archives/edgar/data/0001514416/000151441626000080/q320268kexh991.htm
+
+India, regional players & Gupshup baseline
+[6] Entrackr | Fidelity mark on Gupshup - Secondary (2 Apr 2026): implied $280-300M; India entity FY25 revenue INR 1,943 crore (-5.3%), profit INR 26 crore. Not a transaction price.
+    https://entrackr.com/news/fidelity-slashes-gupshups-valuation-further-to-300-mn-11448042
+[25] Inc42 | Gupshup CEO interview, 23 Sep 2026 - Management claims: about $350M FY26 global revenue, about 25% AI-related; no consolidated FY26 filing found.
+    https://inc42.com/features/gupshup-ai-rebuild-can-it-stay-ahead-of-the-platforms-it-runs-on/
+[32] MediaNews4U | Route Mobile acquires Heltar - Search-level source, not opened in full: acquisition dated 13 Jul 2026; price undisclosed.
+    https://www.medianews4u.com/?p=2512174
+[33] TelecomTV | Proximus Q3 2026 - Search-level source, not opened in full: Global revenue EUR 369M, down 2.0%.
+    https://www.telecomtv.com/content/access-evolution/proximus-group-financial-results-third-quarter-2026-56562/
+[34] Inc42 | Jio iPhone RCS charges - Search-level source: charges from 1 Sep 2026; exclusivity and Airtel/Vi plans are unconfirmed.
+    https://inc42.com/buzz/jio-introduces-new-rcs-business-messaging-rates-for-iphone-users-in-india/
+[35] TeckNexus | Jio Haptik SMB agents - Secondary, last updated Sep 2025: agents from INR 10,000 for about 2,000 conversations.
+    https://tecknexus.com/jio-haptik-whatsapp-ai-agents-for-smbs-from-₹10000/
+[36] Angel One | Tanla Q2 FY27 - Search-level source: revenue about INR 1,352 crore, +25.3%; digital platforms 7.7% of revenue; another source differs slightly.
+    https://www.angelone.in/news/stocks/tanla-platforms-share-price-in-focus-reports-25-3-revenue-growth-in-q2fy27

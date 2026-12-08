@@ -1,0 +1,1738 @@
+Subject: Gupshup competitor watchlist: who can take the customer workflow, and
+ what to do about each
+X-Unsent: 1
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5727470197463845324=="
+
+--===============5727470197463845324==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Subject: Gupshup competitor watchlist: who can take the customer workflow, an=
+d what to do about each
+
+COMPETITOR & FUNDING WATCHLIST | Who can take the customer workflow
+DEC 8, 2026
+
+Bottom line: Meta now sells the agent on the channel Gupshup resells; Sierra'=
+s $30B round resets the AI-agent bar; Salesforce is bundling CRM, engagement =
+and agents; and CPaaS leaders grow 5-16% organically while Gupshup's India en=
+tity revenue fell 5.3% in FY25. Each entry says what it means and what to con=
+sider. [1,2,3,4,5,6]
+
+WATCHLIST: SIGNAL, SO WHAT, WHAT TO CONSIDER
+
+01. Meta: channel owner now sells the agent
+   Business Agent is global at $2 per 1M tokens, about $0.04-0.05 a message a=
+t 20-25k tokens (illustrative). Since 1 Oct the first 1,000 service messages =
+per number are free and the rest are billable; the 2 Dec changelog adds enter=
+prise connectors and partner attribution. [7,8,9]
+   SO WHAT? Meta is Gupshup's supplier and a competitor for the same enterpri=
+se agent budget; its price sets the ceiling for basic automation.
+   CONSIDER: Draw the build/partner line: use Meta's agent where it is enough=
+; keep context, tools, handoff and audit portable.
+   Watch: connector expansion, partner economics, and 1 Jan 2027 USD rate cut=
+s for India and Indonesia. [1]
+
+02. Sierra: sets the AI-agent bar
+   $1.75B Series F at $30B on 23 Nov, six months after $950M at above $15B; r=
+un-rate revenue above $400M (reported, unaudited); outcome-based pricing; fun=
+ding earmarked for Europe and Asia, with no India presence found. [2,10,11,12]
+   SO WHAT? The best-funded direct rival in chat and voice agents. It prices =
+per outcome, so it frames what buyers expect to pay.
+   CONSIDER: Set triggers on India or Southeast Asia hiring, a voice product =
+and partner wins; benchmark workflow reliability before it arrives.
+   Watch: regional hiring, voice launch, partner or vertical wins.
+
+03. Decagon and Parloa: well funded, West-focused
+   Decagon raised $250M at $4.5B in January and runs chat, email and voice on=
+ one engine; Parloa raised $350M at $3B in January for the US and Europe. Nei=
+ther shows an India presence in sources found. Decagon's ARR is unverified: o=
+ne aggregator cites about $35M, which is low confidence. [13,14,15]
+   SO WHAT? Two more funded agent vendors raise the enterprise bar, but both =
+aim at the US and Europe; India, Southeast Asia and the Gulf are less contest=
+ed.
+   CONSIDER: Treat them as product-expectation benchmarks; revisit if either =
+opens a Bengaluru or Singapore office.
+   Watch: Decagon's next round (reported, unconfirmed), regional launches.
+
+04. Salesforce: consolidating agents, engagement and CRM
+   Fin (Intercom) bought for about $3.6B, closed 10 Sep; Braze signed 20 Oct =
+at about $5.66B enterprise value and Cresta at about $2.7B, both pending per =
+the 31 Oct 10-Q. Fin charges $0.99 per outcome. [16,17,18,3,19]
+   SO WHAT? Independent agent vendors with channels and voice are getting sca=
+rce, and CRM-native bundles will pressure neutral platforms.
+   CONSIDER: Build CRM-neutral integrations and decide, segment by segment, w=
+hether Salesforce is a distribution partner or a competitor.
+   Watch: Braze and Cresta closing; bundled pricing; restrictions on third-pa=
+rty integrations.
+
+05. ElevenLabs: the voice leader sells direct
+   $500M Series D at $11B in February (ARR above $330M at end-2025). A $300M =
+employee tender at $22B on 30 Sep is a secondary sale, not new capital. Enter=
+prise is 55% of revenue per the company, and it has a go-to-market team in Be=
+ngaluru. [20,21]
+   SO WHAT? It sets the voice-quality benchmark and has an India sales presen=
+ce, so it can sell agents directly to Gupshup's voice customers.
+   CONSIDER: Test landed cost and language quality against Gupshup voice on m=
+atched calls; decide partner or compete.
+   Watch: price cuts, Indic and Arabic language launches, enterprise agent pr=
+oducts.
+
+06. Retell and Vapi: per-minute voice builders
+   Retell reports a $100M annualized run rate (12 Nov, company-reported, not =
+audited ARR); Vapi raised $50M at about $500M in May. Both price per minute. =
+Gupshup's voice platform lets customers pick speech and language models; Know=
+larity's roughly 500M monthly calls are telephony, not AI calls. [22,23,24,25]
+   SO WHAT? Developer-led voice builders set the per-minute price floor and w=
+in fast pilots.
+   CONSIDER: Position Knowlarity as distribution for agents; avoid a per-minu=
+te price war.
+   Watch: per-minute price cuts, local-language quality, telephony distributi=
+on deals.
+
+07. Twilio: the benchmark for communications economics
+   Q3 revenue $1.56B, up 20% reported and 16% organic; $53.1M of the increase=
+ is A2P carrier-fee pass-through. Gartner Leader. [4,26]
+   SO WHAT? The closest developer-first rival on WhatsApp, RCS and conversati=
+onal AI, growing in the mid-teens organically.
+   CONSIDER: Compare Gupshup's growth on net revenue, not gross billings.
+   Watch: software attach, gross margin, regional RCS and voice bundles.
+
+08. Infobip: profitable scale in Gupshup's markets
+   2025 revenue $2.34B, adjusted EBITDA $200.6M (+42%, about 8.6% of revenue =
+by our arithmetic) and its first net profit; AgentOS with outcome-based prici=
+ng; SocketLabs bought in July. Holiday-weekend traffic hit 8.83B interactions=
+ (+18.9%) with RCS up 571% from an undisclosed base; H1 India RCS traffic ros=
+e 108% on its network. [27,28,29,30]
+   SO WHAT? The most direct overlap in emerging markets and a Gartner Leader,=
+ with outcome-priced agents arriving.
+   CONSIDER: Track outcome-priced bundles in India and Southeast Asia.
+   Watch: outcome-priced bundles, regional RCS volume, further acquisitions.
+
+09. Sinch: messaging margins under pressure
+   Q3 net sales SEK 7,085M, up 5% organic; gross margin about 34.6%; adjusted=
+ EBITDA margin 13.7%; North America Tier-1 RCS coverage complete; Jonas Dahlb=
+erg confirmed CEO on 16 Nov. A Pathwire acquisition appears in one draft watc=
+hlist but is unverified. [5,31]
+   SO WHAT? A Gartner Leader growing 5% organically shows how hard pure messa=
+ging growth is. Gupshup faces the same pressure.
+   CONSIDER: Do not compete on message volume; compete on workflow value.
+   Watch: North America RCS traffic, margin trend, Pathwire confirmation.
+
+10. Route Mobile, Jio Haptik, Tanla: the India squeeze
+   Route Mobile (Proximus Global) bought Heltar, an AI chatbot and voice comp=
+any, on 13 Jul and is a new Gartner Leader, though Proximus Global Q3 revenue=
+ fell 2.0%. Jio charges for iPhone RCS from 1 Sep, and Jio Haptik sells small=
+-business WhatsApp and voice agents from INR 10,000. Tanla's Q2 FY27 revenue =
+rose 25.3% (search-level), with digital platforms only 7.7%. Gupshup's India =
+entity FY25 revenue fell 5.3% and profit 51.9%. [32,33,26,34,35,36,6]
+   SO WHAT? Gupshup's home market is squeezed from below by Jio's small-busin=
+ess bundle and from the carrier side by roll-ups, and Gartner placement favor=
+s rivals.
+   CONSIDER: Sell enterprise multilingual voice, consent tooling and RCS; lea=
+ve small-business bots to Meta and Jio.
+   Watch: Airtel and Vi RCS pricing, further India roll-ups, Gartner coverage.
+
+11. Yellow.ai, Kore.ai, Cognigy, Ada: platforms folding into suites
+   Yellow.ai agreed a SPAC merger on 3 Aug at about $550M pro forma (about $3=
+00M pre-money on $34.8M revenue). NiCE bought Cognigy for $955M and launched =
+speech-to-speech on 12 Nov. Ada is merging with Dialpad (4 Nov) after reporti=
+ng 12x voice ARR growth. Kore.ai took a strategic investment from AllianceBer=
+nstein on 27 Jan. [37,38,39,40]
+   SO WHAT? Standalone conversational platforms are being absorbed into suite=
+s or listed, so buyers will have fewer independent options.
+   CONSIDER: Track the SPAC close and Yellow.ai's planned BPO acquisitions in=
+ India.
+   Watch: Yellow.ai SPAC close, Dialpad-Ada integration, new suite deals.
+
+12. Bird, Bandwidth, Vonage, Plivo: price floor and possible exits
+   Bird cut headcount from over 1,000 to about 120, raised a $450M debt facil=
+ity for shareholder liquidity and repositioned around AI agents. Bandwidth's =
+Q3 revenue was $234M (+22%), including about $76M of implied pass-through sur=
+charge. Vonage (Ericsson) is back among Gartner's Leaders. Plivo is reported =
+at $0.0077 per US SMS segment (May 2026; unverified, no source opened). [41,4=
+2,26]
+   SO WHAT? Bird shows how a lean, AI-run operation can undercut incumbents. =
+This group sets the SMS price floor and may supply exits.
+   CONSIDER: Do not chase SMS price; watch Bird for a sale or asset sale.
+   Watch: Bird sale or exit, SMS price moves, Ericsson's Vonage decisions.
+
+VALUATION MARKS: KEEP DENOMINATORS SEPARATE
+- Sierra [10]: $30B Series F, Nov 2026 / >$400M run-rate revenue =3D < 75x
+- ElevenLabs [20]: $11B Series D, Feb 2026 / >$330M ARR, end-2025 =3D < 33x
+- Salesforce / Fin [16]: ~$3.6B acquisition, Sep 2026 / ~$400M ARR (secondary=
+) =3D ~ 9x
+- Yellow.ai [37]: ~$300M pre-money in SPAC / $34.8M revenue, FY to Jan 2026 =
+=3D ~ 8.6x
+- Gupshup [6]: $280-300M Fidelity mark / ~$350M claimed revenue =3D ~ 0.8-0.8=
+6x
+Keep deal type and denominator separate. ElevenLabs' $22B tender is not divid=
+ed by 2025 ARR. The Gupshup mark is investor-implied, not a financing, and it=
+s revenue is a management claim. Multiples are our arithmetic.
+
+TRIGGERS FOR THE NEXT QUARTER
+- 31 Dec 2026: Gupshup India accounts must be on INR billing; non-INR account=
+s stop delivering from 1 Jan 2027. [1]
+- 1 Jan 2027: Meta's USD rate card lowers India and Indonesia rates; the INR =
+card leaves India unchanged. [1]
+- Q1 2027 (fiscal Q1 FY28 for Cresta): Salesforce closes Braze and Cresta; Cr=
+esta close is expected in Salesforce's first fiscal quarter of 2028. [3]
+- Pending: Yellow.ai SPAC close and first trading multiple. [37]
+- Ongoing: Sierra India, Southeast Asia, voice or partner moves; Airtel and V=
+i RCS charges; Decagon's next round (unconfirmed). [10,34,13]
+
+Recommendations are analyst judgments, not company commitments. Figures are a=
+s of 8 Dec 2026; sources marked search-level were not opened in full.
+
+WORKS CITED (evidence cutoff Dec 8, 2026)
+
+Platform policy & channel economics
+[1] Meta | WhatsApp pricing updates - Primary documentation: INR billing dead=
+line (31 Dec 2026), 1 Jan 2027 USD rate changes for India and Indonesia.
+    https://developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing
+[7] TechCrunch | Meta Business Agent global launch - Secondary launch coverag=
+e dated 3 Jun 2026; reports $2 per million tokens.
+    https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is=
+-now-available-globally/
+[8] Gupshup support | Oct 2026 service billing - Primary vendor documentation=
+: first 1,000 service messages per number free; no free utility category; wai=
+vers.
+    https://support.gupshup.io/hc/en-us/articles/62362400519705-WhatsApp-Serv=
+ice-Messages-Pricing-w-e-f-01-Oct-2026
+[9] Meta Business Agent changelog | Dec 2 - Primary documentation: enterprise=
+ connectors and partner attribution; not commercial terms.
+    https://developers.facebook.com/documentation/meta-business-agent/changel=
+og/
+
+AI-agent leaders & consolidation
+[2] Sierra | Series F announcement - Primary issuer: $1.75B at $30B, 23 Nov 2=
+026.
+    https://sierra.ai/blog/series-f-30b
+[3] Salesforce | 31 Oct 2026 10-Q - Primary filing: Braze about $5.7B EV and =
+Cresta about $2.7B cash, both pending.
+    https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20=
+261031.htm
+[10] TechCrunch | Sierra Series F - Independent coverage; run-rate revenue ab=
+ove $400M reported, not audited.
+    https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-=
+six-months-as-demand-for-ai-in-cx-takes-off/
+[11] TechCrunch | Sierra $950M round - Independent coverage: $950M at above $=
+15B, 4 May 2026 (another outlet reports $15.8B).
+    https://techcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-e=
+nterprise-ai-gets-serious
+[12] CMSWire | Sierra Series F - Secondary; customers, outcome pricing and Eu=
+rope/Asia expansion plans. India not mentioned.
+    https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-=
+series-f/
+[13] SiliconANGLE | Decagon $4.5B - Secondary: $250M Series D at $4.5B, 28 Ja=
+n 2026; chat, email and voice on one engine. A later $5B round is unconfirmed.
+    https://siliconangle.com/2026/01/28/decagon-ai-raises-250m-4-5b-valuation=
+-scale-ai-concierge
+[14] Parloa | $350M Series D - Company page: $350M at $3B, 15 Jan 2026; US an=
+d Europe focus.
+    https://www.parloa.com/parloa-in-the-press/parloa-valued-at-3-billion-wit=
+h-350m-series-d/
+[15] Sacra | Decagon profile - Aggregator; the ~$35M ARR figure is low confid=
+ence and unconfirmed by the company.
+    https://sacra.com/c/decagon/
+[16] Salesforce | Fin acquisition - Primary announcement: about $3.6B.
+    https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-D=
+efinitive-Agreement-to-Acquire-Fin/default.aspx
+[17] Salesforce | Fin completion - Primary: closed 10 Sep 2026.
+    https://investor.salesforce.com/news/news-details/2026/Salesforce-Complet=
+es-Acquisition-of-Fin/default.aspx
+[18] Salesforce | Braze agreement - Primary announcement, 20 Oct 2026; about =
+$5.66B enterprise value; pending.
+    https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-D=
+efinitive-Agreement-to-Acquire-Braze/default.aspx
+[19] Fin | outcome pricing policy - Primary product documentation: $0.99 per =
+outcome; outcomes include a qualifying resolution or procedural handoff.
+    https://fin.ai/help/en/articles/13975800-fin-pricing-outcomes
+[37] CMSWire | Yellow.ai SPAC - Secondary: about $550M pro forma, about $300M=
+ pre-money, $34.8M revenue (year to Jan 2026); pending close.
+    https://www.cmswire.com/contact-center/inside-yellow-ais-550m-ipo-target-=
+and-vision-to-transform-legacy-call-centers-with-ai/
+[38] CMSWire | NiCE Cognigy - Secondary: $955M acquisition (closed Sep 2025);=
+ speech-to-speech launch 12 Nov 2026.
+    https://www.cmswire.com/contact-center/nice-launches-next-generation-cogn=
+igy-with-reusable-skills-and-decision-tracing/
+[39] CMSWire | Ada and Dialpad - Secondary: merger announced 4 Nov 2026, term=
+s undisclosed; deal-value reports of $430M and $600M are unverified.
+    https://www.cmswire.com/contact-center/dialpad-merges-with-ada-to-forge-a=
+gentic-cx-platform/
+[40] Kore.ai | AllianceBernstein investment - Primary release, 27 Jan 2026; a=
+mount undisclosed.
+    https://www.kore.ai/news/kore-ai-secures-strategic-growth-investment-from=
+-alliancebernstein-to-scale-the-next-phase-of-agentic-enterprise-ai
+
+Voice AI
+[20] ElevenLabs | Series D - Primary issuer: $500M at $11B (Feb 2026); ARR ab=
+ove $330M at end-2025; Bengaluru go-to-market team.
+    https://elevenlabs.io/blog/series-d
+[21] ElevenLabs | employee tender - Primary issuer: $300M employee tender at =
+$22B, 30 Sep 2026; secondary sale, not new capital; 55% enterprise revenue.
+    https://elevenlabs.io/blog/tender-22bn
+[22] Retell | $100M run rate - Company-reported annualized run rate, 12 Nov 2=
+026; not audited ARR. Its funding total is inconsistent across sources.
+    https://www.retellai.com/blog/retell-100m-revenue-run-rate
+[23] TechCrunch | Vapi valuation - Independent coverage, 12 May 2026: $50M ro=
+und at about $500M (valuation from one anonymous source).
+    https://techcrunch.com/2026/05/12/vapi-hits-500m-valuation-as-amazon-ring=
+-chose-its-ai-platform-over-40-rivals/
+[24] Gupshup | voice AI agents - Vendor product page; selectable speech and l=
+anguage models. Marketing, not performance evidence.
+    https://www.gupshup.ai/voice-ai-agents
+
+CPaaS & messaging infrastructure
+[4] Twilio | Q3 2026 results - Primary: $1.56B revenue, +20% reported, +16% o=
+rganic; $53.1M incremental A2P fee effect.
+    https://investors.twilio.com/news-releases/news-release-details/twilio-an=
+nounces-third-quarter-2026-results
+[5] Sinch | Q3 2026 report - Primary release (5 Nov 2026): SEK 7,085M net sal=
+es, +5% organic; gross margin about 34.6%; adjusted EBITDA margin 13.7%.
+    https://www.placera.se/pressmeddelanden/sinch-sinch-reports-third-quarter=
+-2026-results-continued-profitable-growth-with-americas-as-the-engine-20261105
+[26] CX Today | Gartner 2026 CPaaS Magic Quadrant - Secondary coverage: Leade=
+rs include Twilio, Infobip, Sinch, Vonage and Proximus Global (Route Mobile);=
+ Gupshup not listed. Absence is a coverage signal, not a product verdict.
+    https://www.cxtoday.com/service-management-connectivity/gartner-magic-qua=
+drant-cpaas-2026/
+[27] ICT Business | Infobip profitability - Secondary (4 Sep 2026): 2025 reve=
+nue $2.34B; adjusted EBITDA $200.6M; first net profit; AgentOS.
+    https://www.ictbusiness.biz/business/infobip-shifts-from-growth-to-profits
+[28] Infobip | SocketLabs acquisition - Company release, Jul 2026; price undi=
+sclosed.
+    https://infobip.com/news/infobip-acquires-socketlabs
+[29] Infobip | Cyber Weekend traffic - Vendor network data (3 Dec 2026): 8.83=
+B interactions, +18.9%; RCS +571% from an undisclosed base.
+    https://www.infobip.com/news/infobip-processes-8-83-billion-cyber-weekend=
+-messaging-interactions
+[30] Infobip | India RCS growth - Vendor network data (18 Aug 2026): H1 India=
+ RCS traffic +108% on its network; not total market share.
+    https://www.infobip.com/news/indias-rcs-adoption-surges-108-percent
+[31] TelecomTV | Sinch CEO appointment - Search-level source, not opened in f=
+ull: Jonas Dahlberg named permanent CEO on 16 Nov 2026.
+    https://www.telecomtv.com/content/apis/jonas-dahlberg-appointed-ceo-of-si=
+nch-56701/
+[41] Tech.eu | Bird debt facility - Secondary (23 Sep 2026): $450M debt for s=
+hareholder liquidity; headcount from over 1,000 to about 120; revenue figures=
+ differ by source.
+    https://tech.eu/2026/09/23/bird-raises-450m-in-debt-headcount-cut-from-10=
+00-to-120/
+[42] Bandwidth | Q3 2026 results - Primary filing: revenue $234M, +22%; GAAP =
+gross margin 36%; implied pass-through surcharge revenue about $76M (our arit=
+hmetic).
+    https://www.sec.gov/Archives/edgar/data/0001514416/000151441626000080/q32=
+0268kexh991.htm
+
+India, regional players & Gupshup baseline
+[6] Entrackr | Fidelity mark on Gupshup - Secondary (2 Apr 2026): implied $28=
+0-300M; India entity FY25 revenue INR 1,943 crore (-5.3%), profit INR 26 cror=
+e. Not a transaction price.
+    https://entrackr.com/news/fidelity-slashes-gupshups-valuation-further-to-=
+300-mn-11448042
+[25] Inc42 | Gupshup CEO interview, 23 Sep 2026 - Management claims: about $3=
+50M FY26 global revenue, about 25% AI-related; no consolidated FY26 filing fo=
+und.
+    https://inc42.com/features/gupshup-ai-rebuild-can-it-stay-ahead-of-the-pl=
+atforms-it-runs-on/
+[32] MediaNews4U | Route Mobile acquires Heltar - Search-level source, not op=
+ened in full: acquisition dated 13 Jul 2026; price undisclosed.
+    https://www.medianews4u.com/?p=3D2512174
+[33] TelecomTV | Proximus Q3 2026 - Search-level source, not opened in full: =
+Global revenue EUR 369M, down 2.0%.
+    https://www.telecomtv.com/content/access-evolution/proximus-group-financi=
+al-results-third-quarter-2026-56562/
+[34] Inc42 | Jio iPhone RCS charges - Search-level source: charges from 1 Sep=
+ 2026; exclusivity and Airtel/Vi plans are unconfirmed.
+    https://inc42.com/buzz/jio-introduces-new-rcs-business-messaging-rates-fo=
+r-iphone-users-in-india/
+[35] TeckNexus | Jio Haptik SMB agents - Secondary, last updated Sep 2025: ag=
+ents from INR 10,000 for about 2,000 conversations.
+    https://tecknexus.com/jio-haptik-whatsapp-ai-agents-for-smbs-from-=E2=82=
+=B910000/
+[36] Angel One | Tanla Q2 FY27 - Search-level source: revenue about INR 1,352=
+ crore, +25.3%; digital platforms 7.7% of revenue; another source differs sli=
+ghtly.
+    https://www.angelone.in/news/stocks/tanla-platforms-share-price-in-focus-=
+reports-25-3-revenue-growth-in-q2fy27
+
+--===============5727470197463845324==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============8329028526025139138=="
+
+--===============8329028526025139138==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en"><head><meta charset=3D"utf-8"/><meta content=3D"width=3Ddev=
+ice-width, initial-scale=3D1" name=3D"viewport"/><meta name=3D"x-apple-disabl=
+e-message-reformatting"/><title>Gupshup competitor watchlist: who can take th=
+e customer workflow, and what to do about each</title></head>
+<body style=3D"margin:0;padding:0;background-color:#F5F3FA;-webkit-text-size-=
+adjust:100%;-ms-text-size-adjust:100%;">
+<!-- Subject: Gupshup competitor watchlist: who can take the customer workflo=
+w, and what to do about each -->
+<table bgcolor=3D"#F5F3FA" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"background-color:#F5F3FA;border-collapse:collap=
+se;" width=3D"100%"><tr><td align=3D"center" style=3D"padding:16px 0;">
+<!--[if mso]><table role=3D"presentation" width=3D"640" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0"><tr><td><![endif]-->
+<table bgcolor=3D"#FFFFFF" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"width:100%;max-width:640px;background-color:#FF=
+FFFF;border-collapse:collapse;" width=3D"100%">
+<tr><td style=3D"padding:0;"><table border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=3D"10=
+0%"><tr><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F=
+1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td=
+ bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D=
+"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" h=
+eight=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" height=3D"6"=
+ style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"b=
+ackground-color:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-c=
+olor:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nb=
+sp;</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F=
+1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td=
+ bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D=
+"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" h=
+eight=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#6734E8" height=3D"6"=
+ style=3D"background-color:#6734E8;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#7534DA" height=3D"6" style=3D"b=
+ackground-color:#7534DA;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">&nbsp;</td><td bgcolor=3D"#8334CD" height=3D"6" style=3D"background-c=
+olor:#8334CD;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nb=
+sp;</td><td bgcolor=3D"#9135BF" height=3D"6" style=3D"background-color:#9135B=
+F;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td=
+ bgcolor=3D"#9F35B1" height=3D"6" style=3D"background-color:#9F35B1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D=
+"#AD35A3" height=3D"6" style=3D"background-color:#AD35A3;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#BB3595" h=
+eight=3D"6" style=3D"background-color:#BB3595;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#C7368C" height=3D"6"=
+ style=3D"background-color:#C7368C;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#D23684" height=3D"6" style=3D"b=
+ackground-color:#D23684;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">&nbsp;</td><td bgcolor=3D"#DE377C" height=3D"6" style=3D"background-c=
+olor:#DE377C;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nb=
+sp;</td><td bgcolor=3D"#E93874" height=3D"6" style=3D"background-color:#E9387=
+4;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td=
+ bgcolor=3D"#F4386C" height=3D"6" style=3D"background-color:#F4386C;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D=
+"#FF3964" height=3D"6" style=3D"background-color:#FF3964;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td></tr></table></td></tr>
+<tr><td  style=3D"font-family:Arial, Helvetica, sans-serif;font-size:15px;lin=
+e-height:23px;color:#201B2D;padding:22px 28px 15px;"><table border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tr><td =
+style=3D"font-family:Arial, Helvetica, sans-serif;"><a href=3D"https://www.gu=
+pshup.ai/" style=3D"color:#201B2D;text-decoration:none;"><img alt=3D"Gupshup.=
+ai" height=3D"29" src=3D"cid:gupshup-logo" style=3D"display:block;width:164px=
+;height:29px;border:0;outline:none;text-decoration:none;" width=3D"164"/></a>=
+</td><td align=3D"right" style=3D"font-family:Arial, Helvetica, sans-serif;fo=
+nt-size:11px;line-height:16px;color:#625C70;">DEC 8, 2026</td></tr></table></=
+td></tr>
+<tr><td  style=3D"font-family:Arial, Helvetica, sans-serif;font-size:15px;lin=
+e-height:23px;color:#201B2D;padding:4px 28px 14px;"><p style=3D"font-size:11p=
+x;line-height:16px;font-weight:bold;color:#5E34F1;letter-spacing:1px;margin:0=
+ 0 7px;">COMPETITOR &amp; FUNDING WATCHLIST</p><h1 style=3D"font-family:Arial=
+, Helvetica, sans-serif;font-size:27px;line-height:32px;margin:0;color:#201B2=
+D;font-weight:bold;">Who can take the customer workflow</h1><p style=3D"font-=
+size:12px;line-height:18px;color:#625C70;margin:8px 0 0;">Standalone email | =
+Executive audience | about 7-8 min read (1656 words); each entry stands alone=
+</p></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=
+=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=3D"background-color:#5E34F1;width=
+:4px;font-size:1px;" width=3D"4">&nbsp;</td><td bgcolor=3D"#F6F3FF" style=3D"=
+padding:13px 15px;font-family:Arial, Helvetica, sans-serif;font-size:15px;lin=
+e-height:23px;color:#201B2D;background-color:#F6F3FF;"><strong>Bottom line:</=
+strong> Meta now sells the agent on the channel Gupshup resells; Sierra's $30=
+B round resets the AI-agent bar; Salesforce is bundling CRM, engagement and a=
+gents; and CPaaS leaders grow 5-16% organically while Gupshup's India entity =
+revenue fell 5.3% in FY25. Each entry says what it means and what to consider=
+.<sup style=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F=
+1;font-weight:bold;"><a href=3D"https://developers.facebook.com/docs/whatsapp=
+/pricing/updates-to-pricing" rel=3D"noopener noreferrer" style=3D"color:#5E34=
+F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Me=
+ta | WhatsApp pricing updates">1</a>,<a href=3D"https://sierra.ai/blog/series=
+-f-30b" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:un=
+derline;font-weight:bold;" target=3D"_blank" title=3D"Sierra | Series F annou=
+ncement">2</a>,<a href=3D"https://www.sec.gov/Archives/edgar/data/1108524/000=
+110852426000260/crm-20261031.htm" rel=3D"noopener noreferrer" style=3D"color:=
+#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=
+=3D"Salesforce | 31 Oct 2026 10-Q">3</a>,<a href=3D"https://investors.twilio.=
+com/news-releases/news-release-details/twilio-announces-third-quarter-2026-re=
+sults" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:und=
+erline;font-weight:bold;" target=3D"_blank" title=3D"Twilio | Q3 2026 results=
+">4</a>,<a href=3D"https://www.placera.se/pressmeddelanden/sinch-sinch-report=
+s-third-quarter-2026-results-continued-profitable-growth-with-americas-as-the=
+-engine-20261105" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-dec=
+oration:underline;font-weight:bold;" target=3D"_blank" title=3D"Sinch | Q3 20=
+26 report">5</a>,<a href=3D"https://entrackr.com/news/fidelity-slashes-gupshu=
+ps-valuation-further-to-300-mn-11448042" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank"=
+ title=3D"Entrackr | Fidelity mark on Gupshup">6</a></sup></td></tr></table><=
+/td></tr>
+<tr><td  style=3D"font-family:Arial, Helvetica, sans-serif;font-size:15px;lin=
+e-height:23px;color:#201B2D;padding:22px 28px 6px;"><h2 style=3D"font-family:=
+Arial, Helvetica, sans-serif;font-size:17px;line-height:23px;color:#5E34F1;ma=
+rgin:0;font-weight:bold;">Watchlist: signal, so what, what to consider</h2></=
+td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">01</span>&nbsp; Meta=
+: channel owner now sells the agent</td></tr><tr><td style=3D"padding:0 0 8px=
+;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px;col=
+or:#201B2D;">Business Agent is global at $2 per 1M tokens, about $0.04-0.05 a=
+ message at 20-25k tokens (illustrative). Since 1 Oct the first 1,000 service=
+ messages per number are free and the rest are billable; the 2 Dec changelog =
+adds enterprise connectors and partner attribution.<sup style=3D"font-size:10=
+px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a hre=
+f=3D"https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-i=
+s-now-available-globally/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1=
+;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Tech=
+Crunch | Meta Business Agent global launch">7</a>,<a href=3D"https://support.=
+gupshup.io/hc/en-us/articles/62362400519705-WhatsApp-Service-Messages-Pricing=
+-w-e-f-01-Oct-2026" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-d=
+ecoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Gupshup sup=
+port | Oct 2026 service billing">8</a>,<a href=3D"https://developers.facebook=
+.com/documentation/meta-business-agent/changelog/" rel=3D"noopener noreferrer=
+" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=
+=3D"_blank" title=3D"Meta Business Agent changelog | Dec 2">9</a></sup></td><=
+/tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" w=
+idth=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=3D"background-color:#5E34F1;w=
+idth:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5p=
+x 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20=
+px;color:#201B2D;"><strong style=3D"color:#5E34F1;letter-spacing:.5px;">SO WH=
+AT?</strong> Meta is Gupshup's supplier and a competitor for the same enterpr=
+ise agent budget; its price sets the ceiling for basic automation.</td></tr><=
+/table></td></tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse=
+:collapse;" width=3D"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"background-co=
+lor:#B01E6E;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"pad=
+ding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;l=
+ine-height:20px;color:#201B2D;"><strong style=3D"color:#B01E6E;letter-spacing=
+:.5px;">CONSIDER</strong> Draw the build/partner line: use Meta's agent where=
+ it is enough; keep context, tools, handoff and audit portable.</td></tr></ta=
+ble></td></tr><tr><td style=3D"padding:2px 0 11px;font-family:Arial, Helvetic=
+a, sans-serif;font-size:12px;line-height:18px;color:#625C70;">Watch: connecto=
+r expansion, partner economics, and 1 Jan 2027 USD rate cuts for India and In=
+donesia.<sup style=3D"font-size:10px;line-height:0;vertical-align:super;color=
+:#5E34F1;font-weight:bold;"><a href=3D"https://developers.facebook.com/docs/w=
+hatsapp/pricing/updates-to-pricing" rel=3D"noopener noreferrer" style=3D"colo=
+r:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" titl=
+e=3D"Meta | WhatsApp pricing updates">1</a></sup></td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">02</span>&nbsp; Sier=
+ra: sets the AI-agent bar</td></tr><tr><td style=3D"padding:0 0 8px;font-fami=
+ly:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px;color:#201B2D=
+;">$1.75B Series F at $30B on 23 Nov, six months after $950M at above $15B; r=
+un-rate revenue above $400M (reported, unaudited); outcome-based pricing; fun=
+ding earmarked for Europe and Asia, with no India presence found.<sup style=
+=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-weig=
+ht:bold;"><a href=3D"https://sierra.ai/blog/series-f-30b" rel=3D"noopener nor=
+eferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" =
+target=3D"_blank" title=3D"Sierra | Series F announcement">2</a>,<a href=3D"h=
+ttps://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-m=
+onths-as-demand-for-ai-in-cx-takes-off/" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank"=
+ title=3D"TechCrunch | Sierra Series F">10</a>,<a href=3D"https://techcrunch.=
+com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-gets-serio=
+us" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underl=
+ine;font-weight:bold;" target=3D"_blank" title=3D"TechCrunch | Sierra $950M r=
+ound">11</a>,<a href=3D"https://www.cmswire.com/contact-center/sierra-hits-30=
+b-valuation-on-175b-series-f/" rel=3D"noopener noreferrer" style=3D"color:#5E=
+34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"=
+CMSWire | Sierra Series F">12</a></sup></td></tr><tr><td style=3D"padding:0 0=
+ 5px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" style=3D"border-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D=
+"#5E34F1" style=3D"background-color:#5E34F1;width:3px;font-size:1px;" width=
+=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5px 10px;font-family:Arial, Helv=
+etica, sans-serif;font-size:13px;line-height:20px;color:#201B2D;"><strong sty=
+le=3D"color:#5E34F1;letter-spacing:.5px;">SO WHAT?</strong> The best-funded d=
+irect rival in chat and voice agents. It prices per outcome, so it frames wha=
+t buyers expect to pay.</td></tr></table></td></tr><tr><td style=3D"padding:0=
+ 0 5px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pres=
+entation" style=3D"border-collapse:collapse;" width=3D"100%"><tr><td bgcolor=
+=3D"#B01E6E" style=3D"background-color:#B01E6E;width:3px;font-size:1px;" widt=
+h=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5px 10px;font-family:Arial, Hel=
+vetica, sans-serif;font-size:13px;line-height:20px;color:#201B2D;"><strong st=
+yle=3D"color:#B01E6E;letter-spacing:.5px;">CONSIDER</strong> Set triggers on =
+India or Southeast Asia hiring, a voice product and partner wins; benchmark w=
+orkflow reliability before it arrives.</td></tr></table></td></tr><tr><td sty=
+le=3D"padding:2px 0 11px;font-family:Arial, Helvetica, sans-serif;font-size:1=
+2px;line-height:18px;color:#625C70;">Watch: regional hiring, voice launch, pa=
+rtner or vertical wins.</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">03</span>&nbsp; Deca=
+gon and Parloa: well funded, West-focused</td></tr><tr><td style=3D"padding:0=
+ 0 8px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20=
+px;color:#201B2D;">Decagon raised $250M at $4.5B in January and runs chat, em=
+ail and voice on one engine; Parloa raised $350M at $3B in January for the US=
+ and Europe. Neither shows an India presence in sources found. Decagon's ARR =
+is unverified: one aggregator cites about $35M, which is low confidence.<sup =
+style=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font=
+-weight:bold;"><a href=3D"https://siliconangle.com/2026/01/28/decagon-ai-rais=
+es-250m-4-5b-valuation-scale-ai-concierge" rel=3D"noopener noreferrer" style=
+=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_bla=
+nk" title=3D"SiliconANGLE | Decagon $4.5B">13</a>,<a href=3D"https://www.parl=
+oa.com/parloa-in-the-press/parloa-valued-at-3-billion-with-350m-series-d/" re=
+l=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;fo=
+nt-weight:bold;" target=3D"_blank" title=3D"Parloa | $350M Series D">14</a>,<=
+a href=3D"https://sacra.com/c/decagon/" rel=3D"noopener noreferrer" style=3D"=
+color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" =
+title=3D"Sacra | Decagon profile">15</a></sup></td></tr><tr><td style=3D"padd=
+ing:0 0 5px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D=
+"presentation" style=3D"border-collapse:collapse;" width=3D"100%"><tr><td bgc=
+olor=3D"#5E34F1" style=3D"background-color:#5E34F1;width:3px;font-size:1px;" =
+width=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5px 10px;font-family:Arial,=
+ Helvetica, sans-serif;font-size:13px;line-height:20px;color:#201B2D;"><stron=
+g style=3D"color:#5E34F1;letter-spacing:.5px;">SO WHAT?</strong> Two more fun=
+ded agent vendors raise the enterprise bar, but both aim at the US and Europe=
+; India, Southeast Asia and the Gulf are less contested.</td></tr></table></t=
+d></tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;=
+" width=3D"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"background-color:#B01E6=
+E;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:5px 0=
+ 5px 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height=
+:20px;color:#201B2D;"><strong style=3D"color:#B01E6E;letter-spacing:.5px;">CO=
+NSIDER</strong> Treat them as product-expectation benchmarks; revisit if eith=
+er opens a Bengaluru or Singapore office.</td></tr></table></td></tr><tr><td =
+style=3D"padding:2px 0 11px;font-family:Arial, Helvetica, sans-serif;font-siz=
+e:12px;line-height:18px;color:#625C70;">Watch: Decagon's next round (reported=
+, unconfirmed), regional launches.</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">04</span>&nbsp; Sale=
+sforce: consolidating agents, engagement and CRM</td></tr><tr><td style=3D"pa=
+dding:0 0 8px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-he=
+ight:20px;color:#201B2D;">Fin (Intercom) bought for about $3.6B, closed 10 Se=
+p; Braze signed 20 Oct at about $5.66B enterprise value and Cresta at about $=
+2.7B, both pending per the 31 Oct 10-Q. Fin charges $0.99 per outcome.<sup st=
+yle=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-w=
+eight:bold;"><a href=3D"https://investor.salesforce.com/news/news-details/202=
+6/Salesforce-Signs-Definitive-Agreement-to-Acquire-Fin/default.aspx" rel=3D"n=
+oopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-wei=
+ght:bold;" target=3D"_blank" title=3D"Salesforce | Fin acquisition">16</a>,<a=
+ href=3D"https://investor.salesforce.com/news/news-details/2026/Salesforce-Co=
+mpletes-Acquisition-of-Fin/default.aspx" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank"=
+ title=3D"Salesforce | Fin completion">17</a>,<a href=3D"https://investor.sal=
+esforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-A=
+cquire-Braze/default.aspx" rel=3D"noopener noreferrer" style=3D"color:#5E34F1=
+;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Sale=
+sforce | Braze agreement">18</a>,<a href=3D"https://www.sec.gov/Archives/edga=
+r/data/1108524/000110852426000260/crm-20261031.htm" rel=3D"noopener noreferre=
+r" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=
+=3D"_blank" title=3D"Salesforce | 31 Oct 2026 10-Q">3</a>,<a href=3D"https://=
+fin.ai/help/en/articles/13975800-fin-pricing-outcomes" rel=3D"noopener norefe=
+rrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" tar=
+get=3D"_blank" title=3D"Fin | outcome pricing policy">19</a></sup></td></tr><=
+tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=
+=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=3D"background-color:#5E34F1;width=
+:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5px 10=
+px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px;c=
+olor:#201B2D;"><strong style=3D"color:#5E34F1;letter-spacing:.5px;">SO WHAT?<=
+/strong> Independent agent vendors with channels and voice are getting scarce=
+, and CRM-native bundles will pressure neutral platforms.</td></tr></table></=
+td></tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse=
+;" width=3D"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"background-color:#B01E=
+6E;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:5px =
+0 5px 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-heigh=
+t:20px;color:#201B2D;"><strong style=3D"color:#B01E6E;letter-spacing:.5px;">C=
+ONSIDER</strong> Build CRM-neutral integrations and decide, segment by segmen=
+t, whether Salesforce is a distribution partner or a competitor.</td></tr></t=
+able></td></tr><tr><td style=3D"padding:2px 0 11px;font-family:Arial, Helveti=
+ca, sans-serif;font-size:12px;line-height:18px;color:#625C70;">Watch: Braze a=
+nd Cresta closing; bundled pricing; restrictions on third-party integrations.=
+</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">05</span>&nbsp; Elev=
+enLabs: the voice leader sells direct</td></tr><tr><td style=3D"padding:0 0 8=
+px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px;c=
+olor:#201B2D;">$500M Series D at $11B in February (ARR above $330M at end-202=
+5). A $300M employee tender at $22B on 30 Sep is a secondary sale, not new ca=
+pital. Enterprise is 55% of revenue per the company, and it has a go-to-marke=
+t team in Bengaluru.<sup style=3D"font-size:10px;line-height:0;vertical-align=
+:super;color:#5E34F1;font-weight:bold;"><a href=3D"https://elevenlabs.io/blog=
+/series-d" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration=
+:underline;font-weight:bold;" target=3D"_blank" title=3D"ElevenLabs | Series =
+D">20</a>,<a href=3D"https://elevenlabs.io/blog/tender-22bn" rel=3D"noopener =
+noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold=
+;" target=3D"_blank" title=3D"ElevenLabs | employee tender">21</a></sup></td>=
+</tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" =
+width=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=3D"background-color:#5E34F1;=
+width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5=
+px 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:2=
+0px;color:#201B2D;"><strong style=3D"color:#5E34F1;letter-spacing:.5px;">SO W=
+HAT?</strong> It sets the voice-quality benchmark and has an India sales pres=
+ence, so it can sell agents directly to Gupshup's voice customers.</td></tr><=
+/table></td></tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse=
+:collapse;" width=3D"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"background-co=
+lor:#B01E6E;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"pad=
+ding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;l=
+ine-height:20px;color:#201B2D;"><strong style=3D"color:#B01E6E;letter-spacing=
+:.5px;">CONSIDER</strong> Test landed cost and language quality against Gupsh=
+up voice on matched calls; decide partner or compete.</td></tr></table></td><=
+/tr><tr><td style=3D"padding:2px 0 11px;font-family:Arial, Helvetica, sans-se=
+rif;font-size:12px;line-height:18px;color:#625C70;">Watch: price cuts, Indic =
+and Arabic language launches, enterprise agent products.</td></tr></table></t=
+d></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">06</span>&nbsp; Rete=
+ll and Vapi: per-minute voice builders</td></tr><tr><td style=3D"padding:0 0 =
+8px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px;=
+color:#201B2D;">Retell reports a $100M annualized run rate (12 Nov, company-r=
+eported, not audited ARR); Vapi raised $50M at about $500M in May. Both price=
+ per minute. Gupshup's voice platform lets customers pick speech and language=
+ models; Knowlarity's roughly 500M monthly calls are telephony, not AI calls.=
+<sup style=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1=
+;font-weight:bold;"><a href=3D"https://www.retellai.com/blog/retell-100m-reve=
+nue-run-rate" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decorat=
+ion:underline;font-weight:bold;" target=3D"_blank" title=3D"Retell | $100M ru=
+n rate">22</a>,<a href=3D"https://techcrunch.com/2026/05/12/vapi-hits-500m-va=
+luation-as-amazon-ring-chose-its-ai-platform-over-40-rivals/" rel=3D"noopener=
+ noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bol=
+d;" target=3D"_blank" title=3D"TechCrunch | Vapi valuation">23</a>,<a href=3D=
+"https://www.gupshup.ai/voice-ai-agents" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank"=
+ title=3D"Gupshup | voice AI agents">24</a>,<a href=3D"https://inc42.com/feat=
+ures/gupshup-ai-rebuild-can-it-stay-ahead-of-the-platforms-it-runs-on/" rel=
+=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;fon=
+t-weight:bold;" target=3D"_blank" title=3D"Inc42 | Gupshup CEO interview, 23 =
+Sep 2026">25</a></sup></td></tr><tr><td style=3D"padding:0 0 5px;"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"=
+border-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=
+=3D"background-color:#5E34F1;width:3px;font-size:1px;" width=3D"3">&nbsp;</td=
+><td style=3D"padding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif=
+;font-size:13px;line-height:20px;color:#201B2D;"><strong style=3D"color:#5E34=
+F1;letter-spacing:.5px;">SO WHAT?</strong> Developer-led voice builders set t=
+he per-minute price floor and win fast pilots.</td></tr></table></td></tr><tr=
+><td style=3D"padding:0 0 5px;"><table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=3D=
+"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"background-color:#B01E6E;width:3p=
+x;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5px 10px;=
+font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px;colo=
+r:#201B2D;"><strong style=3D"color:#B01E6E;letter-spacing:.5px;">CONSIDER</st=
+rong> Position Knowlarity as distribution for agents; avoid a per-minute pric=
+e war.</td></tr></table></td></tr><tr><td style=3D"padding:2px 0 11px;font-fa=
+mily:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#625C=
+70;">Watch: per-minute price cuts, local-language quality, telephony distribu=
+tion deals.</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">07</span>&nbsp; Twil=
+io: the benchmark for communications economics</td></tr><tr><td style=3D"padd=
+ing:0 0 8px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-heig=
+ht:20px;color:#201B2D;">Q3 revenue $1.56B, up 20% reported and 16% organic; $=
+53.1M of the increase is A2P carrier-fee pass-through. Gartner Leader.<sup st=
+yle=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-w=
+eight:bold;"><a href=3D"https://investors.twilio.com/news-releases/news-relea=
+se-details/twilio-announces-third-quarter-2026-results" rel=3D"noopener noref=
+errer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" ta=
+rget=3D"_blank" title=3D"Twilio | Q3 2026 results">4</a>,<a href=3D"https://w=
+ww.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-2=
+026/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:unde=
+rline;font-weight:bold;" target=3D"_blank" title=3D"CX Today | Gartner 2026 C=
+PaaS Magic Quadrant">26</a></sup></td></tr><tr><td style=3D"padding:0 0 5px;"=
+><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation=
+" style=3D"border-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D"#5E34=
+F1" style=3D"background-color:#5E34F1;width:3px;font-size:1px;" width=3D"3">&=
+nbsp;</td><td style=3D"padding:5px 0 5px 10px;font-family:Arial, Helvetica, s=
+ans-serif;font-size:13px;line-height:20px;color:#201B2D;"><strong style=3D"co=
+lor:#5E34F1;letter-spacing:.5px;">SO WHAT?</strong> The closest developer-fir=
+st rival on WhatsApp, RCS and conversational AI, growing in the mid-teens org=
+anically.</td></tr></table></td></tr><tr><td style=3D"padding:0 0 5px;"><tabl=
+e border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" styl=
+e=3D"border-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D"#B01E6E" st=
+yle=3D"background-color:#B01E6E;width:3px;font-size:1px;" width=3D"3">&nbsp;<=
+/td><td style=3D"padding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-se=
+rif;font-size:13px;line-height:20px;color:#201B2D;"><strong style=3D"color:#B=
+01E6E;letter-spacing:.5px;">CONSIDER</strong> Compare Gupshup's growth on net=
+ revenue, not gross billings.</td></tr></table></td></tr><tr><td style=3D"pad=
+ding:2px 0 11px;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-=
+height:18px;color:#625C70;">Watch: software attach, gross margin, regional RC=
+S and voice bundles.</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">08</span>&nbsp; Info=
+bip: profitable scale in Gupshup's markets</td></tr><tr><td style=3D"padding:=
+0 0 8px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:2=
+0px;color:#201B2D;">2025 revenue $2.34B, adjusted EBITDA $200.6M (+42%, about=
+ 8.6% of revenue by our arithmetic) and its first net profit; AgentOS with ou=
+tcome-based pricing; SocketLabs bought in July. Holiday-weekend traffic hit 8=
+.83B interactions (+18.9%) with RCS up 571% from an undisclosed base; H1 Indi=
+a RCS traffic rose 108% on its network.<sup style=3D"font-size:10px;line-heig=
+ht:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https:/=
+/www.ictbusiness.biz/business/infobip-shifts-from-growth-to-profits" rel=3D"n=
+oopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-wei=
+ght:bold;" target=3D"_blank" title=3D"ICT Business | Infobip profitability">2=
+7</a>,<a href=3D"https://infobip.com/news/infobip-acquires-socketlabs" rel=3D=
+"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-w=
+eight:bold;" target=3D"_blank" title=3D"Infobip | SocketLabs acquisition">28<=
+/a>,<a href=3D"https://www.infobip.com/news/infobip-processes-8-83-billion-cy=
+ber-weekend-messaging-interactions" rel=3D"noopener noreferrer" style=3D"colo=
+r:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" titl=
+e=3D"Infobip | Cyber Weekend traffic">29</a>,<a href=3D"https://www.infobip.c=
+om/news/indias-rcs-adoption-surges-108-percent" rel=3D"noopener noreferrer" s=
+tyle=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"=
+_blank" title=3D"Infobip | India RCS growth">30</a></sup></td></tr><tr><td st=
+yle=3D"padding:0 0 5px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=3D"100%">=
+<tr><td bgcolor=3D"#5E34F1" style=3D"background-color:#5E34F1;width:3px;font-=
+size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5px 10px;font-fa=
+mily:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px;color:#201B=
+2D;"><strong style=3D"color:#5E34F1;letter-spacing:.5px;">SO WHAT?</strong> T=
+he most direct overlap in emerging markets and a Gartner Leader, with outcome=
+-priced agents arriving.</td></tr></table></td></tr><tr><td style=3D"padding:=
+0 0 5px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" style=3D"border-collapse:collapse;" width=3D"100%"><tr><td bgcolor=
+=3D"#B01E6E" style=3D"background-color:#B01E6E;width:3px;font-size:1px;" widt=
+h=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5px 10px;font-family:Arial, Hel=
+vetica, sans-serif;font-size:13px;line-height:20px;color:#201B2D;"><strong st=
+yle=3D"color:#B01E6E;letter-spacing:.5px;">CONSIDER</strong> Track outcome-pr=
+iced bundles in India and Southeast Asia.</td></tr></table></td></tr><tr><td =
+style=3D"padding:2px 0 11px;font-family:Arial, Helvetica, sans-serif;font-siz=
+e:12px;line-height:18px;color:#625C70;">Watch: outcome-priced bundles, region=
+al RCS volume, further acquisitions.</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">09</span>&nbsp; Sinc=
+h: messaging margins under pressure</td></tr><tr><td style=3D"padding:0 0 8px=
+;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px;col=
+or:#201B2D;">Q3 net sales SEK 7,085M, up 5% organic; gross margin about 34.6%=
+; adjusted EBITDA margin 13.7%; North America Tier-1 RCS coverage complete; J=
+onas Dahlberg confirmed CEO on 16 Nov. A Pathwire acquisition appears in one =
+draft watchlist but is unverified.<sup style=3D"font-size:10px;line-height:0;=
+vertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https://www.=
+placera.se/pressmeddelanden/sinch-sinch-reports-third-quarter-2026-results-co=
+ntinued-profitable-growth-with-americas-as-the-engine-20261105" rel=3D"noopen=
+er noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:b=
+old;" target=3D"_blank" title=3D"Sinch | Q3 2026 report">5</a>,<a href=3D"htt=
+ps://www.telecomtv.com/content/apis/jonas-dahlberg-appointed-ceo-of-sinch-567=
+01/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:under=
+line;font-weight:bold;" target=3D"_blank" title=3D"TelecomTV | Sinch CEO appo=
+intment">31</a></sup></td></tr><tr><td style=3D"padding:0 0 5px;"><table bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"b=
+order-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=3D=
+"background-color:#5E34F1;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><t=
+d style=3D"padding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif;fo=
+nt-size:13px;line-height:20px;color:#201B2D;"><strong style=3D"color:#5E34F1;=
+letter-spacing:.5px;">SO WHAT?</strong> A Gartner Leader growing 5% organical=
+ly shows how hard pure messaging growth is. Gupshup faces the same pressure.<=
+/td></tr></table></td></tr><tr><td style=3D"padding:0 0 5px;"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"bor=
+der-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"b=
+ackground-color:#B01E6E;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td =
+style=3D"padding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif;font=
+-size:13px;line-height:20px;color:#201B2D;"><strong style=3D"color:#B01E6E;le=
+tter-spacing:.5px;">CONSIDER</strong> Do not compete on message volume; compe=
+te on workflow value.</td></tr></table></td></tr><tr><td style=3D"padding:2px=
+ 0 11px;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:1=
+8px;color:#625C70;">Watch: North America RCS traffic, margin trend, Pathwire =
+confirmation.</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">10</span>&nbsp; Rout=
+e Mobile, Jio Haptik, Tanla: the India squeeze</td></tr><tr><td style=3D"padd=
+ing:0 0 8px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-heig=
+ht:20px;color:#201B2D;">Route Mobile (Proximus Global) bought Heltar, an AI c=
+hatbot and voice company, on 13 Jul and is a new Gartner Leader, though Proxi=
+mus Global Q3 revenue fell 2.0%. Jio charges for iPhone RCS from 1 Sep, and J=
+io Haptik sells small-business WhatsApp and voice agents from INR 10,000. Tan=
+la's Q2 FY27 revenue rose 25.3% (search-level), with digital platforms only 7=
+.7%. Gupshup's India entity FY25 revenue fell 5.3% and profit 51.9%.<sup styl=
+e=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-wei=
+ght:bold;"><a href=3D"https://www.medianews4u.com/?p=3D2512174" rel=3D"noopen=
+er noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:b=
+old;" target=3D"_blank" title=3D"MediaNews4U | Route Mobile acquires Heltar">=
+32</a>,<a href=3D"https://www.telecomtv.com/content/access-evolution/proximus=
+-group-financial-results-third-quarter-2026-56562/" rel=3D"noopener noreferre=
+r" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=
+=3D"_blank" title=3D"TelecomTV | Proximus Q3 2026">33</a>,<a href=3D"https://=
+www.cxtoday.com/service-management-connectivity/gartner-magic-quadrant-cpaas-=
+2026/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:und=
+erline;font-weight:bold;" target=3D"_blank" title=3D"CX Today | Gartner 2026 =
+CPaaS Magic Quadrant">26</a>,<a href=3D"https://inc42.com/buzz/jio-introduces=
+-new-rcs-business-messaging-rates-for-iphone-users-in-india/" rel=3D"noopener=
+ noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bol=
+d;" target=3D"_blank" title=3D"Inc42 | Jio iPhone RCS charges">34</a>,<a href=
+=3D"https://tecknexus.com/jio-haptik-whatsapp-ai-agents-for-smbs-from-=E2=82=
+=B910000/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration=
+:underline;font-weight:bold;" target=3D"_blank" title=3D"TeckNexus | Jio Hapt=
+ik SMB agents">35</a>,<a href=3D"https://www.angelone.in/news/stocks/tanla-pl=
+atforms-share-price-in-focus-reports-25-3-revenue-growth-in-q2fy27" rel=3D"no=
+opener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weig=
+ht:bold;" target=3D"_blank" title=3D"Angel One | Tanla Q2 FY27">36</a>,<a hre=
+f=3D"https://entrackr.com/news/fidelity-slashes-gupshups-valuation-further-to=
+-300-mn-11448042" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-dec=
+oration:underline;font-weight:bold;" target=3D"_blank" title=3D"Entrackr | Fi=
+delity mark on Gupshup">6</a></sup></td></tr><tr><td style=3D"padding:0 0 5px=
+;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentati=
+on" style=3D"border-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D"#5E=
+34F1" style=3D"background-color:#5E34F1;width:3px;font-size:1px;" width=3D"3"=
+>&nbsp;</td><td style=3D"padding:5px 0 5px 10px;font-family:Arial, Helvetica,=
+ sans-serif;font-size:13px;line-height:20px;color:#201B2D;"><strong style=3D"=
+color:#5E34F1;letter-spacing:.5px;">SO WHAT?</strong> Gupshup's home market i=
+s squeezed from below by Jio's small-business bundle and from the carrier sid=
+e by roll-ups, and Gartner placement favors rivals.</td></tr></table></td></t=
+r><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" wid=
+th=3D"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"background-color:#B01E6E;wid=
+th:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:5px 0 5px =
+10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:20px=
+;color:#201B2D;"><strong style=3D"color:#B01E6E;letter-spacing:.5px;">CONSIDE=
+R</strong> Sell enterprise multilingual voice, consent tooling and RCS; leave=
+ small-business bots to Meta and Jio.</td></tr></table></td></tr><tr><td styl=
+e=3D"padding:2px 0 11px;font-family:Arial, Helvetica, sans-serif;font-size:12=
+px;line-height:18px;color:#625C70;">Watch: Airtel and Vi RCS pricing, further=
+ India roll-ups, Gartner coverage.</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">11</span>&nbsp; Yell=
+ow.ai, Kore.ai, Cognigy, Ada: platforms folding into suites</td></tr><tr><td =
+style=3D"padding:0 0 8px;font-family:Arial, Helvetica, sans-serif;font-size:1=
+3px;line-height:20px;color:#201B2D;">Yellow.ai agreed a SPAC merger on 3 Aug =
+at about $550M pro forma (about $300M pre-money on $34.8M revenue). NiCE boug=
+ht Cognigy for $955M and launched speech-to-speech on 12 Nov. Ada is merging =
+with Dialpad (4 Nov) after reporting 12x voice ARR growth. Kore.ai took a str=
+ategic investment from AllianceBernstein on 27 Jan.<sup style=3D"font-size:10=
+px;line-height:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a hre=
+f=3D"https://www.cmswire.com/contact-center/inside-yellow-ais-550m-ipo-target=
+-and-vision-to-transform-legacy-call-centers-with-ai/" rel=3D"noopener norefe=
+rrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" tar=
+get=3D"_blank" title=3D"CMSWire | Yellow.ai SPAC">37</a>,<a href=3D"https://w=
+ww.cmswire.com/contact-center/nice-launches-next-generation-cognigy-with-reus=
+able-skills-and-decision-tracing/" rel=3D"noopener noreferrer" style=3D"color=
+:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=
+=3D"CMSWire | NiCE Cognigy">38</a>,<a href=3D"https://www.cmswire.com/contact=
+-center/dialpad-merges-with-ada-to-forge-agentic-cx-platform/" rel=3D"noopene=
+r noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bo=
+ld;" target=3D"_blank" title=3D"CMSWire | Ada and Dialpad">39</a>,<a href=3D"=
+https://www.kore.ai/news/kore-ai-secures-strategic-growth-investment-from-all=
+iancebernstein-to-scale-the-next-phase-of-agentic-enterprise-ai" rel=3D"noope=
+ner noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:=
+bold;" target=3D"_blank" title=3D"Kore.ai | AllianceBernstein investment">40<=
+/a></sup></td></tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collap=
+se:collapse;" width=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=3D"background-=
+color:#5E34F1;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"p=
+adding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px=
+;line-height:20px;color:#201B2D;"><strong style=3D"color:#5E34F1;letter-spaci=
+ng:.5px;">SO WHAT?</strong> Standalone conversational platforms are being abs=
+orbed into suites or listed, so buyers will have fewer independent options.</=
+td></tr></table></td></tr><tr><td style=3D"padding:0 0 5px;"><table border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border=
+-collapse:collapse;" width=3D"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"back=
+ground-color:#B01E6E;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td sty=
+le=3D"padding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif;font-si=
+ze:13px;line-height:20px;color:#201B2D;"><strong style=3D"color:#B01E6E;lette=
+r-spacing:.5px;">CONSIDER</strong> Track the SPAC close and Yellow.ai's plann=
+ed BPO acquisitions in India.</td></tr></table></td></tr><tr><td style=3D"pad=
+ding:2px 0 11px;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-=
+height:18px;color:#625C70;">Watch: Yellow.ai SPAC close, Dialpad-Ada integrat=
+ion, new suite deals.</td></tr></table></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-t=
+op:1px solid #E9E4F1;" width=3D"100%"><tr><td style=3D"padding:13px 0 3px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:22px;font-we=
+ight:bold;color:#201B2D;"><span style=3D"color:#5E34F1;">12</span>&nbsp; Bird=
+, Bandwidth, Vonage, Plivo: price floor and possible exits</td></tr><tr><td s=
+tyle=3D"padding:0 0 8px;font-family:Arial, Helvetica, sans-serif;font-size:13=
+px;line-height:20px;color:#201B2D;">Bird cut headcount from over 1,000 to abo=
+ut 120, raised a $450M debt facility for shareholder liquidity and reposition=
+ed around AI agents. Bandwidth's Q3 revenue was $234M (+22%), including about=
+ $76M of implied pass-through surcharge. Vonage (Ericsson) is back among Gart=
+ner's Leaders. Plivo is reported at $0.0077 per US SMS segment (May 2026; unv=
+erified, no source opened).<sup style=3D"font-size:10px;line-height:0;vertica=
+l-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https://tech.eu/202=
+6/09/23/bird-raises-450m-in-debt-headcount-cut-from-1000-to-120/" rel=3D"noop=
+ener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight=
+:bold;" target=3D"_blank" title=3D"Tech.eu | Bird debt facility">41</a>,<a hr=
+ef=3D"https://www.sec.gov/Archives/edgar/data/0001514416/000151441626000080/q=
+320268kexh991.htm" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-de=
+coration:underline;font-weight:bold;" target=3D"_blank" title=3D"Bandwidth | =
+Q3 2026 results">42</a>,<a href=3D"https://www.cxtoday.com/service-management=
+-connectivity/gartner-magic-quadrant-cpaas-2026/" rel=3D"noopener noreferrer"=
+ style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=
+=3D"_blank" title=3D"CX Today | Gartner 2026 CPaaS Magic Quadrant">26</a></su=
+p></td></tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:coll=
+apse;" width=3D"100%"><tr><td bgcolor=3D"#5E34F1" style=3D"background-color:#=
+5E34F1;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"padding:=
+5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-h=
+eight:20px;color:#201B2D;"><strong style=3D"color:#5E34F1;letter-spacing:.5px=
+;">SO WHAT?</strong> Bird shows how a lean, AI-run operation can undercut inc=
+umbents. This group sets the SMS price floor and may supply exits.</td></tr><=
+/table></td></tr><tr><td style=3D"padding:0 0 5px;"><table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse=
+:collapse;" width=3D"100%"><tr><td bgcolor=3D"#B01E6E" style=3D"background-co=
+lor:#B01E6E;width:3px;font-size:1px;" width=3D"3">&nbsp;</td><td style=3D"pad=
+ding:5px 0 5px 10px;font-family:Arial, Helvetica, sans-serif;font-size:13px;l=
+ine-height:20px;color:#201B2D;"><strong style=3D"color:#B01E6E;letter-spacing=
+:.5px;">CONSIDER</strong> Do not chase SMS price; watch Bird for a sale or as=
+set sale.</td></tr></table></td></tr><tr><td style=3D"padding:2px 0 11px;font=
+-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#6=
+25C70;">Watch: Bird sale or exit, SMS price moves, Ericsson's Vonage decision=
+s.</td></tr></table></td></tr>
+<tr><td  style=3D"font-family:Arial, Helvetica, sans-serif;font-size:15px;lin=
+e-height:23px;color:#201B2D;padding:20px 28px 6px;"><h2 style=3D"font-family:=
+Arial, Helvetica, sans-serif;font-size:17px;line-height:23px;color:#5E34F1;ma=
+rgin:0;font-weight:bold;">Valuation marks: keep denominators separate</h2></t=
+d></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=
+=3D"100%"><tr><td style=3D"padding:7px 8px;font-family:Arial, Helvetica, sans=
+-serif;font-size:11px;line-height:16px;font-weight:bold;color:#5E34F1;backgro=
+und-color:#F6F3FF;border-bottom:1px solid #E9E4F1;">Company</td><td style=3D"=
+padding:7px 8px;font-family:Arial, Helvetica, sans-serif;font-size:11px;line-=
+height:16px;font-weight:bold;color:#5E34F1;background-color:#F6F3FF;border-bo=
+ttom:1px solid #E9E4F1;">Valuation basis</td><td style=3D"padding:7px 8px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:11px;line-height:16px;font-we=
+ight:bold;color:#5E34F1;background-color:#F6F3FF;border-bottom:1px solid #E9E=
+4F1;">Denominator</td><td style=3D"padding:7px 8px;font-family:Arial, Helveti=
+ca, sans-serif;font-size:11px;line-height:16px;font-weight:bold;color:#5E34F1=
+;background-color:#F6F3FF;border-bottom:1px solid #E9E4F1;">Multiple</td></tr=
+><tr><td valign=3D"top" style=3D"padding:7px 8px;font-family:Arial, Helvetica=
+, sans-serif;font-size:12px;line-height:17px;color:#201B2D;border-bottom:1px =
+solid #E9E4F1;"><strong>Sierra</strong><sup style=3D"font-size:10px;line-heig=
+ht:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https:/=
+/techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-=
+as-demand-for-ai-in-cx-takes-off/" rel=3D"noopener noreferrer" style=3D"color=
+:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=
+=3D"TechCrunch | Sierra Series F">10</a></sup></td><td valign=3D"top" style=
+=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;font-size:12px;l=
+ine-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1;">$30B Series F=
+, Nov 2026</td><td valign=3D"top" style=3D"padding:7px 8px;font-family:Arial,=
+ Helvetica, sans-serif;font-size:12px;line-height:17px;color:#201B2D;border-b=
+ottom:1px solid #E9E4F1;">&gt;$400M run-rate revenue</td><td valign=3D"top" s=
+tyle=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;font-size:12=
+px;line-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1;"><strong>&=
+lt; 75x</strong></td></tr><tr><td valign=3D"top" style=3D"padding:7px 8px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:17px;color:#=
+201B2D;border-bottom:1px solid #E9E4F1;"><strong>ElevenLabs</strong><sup styl=
+e=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-wei=
+ght:bold;"><a href=3D"https://elevenlabs.io/blog/series-d" rel=3D"noopener no=
+referrer" style=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;"=
+ target=3D"_blank" title=3D"ElevenLabs | Series D">20</a></sup></td><td valig=
+n=3D"top" style=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;f=
+ont-size:12px;line-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1;=
+">$11B Series D, Feb 2026</td><td valign=3D"top" style=3D"padding:7px 8px;fon=
+t-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:17px;color:#=
+201B2D;border-bottom:1px solid #E9E4F1;">&gt;$330M ARR, end-2025</td><td vali=
+gn=3D"top" style=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;=
+font-size:12px;line-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1=
+;"><strong>&lt; 33x</strong></td></tr><tr><td valign=3D"top" style=3D"padding=
+:7px 8px;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:=
+17px;color:#201B2D;border-bottom:1px solid #E9E4F1;"><strong>Salesforce / Fin=
+</strong><sup style=3D"font-size:10px;line-height:0;vertical-align:super;colo=
+r:#5E34F1;font-weight:bold;"><a href=3D"https://investor.salesforce.com/news/=
+news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Fin/defaul=
+t.aspx" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:un=
+derline;font-weight:bold;" target=3D"_blank" title=3D"Salesforce | Fin acquis=
+ition">16</a></sup></td><td valign=3D"top" style=3D"padding:7px 8px;font-fami=
+ly:Arial, Helvetica, sans-serif;font-size:12px;line-height:17px;color:#201B2D=
+;border-bottom:1px solid #E9E4F1;">~$3.6B acquisition, Sep 2026</td><td valig=
+n=3D"top" style=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;f=
+ont-size:12px;line-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1;=
+">~$400M ARR (secondary)</td><td valign=3D"top" style=3D"padding:7px 8px;font=
+-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:17px;color:#2=
+01B2D;border-bottom:1px solid #E9E4F1;"><strong>~ 9x</strong></td></tr><tr><t=
+d valign=3D"top" style=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-=
+serif;font-size:12px;line-height:17px;color:#201B2D;border-bottom:1px solid #=
+E9E4F1;"><strong>Yellow.ai</strong><sup style=3D"font-size:10px;line-height:0=
+;vertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https://www=
+.cmswire.com/contact-center/inside-yellow-ais-550m-ipo-target-and-vision-to-t=
+ransform-legacy-call-centers-with-ai/" rel=3D"noopener noreferrer" style=3D"c=
+olor:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" t=
+itle=3D"CMSWire | Yellow.ai SPAC">37</a></sup></td><td valign=3D"top" style=
+=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;font-size:12px;l=
+ine-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1;">~$300M pre-mo=
+ney in SPAC</td><td valign=3D"top" style=3D"padding:7px 8px;font-family:Arial=
+, Helvetica, sans-serif;font-size:12px;line-height:17px;color:#201B2D;border-=
+bottom:1px solid #E9E4F1;">$34.8M revenue, FY to Jan 2026</td><td valign=3D"t=
+op" style=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;font-si=
+ze:12px;line-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1;"><str=
+ong>~ 8.6x</strong></td></tr><tr><td valign=3D"top" style=3D"padding:7px 8px;=
+font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:17px;colo=
+r:#201B2D;border-bottom:1px solid #E9E4F1;"><strong>Gupshup</strong><sup styl=
+e=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34F1;font-wei=
+ght:bold;"><a href=3D"https://entrackr.com/news/fidelity-slashes-gupshups-val=
+uation-further-to-300-mn-11448042" rel=3D"noopener noreferrer" style=3D"color=
+:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=
+=3D"Entrackr | Fidelity mark on Gupshup">6</a></sup></td><td valign=3D"top" s=
+tyle=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;font-size:12=
+px;line-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1;">$280-300M=
+ Fidelity mark</td><td valign=3D"top" style=3D"padding:7px 8px;font-family:Ar=
+ial, Helvetica, sans-serif;font-size:12px;line-height:17px;color:#201B2D;bord=
+er-bottom:1px solid #E9E4F1;">~$350M claimed revenue</td><td valign=3D"top" s=
+tyle=3D"padding:7px 8px;font-family:Arial, Helvetica, sans-serif;font-size:12=
+px;line-height:17px;color:#201B2D;border-bottom:1px solid #E9E4F1;"><strong>~=
+ 0.8-0.86x</strong></td></tr></table><p style=3D"font-family:Arial, Helvetica=
+, sans-serif;font-size:11px;line-height:17px;color:#625C70;margin:6px 0 0;">K=
+eep deal type and denominator separate. ElevenLabs' $22B tender is not divide=
+d by 2025 ARR. The Gupshup mark is investor-implied, not a financing, and its=
+ revenue is a management claim. Multiples are our arithmetic.</p></td></tr>
+<tr><td  style=3D"font-family:Arial, Helvetica, sans-serif;font-size:15px;lin=
+e-height:23px;color:#201B2D;padding:20px 28px 6px;"><h2 style=3D"font-family:=
+Arial, Helvetica, sans-serif;font-size:17px;line-height:23px;color:#5E34F1;ma=
+rgin:0;font-weight:bold;">Triggers for the next quarter</h2></td></tr>
+<tr><td style=3D"padding:0 28px;"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=
+=3D"100%"><tr><td valign=3D"top" style=3D"width:128px;padding:7px 8px 7px 0;f=
+ont-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;font-=
+weight:bold;color:#5E34F1;border-bottom:1px solid #E9E4F1;" width=3D"128">31 =
+Dec 2026</td><td valign=3D"top" style=3D"padding:7px 0;font-family:Arial, Hel=
+vetica, sans-serif;font-size:13px;line-height:19px;color:#201B2D;border-botto=
+m:1px solid #E9E4F1;">Gupshup India accounts must be on INR billing; non-INR =
+accounts stop delivering from 1 Jan 2027.<sup style=3D"font-size:10px;line-he=
+ight:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https=
+://developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing" rel=3D"n=
+oopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-wei=
+ght:bold;" target=3D"_blank" title=3D"Meta | WhatsApp pricing updates">1</a><=
+/sup></td></tr><tr><td valign=3D"top" style=3D"width:128px;padding:7px 8px 7p=
+x 0;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;=
+font-weight:bold;color:#5E34F1;border-bottom:1px solid #E9E4F1;" width=3D"128=
+">1 Jan 2027</td><td valign=3D"top" style=3D"padding:7px 0;font-family:Arial,=
+ Helvetica, sans-serif;font-size:13px;line-height:19px;color:#201B2D;border-b=
+ottom:1px solid #E9E4F1;">Meta's USD rate card lowers India and Indonesia rat=
+es; the INR card leaves India unchanged.<sup style=3D"font-size:10px;line-hei=
+ght:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https:=
+//developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing" rel=3D"no=
+opener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weig=
+ht:bold;" target=3D"_blank" title=3D"Meta | WhatsApp pricing updates">1</a></=
+sup></td></tr><tr><td valign=3D"top" style=3D"width:128px;padding:7px 8px 7px=
+ 0;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;f=
+ont-weight:bold;color:#5E34F1;border-bottom:1px solid #E9E4F1;" width=3D"128"=
+>Q1 2027 (fiscal Q1 FY28 for Cresta)</td><td valign=3D"top" style=3D"padding:=
+7px 0;font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:19p=
+x;color:#201B2D;border-bottom:1px solid #E9E4F1;">Salesforce closes Braze and=
+ Cresta; Cresta close is expected in Salesforce's first fiscal quarter of 202=
+8.<sup style=3D"font-size:10px;line-height:0;vertical-align:super;color:#5E34=
+F1;font-weight:bold;"><a href=3D"https://www.sec.gov/Archives/edgar/data/1108=
+524/000110852426000260/crm-20261031.htm" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_blank"=
+ title=3D"Salesforce | 31 Oct 2026 10-Q">3</a></sup></td></tr><tr><td valign=
+=3D"top" style=3D"width:128px;padding:7px 8px 7px 0;font-family:Arial, Helvet=
+ica, sans-serif;font-size:12px;line-height:18px;font-weight:bold;color:#5E34F=
+1;border-bottom:1px solid #E9E4F1;" width=3D"128">Pending</td><td valign=3D"t=
+op" style=3D"padding:7px 0;font-family:Arial, Helvetica, sans-serif;font-size=
+:13px;line-height:19px;color:#201B2D;border-bottom:1px solid #E9E4F1;">Yellow=
+.ai SPAC close and first trading multiple.<sup style=3D"font-size:10px;line-h=
+eight:0;vertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"http=
+s://www.cmswire.com/contact-center/inside-yellow-ais-550m-ipo-target-and-visi=
+on-to-transform-legacy-call-centers-with-ai/" rel=3D"noopener noreferrer" sty=
+le=3D"color:#5E34F1;text-decoration:underline;font-weight:bold;" target=3D"_b=
+lank" title=3D"CMSWire | Yellow.ai SPAC">37</a></sup></td></tr><tr><td valign=
+=3D"top" style=3D"width:128px;padding:7px 8px 7px 0;font-family:Arial, Helvet=
+ica, sans-serif;font-size:12px;line-height:18px;font-weight:bold;color:#5E34F=
+1;border-bottom:1px solid #E9E4F1;" width=3D"128">Ongoing</td><td valign=3D"t=
+op" style=3D"padding:7px 0;font-family:Arial, Helvetica, sans-serif;font-size=
+:13px;line-height:19px;color:#201B2D;border-bottom:1px solid #E9E4F1;">Sierra=
+ India, Southeast Asia, voice or partner moves; Airtel and Vi RCS charges; De=
+cagon's next round (unconfirmed).<sup style=3D"font-size:10px;line-height:0;v=
+ertical-align:super;color:#5E34F1;font-weight:bold;"><a href=3D"https://techc=
+runch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-dem=
+and-for-ai-in-cx-takes-off/" rel=3D"noopener noreferrer" style=3D"color:#5E34=
+F1;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Te=
+chCrunch | Sierra Series F">10</a>,<a href=3D"https://inc42.com/buzz/jio-intr=
+oduces-new-rcs-business-messaging-rates-for-iphone-users-in-india/" rel=3D"no=
+opener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;font-weig=
+ht:bold;" target=3D"_blank" title=3D"Inc42 | Jio iPhone RCS charges">34</a>,<=
+a href=3D"https://siliconangle.com/2026/01/28/decagon-ai-raises-250m-4-5b-val=
+uation-scale-ai-concierge" rel=3D"noopener noreferrer" style=3D"color:#5E34F1=
+;text-decoration:underline;font-weight:bold;" target=3D"_blank" title=3D"Sili=
+conANGLE | Decagon $4.5B">13</a></sup></td></tr></table></td></tr>
+<tr><td  style=3D"font-family:Arial, Helvetica, sans-serif;font-size:15px;lin=
+e-height:23px;color:#201B2D;padding:14px 28px 18px;"><p style=3D"font-size:11=
+px;line-height:17px;color:#625C70;margin:0;">Recommendations are analyst judg=
+ments, not company commitments. Figures are as of 8 Dec 2026; sources marked =
+search-level were not opened in full.</p></td></tr>
+<tr><td style=3D"padding:0 28px 8px;font-family:Arial, Helvetica, sans-serif;=
+"><h2 style=3D"border-top:2px solid #5E34F1;padding-top:17px;margin:0 0 9px;f=
+ont-family:Arial, Helvetica, sans-serif;font-size:17px;line-height:23px;color=
+:#5E34F1;">Works Cited</h2><p style=3D"font-size:11px;line-height:17px;color:=
+#625C70;margin:0;">Evidence cutoff: December 8, 2026. Only sources cited here=
+ are listed; numbering is local to this email. Superscript numbers open the s=
+ource directly. Search-level sources were not opened in full.</p></td></tr>
+<tr><td style=3D"padding:3px 28px 9px;font-family:Arial, Helvetica, sans-seri=
+f;"><div style=3D"border:1px solid #E5DEF8;border-radius:8px;background:#FCFA=
+FF;overflow:hidden;"><div style=3D"padding:11px 13px;font-size:13px;line-heig=
+ht:19px;font-weight:bold;color:#5E34F1;font-family:Arial, Helvetica, sans-ser=
+if;">Platform policy &amp; channel economics <span style=3D"font-size:11px;fo=
+nt-weight:normal;color:#625C70;">(4 references)</span></div><div style=3D"pad=
+ding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans=
+-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"=
+><a id=3D"ref-1" name=3D"ref-1" style=3D"color:#5E34F1;font-weight:bold;text-=
+decoration:none;">[1]</a> <a href=3D"https://developers.facebook.com/docs/wha=
+tsapp/pricing/updates-to-pricing" rel=3D"noopener noreferrer" style=3D"color:=
+#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">=
+Meta | WhatsApp pricing updates</a> &mdash; Primary documentation: INR billin=
+g deadline (31 Dec 2026), 1 Jan 2027 USD rate changes for India and Indonesia=
+.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-famil=
+y:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;=
+overflow-wrap:anywhere;"><a id=3D"ref-7" name=3D"ref-7" style=3D"color:#5E34F=
+1;font-weight:bold;text-decoration:none;">[7]</a> <a href=3D"https://techcrun=
+ch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globa=
+lly/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:unde=
+rline;overflow-wrap:anywhere;" target=3D"_blank">TechCrunch | Meta Business A=
+gent global launch</a> &mdash; Secondary launch coverage dated 3 Jun 2026; re=
+ports $2 per million tokens.</div><div style=3D"padding:8px 12px;border-top:1=
+px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line=
+-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-8" name=3D"r=
+ef-8" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[8]</a> =
+<a href=3D"https://support.gupshup.io/hc/en-us/articles/62362400519705-WhatsA=
+pp-Service-Messages-Pricing-w-e-f-01-Oct-2026" rel=3D"noopener noreferrer" st=
+yle=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" targe=
+t=3D"_blank">Gupshup support | Oct 2026 service billing</a> &mdash; Primary v=
+endor documentation: first 1,000 service messages per number free; no free ut=
+ility category; waivers.</div><div style=3D"padding:8px 12px;border-top:1px s=
+olid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-hei=
+ght:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-9" name=3D"ref-9=
+" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[9]</a> <a h=
+ref=3D"https://developers.facebook.com/documentation/meta-business-agent/chan=
+gelog/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:un=
+derline;overflow-wrap:anywhere;" target=3D"_blank">Meta Business Agent change=
+log | Dec 2</a> &mdash; Primary documentation: enterprise connectors and part=
+ner attribution; not commercial terms.</div></div></td></tr>
+<tr><td style=3D"padding:3px 28px 9px;font-family:Arial, Helvetica, sans-seri=
+f;"><div style=3D"border:1px solid #E5DEF8;border-radius:8px;background:#FCFA=
+FF;overflow:hidden;"><div style=3D"padding:11px 13px;font-size:13px;line-heig=
+ht:19px;font-weight:bold;color:#5E34F1;font-family:Arial, Helvetica, sans-ser=
+if;">AI-agent leaders &amp; consolidation <span style=3D"font-size:11px;font-=
+weight:normal;color:#625C70;">(16 references)</span></div><div style=3D"paddi=
+ng:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-s=
+erif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><=
+a id=3D"ref-2" name=3D"ref-2" style=3D"color:#5E34F1;font-weight:bold;text-de=
+coration:none;">[2]</a> <a href=3D"https://sierra.ai/blog/series-f-30b" rel=
+=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;ove=
+rflow-wrap:anywhere;" target=3D"_blank">Sierra | Series F announcement</a> &m=
+dash; Primary issuer: $1.75B at $30B, 23 Nov 2026.</div><div style=3D"padding=
+:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-ser=
+if;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a =
+id=3D"ref-3" name=3D"ref-3" style=3D"color:#5E34F1;font-weight:bold;text-deco=
+ration:none;">[3]</a> <a href=3D"https://www.sec.gov/Archives/edgar/data/1108=
+524/000110852426000260/crm-20261031.htm" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_=
+blank">Salesforce | 31 Oct 2026 10-Q</a> &mdash; Primary filing: Braze about =
+$5.7B EV and Cresta about $2.7B cash, both pending.</div><div style=3D"paddin=
+g:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-se=
+rif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a=
+ id=3D"ref-10" name=3D"ref-10" style=3D"color:#5E34F1;font-weight:bold;text-d=
+ecoration:none;">[10]</a> <a href=3D"https://techcrunch.com/2026/11/23/sierra=
+-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/=
+" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underlin=
+e;overflow-wrap:anywhere;" target=3D"_blank">TechCrunch | Sierra Series F</a>=
+ &mdash; Independent coverage; run-rate revenue above $400M reported, not aud=
+ited.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-f=
+amily:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201=
+B2D;overflow-wrap:anywhere;"><a id=3D"ref-11" name=3D"ref-11" style=3D"color:=
+#5E34F1;font-weight:bold;text-decoration:none;">[11]</a> <a href=3D"https://t=
+echcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-=
+gets-serious" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decorat=
+ion:underline;overflow-wrap:anywhere;" target=3D"_blank">TechCrunch | Sierra =
+$950M round</a> &mdash; Independent coverage: $950M at above $15B, 4 May 2026=
+ (another outlet reports $15.8B).</div><div style=3D"padding:8px 12px;border-=
+top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px=
+;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-12" nam=
+e=3D"ref-12" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[=
+12]</a> <a href=3D"https://www.cmswire.com/contact-center/sierra-hits-30b-val=
+uation-on-175b-series-f/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;=
+text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">CMSWire =
+| Sierra Series F</a> &mdash; Secondary; customers, outcome pricing and Europ=
+e/Asia expansion plans. India not mentioned.</div><div style=3D"padding:8px 1=
+2px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;fon=
+t-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"=
+ref-13" name=3D"ref-13" style=3D"color:#5E34F1;font-weight:bold;text-decorati=
+on:none;">[13]</a> <a href=3D"https://siliconangle.com/2026/01/28/decagon-ai-=
+raises-250m-4-5b-valuation-scale-ai-concierge" rel=3D"noopener noreferrer" st=
+yle=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" targe=
+t=3D"_blank">SiliconANGLE | Decagon $4.5B</a> &mdash; Secondary: $250M Series=
+ D at $4.5B, 28 Jan 2026; chat, email and voice on one engine. A later $5B ro=
+und is unconfirmed.</div><div style=3D"padding:8px 12px;border-top:1px solid =
+#EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:1=
+8px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-14" name=3D"ref-14" s=
+tyle=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[14]</a> <a hre=
+f=3D"https://www.parloa.com/parloa-in-the-press/parloa-valued-at-3-billion-wi=
+th-350m-series-d/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-de=
+coration:underline;overflow-wrap:anywhere;" target=3D"_blank">Parloa | $350M =
+Series D</a> &mdash; Company page: $350M at $3B, 15 Jan 2026; US and Europe f=
+ocus.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-f=
+amily:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201=
+B2D;overflow-wrap:anywhere;"><a id=3D"ref-15" name=3D"ref-15" style=3D"color:=
+#5E34F1;font-weight:bold;text-decoration:none;">[15]</a> <a href=3D"https://s=
+acra.com/c/decagon/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-=
+decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Sacra | Decag=
+on profile</a> &mdash; Aggregator; the ~$35M ARR figure is low confidence and=
+ unconfirmed by the company.</div><div style=3D"padding:8px 12px;border-top:1=
+px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line=
+-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-16" name=3D"=
+ref-16" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[16]</=
+a> <a href=3D"https://investor.salesforce.com/news/news-details/2026/Salesfor=
+ce-Signs-Definitive-Agreement-to-Acquire-Fin/default.aspx" rel=3D"noopener no=
+referrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anyw=
+here;" target=3D"_blank">Salesforce | Fin acquisition</a> &mdash; Primary ann=
+ouncement: about $3.6B.</div><div style=3D"padding:8px 12px;border-top:1px so=
+lid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-heig=
+ht:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-17" name=3D"ref-1=
+7" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[17]</a> <a=
+ href=3D"https://investor.salesforce.com/news/news-details/2026/Salesforce-Co=
+mpletes-Acquisition-of-Fin/default.aspx" rel=3D"noopener noreferrer" style=3D=
+"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_=
+blank">Salesforce | Fin completion</a> &mdash; Primary: closed 10 Sep 2026.</=
+div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:A=
+rial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;ove=
+rflow-wrap:anywhere;"><a id=3D"ref-18" name=3D"ref-18" style=3D"color:#5E34F1=
+;font-weight:bold;text-decoration:none;">[18]</a> <a href=3D"https://investor=
+.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-=
+to-Acquire-Braze/default.aspx" rel=3D"noopener noreferrer" style=3D"color:#5E=
+34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Sal=
+esforce | Braze agreement</a> &mdash; Primary announcement, 20 Oct 2026; abou=
+t $5.66B enterprise value; pending.</div><div style=3D"padding:8px 12px;borde=
+r-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12=
+px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-19" n=
+ame=3D"ref-19" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;"=
+>[19]</a> <a href=3D"https://fin.ai/help/en/articles/13975800-fin-pricing-out=
+comes" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:und=
+erline;overflow-wrap:anywhere;" target=3D"_blank">Fin | outcome pricing polic=
+y</a> &mdash; Primary product documentation: $0.99 per outcome; outcomes incl=
+ude a qualifying resolution or procedural handoff.</div><div style=3D"padding=
+:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-ser=
+if;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a =
+id=3D"ref-37" name=3D"ref-37" style=3D"color:#5E34F1;font-weight:bold;text-de=
+coration:none;">[37]</a> <a href=3D"https://www.cmswire.com/contact-center/in=
+side-yellow-ais-550m-ipo-target-and-vision-to-transform-legacy-call-centers-w=
+ith-ai/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:u=
+nderline;overflow-wrap:anywhere;" target=3D"_blank">CMSWire | Yellow.ai SPAC<=
+/a> &mdash; Secondary: about $550M pro forma, about $300M pre-money, $34.8M r=
+evenue (year to Jan 2026); pending close.</div><div style=3D"padding:8px 12px=
+;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-s=
+ize:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref=
+-38" name=3D"ref-38" style=3D"color:#5E34F1;font-weight:bold;text-decoration:=
+none;">[38]</a> <a href=3D"https://www.cmswire.com/contact-center/nice-launch=
+es-next-generation-cognigy-with-reusable-skills-and-decision-tracing/" rel=3D=
+"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overfl=
+ow-wrap:anywhere;" target=3D"_blank">CMSWire | NiCE Cognigy</a> &mdash; Secon=
+dary: $955M acquisition (closed Sep 2025); speech-to-speech launch 12 Nov 202=
+6.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-fami=
+ly:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D=
+;overflow-wrap:anywhere;"><a id=3D"ref-39" name=3D"ref-39" style=3D"color:#5E=
+34F1;font-weight:bold;text-decoration:none;">[39]</a> <a href=3D"https://www.=
+cmswire.com/contact-center/dialpad-merges-with-ada-to-forge-agentic-cx-platfo=
+rm/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:under=
+line;overflow-wrap:anywhere;" target=3D"_blank">CMSWire | Ada and Dialpad</a>=
+ &mdash; Secondary: merger announced 4 Nov 2026, terms undisclosed; deal-valu=
+e reports of $430M and $600M are unverified.</div><div style=3D"padding:8px 1=
+2px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;fon=
+t-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"=
+ref-40" name=3D"ref-40" style=3D"color:#5E34F1;font-weight:bold;text-decorati=
+on:none;">[40]</a> <a href=3D"https://www.kore.ai/news/kore-ai-secures-strate=
+gic-growth-investment-from-alliancebernstein-to-scale-the-next-phase-of-agent=
+ic-enterprise-ai" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-dec=
+oration:underline;overflow-wrap:anywhere;" target=3D"_blank">Kore.ai | Allian=
+ceBernstein investment</a> &mdash; Primary release, 27 Jan 2026; amount undis=
+closed.</div></div></td></tr>
+<tr><td style=3D"padding:3px 28px 9px;font-family:Arial, Helvetica, sans-seri=
+f;"><div style=3D"border:1px solid #E5DEF8;border-radius:8px;background:#FCFA=
+FF;overflow:hidden;"><div style=3D"padding:11px 13px;font-size:13px;line-heig=
+ht:19px;font-weight:bold;color:#5E34F1;font-family:Arial, Helvetica, sans-ser=
+if;">Voice AI <span style=3D"font-size:11px;font-weight:normal;color:#625C70;=
+">(5 references)</span></div><div style=3D"padding:8px 12px;border-top:1px so=
+lid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-heig=
+ht:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-20" name=3D"ref-2=
+0" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[20]</a> <a=
+ href=3D"https://elevenlabs.io/blog/series-d" rel=3D"noopener noreferrer" sty=
+le=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=
+=3D"_blank">ElevenLabs | Series D</a> &mdash; Primary issuer: $500M at $11B (=
+Feb 2026); ARR above $330M at end-2025; Bengaluru go-to-market team.</div><di=
+v style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, H=
+elvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-w=
+rap:anywhere;"><a id=3D"ref-21" name=3D"ref-21" style=3D"color:#5E34F1;font-w=
+eight:bold;text-decoration:none;">[21]</a> <a href=3D"https://elevenlabs.io/b=
+log/tender-22bn" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-deco=
+ration:underline;overflow-wrap:anywhere;" target=3D"_blank">ElevenLabs | empl=
+oyee tender</a> &mdash; Primary issuer: $300M employee tender at $22B, 30 Sep=
+ 2026; secondary sale, not new capital; 55% enterprise revenue.</div><div sty=
+le=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvet=
+ica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:a=
+nywhere;"><a id=3D"ref-22" name=3D"ref-22" style=3D"color:#5E34F1;font-weight=
+:bold;text-decoration:none;">[22]</a> <a href=3D"https://www.retellai.com/blo=
+g/retell-100m-revenue-run-rate" rel=3D"noopener noreferrer" style=3D"color:#5=
+E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Re=
+tell | $100M run rate</a> &mdash; Company-reported annualized run rate, 12 No=
+v 2026; not audited ARR. Its funding total is inconsistent across sources.</d=
+iv><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Ar=
+ial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;over=
+flow-wrap:anywhere;"><a id=3D"ref-23" name=3D"ref-23" style=3D"color:#5E34F1;=
+font-weight:bold;text-decoration:none;">[23]</a> <a href=3D"https://techcrunc=
+h.com/2026/05/12/vapi-hits-500m-valuation-as-amazon-ring-chose-its-ai-platfor=
+m-over-40-rivals/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-de=
+coration:underline;overflow-wrap:anywhere;" target=3D"_blank">TechCrunch | Va=
+pi valuation</a> &mdash; Independent coverage, 12 May 2026: $50M round at abo=
+ut $500M (valuation from one anonymous source).</div><div style=3D"padding:8p=
+x 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;=
+font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=
+=3D"ref-24" name=3D"ref-24" style=3D"color:#5E34F1;font-weight:bold;text-deco=
+ration:none;">[24]</a> <a href=3D"https://www.gupshup.ai/voice-ai-agents" rel=
+=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;ove=
+rflow-wrap:anywhere;" target=3D"_blank">Gupshup | voice AI agents</a> &mdash;=
+ Vendor product page; selectable speech and language models. Marketing, not p=
+erformance evidence.</div></div></td></tr>
+<tr><td style=3D"padding:3px 28px 9px;font-family:Arial, Helvetica, sans-seri=
+f;"><div style=3D"border:1px solid #E5DEF8;border-radius:8px;background:#FCFA=
+FF;overflow:hidden;"><div style=3D"padding:11px 13px;font-size:13px;line-heig=
+ht:19px;font-weight:bold;color:#5E34F1;font-family:Arial, Helvetica, sans-ser=
+if;">CPaaS &amp; messaging infrastructure <span style=3D"font-size:11px;font-=
+weight:normal;color:#625C70;">(10 references)</span></div><div style=3D"paddi=
+ng:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-s=
+erif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><=
+a id=3D"ref-4" name=3D"ref-4" style=3D"color:#5E34F1;font-weight:bold;text-de=
+coration:none;">[4]</a> <a href=3D"https://investors.twilio.com/news-releases=
+/news-release-details/twilio-announces-third-quarter-2026-results" rel=3D"noo=
+pener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-w=
+rap:anywhere;" target=3D"_blank">Twilio | Q3 2026 results</a> &mdash; Primary=
+: $1.56B revenue, +20% reported, +16% organic; $53.1M incremental A2P fee eff=
+ect.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-fa=
+mily:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B=
+2D;overflow-wrap:anywhere;"><a id=3D"ref-5" name=3D"ref-5" style=3D"color:#5E=
+34F1;font-weight:bold;text-decoration:none;">[5]</a> <a href=3D"https://www.p=
+lacera.se/pressmeddelanden/sinch-sinch-reports-third-quarter-2026-results-con=
+tinued-profitable-growth-with-americas-as-the-engine-20261105" rel=3D"noopene=
+r noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:=
+anywhere;" target=3D"_blank">Sinch | Q3 2026 report</a> &mdash; Primary relea=
+se (5 Nov 2026): SEK 7,085M net sales, +5% organic; gross margin about 34.6%;=
+ adjusted EBITDA margin 13.7%.</div><div style=3D"padding:8px 12px;border-top=
+:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;li=
+ne-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-26" name=
+=3D"ref-26" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[2=
+6]</a> <a href=3D"https://www.cxtoday.com/service-management-connectivity/gar=
+tner-magic-quadrant-cpaas-2026/" rel=3D"noopener noreferrer" style=3D"color:#=
+5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_blank">C=
+X Today | Gartner 2026 CPaaS Magic Quadrant</a> &mdash; Secondary coverage: L=
+eaders include Twilio, Infobip, Sinch, Vonage and Proximus Global (Route Mobi=
+le); Gupshup not listed. Absence is a coverage signal, not a product verdict.=
+</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family=
+:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;o=
+verflow-wrap:anywhere;"><a id=3D"ref-27" name=3D"ref-27" style=3D"color:#5E34=
+F1;font-weight:bold;text-decoration:none;">[27]</a> <a href=3D"https://www.ic=
+tbusiness.biz/business/infobip-shifts-from-growth-to-profits" rel=3D"noopener=
+ noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:a=
+nywhere;" target=3D"_blank">ICT Business | Infobip profitability</a> &mdash; =
+Secondary (4 Sep 2026): 2025 revenue $2.34B; adjusted EBITDA $200.6M; first n=
+et profit; AgentOS.</div><div style=3D"padding:8px 12px;border-top:1px solid =
+#EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:1=
+8px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-28" name=3D"ref-28" s=
+tyle=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[28]</a> <a hre=
+f=3D"https://infobip.com/news/infobip-acquires-socketlabs" rel=3D"noopener no=
+referrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anyw=
+here;" target=3D"_blank">Infobip | SocketLabs acquisition</a> &mdash; Company=
+ release, Jul 2026; price undisclosed.</div><div style=3D"padding:8px 12px;bo=
+rder-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size=
+:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-29=
+" name=3D"ref-29" style=3D"color:#5E34F1;font-weight:bold;text-decoration:non=
+e;">[29]</a> <a href=3D"https://www.infobip.com/news/infobip-processes-8-83-b=
+illion-cyber-weekend-messaging-interactions" rel=3D"noopener noreferrer" styl=
+e=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=
+=3D"_blank">Infobip | Cyber Weekend traffic</a> &mdash; Vendor network data (=
+3 Dec 2026): 8.83B interactions, +18.9%; RCS +571% from an undisclosed base.<=
+/div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:=
+Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D;ov=
+erflow-wrap:anywhere;"><a id=3D"ref-30" name=3D"ref-30" style=3D"color:#5E34F=
+1;font-weight:bold;text-decoration:none;">[30]</a> <a href=3D"https://www.inf=
+obip.com/news/indias-rcs-adoption-surges-108-percent" rel=3D"noopener norefer=
+rer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;=
+" target=3D"_blank">Infobip | India RCS growth</a> &mdash; Vendor network dat=
+a (18 Aug 2026): H1 India RCS traffic +108% on its network; not total market =
+share.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-=
+family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#20=
+1B2D;overflow-wrap:anywhere;"><a id=3D"ref-31" name=3D"ref-31" style=3D"color=
+:#5E34F1;font-weight:bold;text-decoration:none;">[31]</a> <a href=3D"https://=
+www.telecomtv.com/content/apis/jonas-dahlberg-appointed-ceo-of-sinch-56701/" =
+rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;=
+overflow-wrap:anywhere;" target=3D"_blank">TelecomTV | Sinch CEO appointment<=
+/a> &mdash; Search-level source, not opened in full: Jonas Dahlberg named per=
+manent CEO on 16 Nov 2026.</div><div style=3D"padding:8px 12px;border-top:1px=
+ solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-h=
+eight:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-41" name=3D"re=
+f-41" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[41]</a>=
+ <a href=3D"https://tech.eu/2026/09/23/bird-raises-450m-in-debt-headcount-cut=
+-from-1000-to-120/" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-d=
+ecoration:underline;overflow-wrap:anywhere;" target=3D"_blank">Tech.eu | Bird=
+ debt facility</a> &mdash; Secondary (23 Sep 2026): $450M debt for shareholde=
+r liquidity; headcount from over 1,000 to about 120; revenue figures differ b=
+y source.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;fo=
+nt-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:=
+#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-42" name=3D"ref-42" style=3D"co=
+lor:#5E34F1;font-weight:bold;text-decoration:none;">[42]</a> <a href=3D"https=
+://www.sec.gov/Archives/edgar/data/0001514416/000151441626000080/q320268kexh9=
+91.htm" rel=3D"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:un=
+derline;overflow-wrap:anywhere;" target=3D"_blank">Bandwidth | Q3 2026 result=
+s</a> &mdash; Primary filing: revenue $234M, +22%; GAAP gross margin 36%; imp=
+lied pass-through surcharge revenue about $76M (our arithmetic).</div></div><=
+/td></tr>
+<tr><td style=3D"padding:3px 28px 9px;font-family:Arial, Helvetica, sans-seri=
+f;"><div style=3D"border:1px solid #E5DEF8;border-radius:8px;background:#FCFA=
+FF;overflow:hidden;"><div style=3D"padding:11px 13px;font-size:13px;line-heig=
+ht:19px;font-weight:bold;color:#5E34F1;font-family:Arial, Helvetica, sans-ser=
+if;">India, regional players &amp; Gupshup baseline <span style=3D"font-size:=
+11px;font-weight:normal;color:#625C70;">(7 references)</span></div><div style=
+=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetic=
+a, sans-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:any=
+where;"><a id=3D"ref-6" name=3D"ref-6" style=3D"color:#5E34F1;font-weight:bol=
+d;text-decoration:none;">[6]</a> <a href=3D"https://entrackr.com/news/fidelit=
+y-slashes-gupshups-valuation-further-to-300-mn-11448042" rel=3D"noopener nore=
+ferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhe=
+re;" target=3D"_blank">Entrackr | Fidelity mark on Gupshup</a> &mdash; Second=
+ary (2 Apr 2026): implied $280-300M; India entity FY25 revenue INR 1,943 cror=
+e (-5.3%), profit INR 26 crore. Not a transaction price.</div><div style=3D"p=
+adding:8px 12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sa=
+ns-serif;font-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere=
+;"><a id=3D"ref-25" name=3D"ref-25" style=3D"color:#5E34F1;font-weight:bold;t=
+ext-decoration:none;">[25]</a> <a href=3D"https://inc42.com/features/gupshup-=
+ai-rebuild-can-it-stay-ahead-of-the-platforms-it-runs-on/" rel=3D"noopener no=
+referrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anyw=
+here;" target=3D"_blank">Inc42 | Gupshup CEO interview, 23 Sep 2026</a> &mdas=
+h; Management claims: about $350M FY26 global revenue, about 25% AI-related; =
+no consolidated FY26 filing found.</div><div style=3D"padding:8px 12px;border=
+-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12p=
+x;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-32" na=
+me=3D"ref-32" style=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">=
+[32]</a> <a href=3D"https://www.medianews4u.com/?p=3D2512174" rel=3D"noopener=
+ noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:a=
+nywhere;" target=3D"_blank">MediaNews4U | Route Mobile acquires Heltar</a> &m=
+dash; Search-level source, not opened in full: acquisition dated 13 Jul 2026;=
+ price undisclosed.</div><div style=3D"padding:8px 12px;border-top:1px solid =
+#EAE5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:1=
+8px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-33" name=3D"ref-33" s=
+tyle=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[33]</a> <a hre=
+f=3D"https://www.telecomtv.com/content/access-evolution/proximus-group-financ=
+ial-results-third-quarter-2026-56562/" rel=3D"noopener noreferrer" style=3D"c=
+olor:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_bl=
+ank">TelecomTV | Proximus Q3 2026</a> &mdash; Search-level source, not opened=
+ in full: Global revenue EUR 369M, down 2.0%.</div><div style=3D"padding:8px =
+12px;border-top:1px solid #EAE5F4;font-family:Arial, Helvetica, sans-serif;fo=
+nt-size:12px;line-height:18px;color:#201B2D;overflow-wrap:anywhere;"><a id=3D=
+"ref-34" name=3D"ref-34" style=3D"color:#5E34F1;font-weight:bold;text-decorat=
+ion:none;">[34]</a> <a href=3D"https://inc42.com/buzz/jio-introduces-new-rcs-=
+business-messaging-rates-for-iphone-users-in-india/" rel=3D"noopener noreferr=
+er" style=3D"color:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;"=
+ target=3D"_blank">Inc42 | Jio iPhone RCS charges</a> &mdash; Search-level so=
+urce: charges from 1 Sep 2026; exclusivity and Airtel/Vi plans are unconfirme=
+d.</div><div style=3D"padding:8px 12px;border-top:1px solid #EAE5F4;font-fami=
+ly:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px;color:#201B2D=
+;overflow-wrap:anywhere;"><a id=3D"ref-35" name=3D"ref-35" style=3D"color:#5E=
+34F1;font-weight:bold;text-decoration:none;">[35]</a> <a href=3D"https://teck=
+nexus.com/jio-haptik-whatsapp-ai-agents-for-smbs-from-=E2=82=B910000/" rel=3D=
+"noopener noreferrer" style=3D"color:#5E34F1;text-decoration:underline;overfl=
+ow-wrap:anywhere;" target=3D"_blank">TeckNexus | Jio Haptik SMB agents</a> &m=
+dash; Secondary, last updated Sep 2025: agents from INR 10,000 for about 2,00=
+0 conversations.</div><div style=3D"padding:8px 12px;border-top:1px solid #EA=
+E5F4;font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:18px=
+;color:#201B2D;overflow-wrap:anywhere;"><a id=3D"ref-36" name=3D"ref-36" styl=
+e=3D"color:#5E34F1;font-weight:bold;text-decoration:none;">[36]</a> <a href=
+=3D"https://www.angelone.in/news/stocks/tanla-platforms-share-price-in-focus-=
+reports-25-3-revenue-growth-in-q2fy27" rel=3D"noopener noreferrer" style=3D"c=
+olor:#5E34F1;text-decoration:underline;overflow-wrap:anywhere;" target=3D"_bl=
+ank">Angel One | Tanla Q2 FY27</a> &mdash; Search-level source: revenue about=
+ INR 1,352 crore, +25.3%; digital platforms 7.7% of revenue; another source d=
+iffers slightly.</div></div></td></tr>
+<tr><td style=3D"padding:0;"><table border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" width=3D"10=
+0%"><tr><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F=
+1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td=
+ bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D=
+"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" h=
+eight=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" height=3D"6"=
+ style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"b=
+ackground-color:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-c=
+olor:#5E34F1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nb=
+sp;</td><td bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F=
+1;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td=
+ bgcolor=3D"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D=
+"#5E34F1" height=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#5E34F1" h=
+eight=3D"6" style=3D"background-color:#5E34F1;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#6734E8" height=3D"6"=
+ style=3D"background-color:#6734E8;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#7534DA" height=3D"6" style=3D"b=
+ackground-color:#7534DA;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">&nbsp;</td><td bgcolor=3D"#8334CD" height=3D"6" style=3D"background-c=
+olor:#8334CD;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nb=
+sp;</td><td bgcolor=3D"#9135BF" height=3D"6" style=3D"background-color:#9135B=
+F;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td=
+ bgcolor=3D"#9F35B1" height=3D"6" style=3D"background-color:#9F35B1;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D=
+"#AD35A3" height=3D"6" style=3D"background-color:#AD35A3;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#BB3595" h=
+eight=3D"6" style=3D"background-color:#BB3595;height:6px;font-size:1px;line-h=
+eight:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#C7368C" height=3D"6"=
+ style=3D"background-color:#C7368C;height:6px;font-size:1px;line-height:1px;"=
+ width=3D"4.1667%">&nbsp;</td><td bgcolor=3D"#D23684" height=3D"6" style=3D"b=
+ackground-color:#D23684;height:6px;font-size:1px;line-height:1px;" width=3D"4=
+.1667%">&nbsp;</td><td bgcolor=3D"#DE377C" height=3D"6" style=3D"background-c=
+olor:#DE377C;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nb=
+sp;</td><td bgcolor=3D"#E93874" height=3D"6" style=3D"background-color:#E9387=
+4;height:6px;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td=
+ bgcolor=3D"#F4386C" height=3D"6" style=3D"background-color:#F4386C;height:6p=
+x;font-size:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td><td bgcolor=3D=
+"#FF3964" height=3D"6" style=3D"background-color:#FF3964;height:6px;font-size=
+:1px;line-height:1px;" width=3D"4.1667%">&nbsp;</td></tr></table></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table></body></html>
+
+--===============8329028526025139138==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="gupshup-logo.png"
+Content-ID: <gupshup-logo>
+MIME-Version: 1.0
+
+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
+
+--===============8329028526025139138==--
+
+--===============5727470197463845324==--
