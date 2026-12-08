@@ -1,20 +1,20 @@
 GUPSHUP COMPETITOR & FUNDING WATCHLIST EMAILS - V1
 Standalone emails that expand the watchlist section of the executive briefs. Choose ONE.
 
-A  Leadership: "Who can take the customer workflow"
-B  CFO / board: "Price the comparables correctly"
-C  Product / GTM: "What to test against, by layer"
+A  Leadership: "Rivals grew 5-16% organically. Gupshup's India entity shrank 5.3%."
+B  CFO / board: "Gupshup is marked at 0.8x revenue, rivals at 9-75x: what the gap does and doesn't tell you"
+C  Product / GTM: "Four layers under attack: channel, voice, agents, CRM suites"
 
-Each email carries the same 12 competitor entries (Meta; Sierra; Decagon and Parloa; Salesforce; ElevenLabs; Retell and Vapi; Twilio; Infobip; Sinch; Route Mobile, Jio Haptik and Tanla; Yellow.ai, Kore.ai, Cognigy and Ada; Bird, Bandwidth, Vonage and Plivo). Every entry has a signal line, "SO WHAT?", "CONSIDER" and a watch trigger. The SO WHAT and CONSIDER text differs by audience. Each email also has a valuation table that keeps denominators separate, a dated trigger list and a grouped Works Cited.
+Each email carries the same 12 competitor entries (Meta; Sierra; Decagon and Parloa; Salesforce; ElevenLabs; Retell and Vapi; Twilio; Infobip; Sinch; Route Mobile, Jio Haptik and Tanla; Yellow.ai, Kore.ai, Cognigy and Ada; Bird, Bandwidth, Vonage and Plivo). Every entry has a short signal line (150 characters or fewer, about two lines at 640px), "SO WHAT?", "CONSIDER", a watch trigger and a [DETAILS] section with the richer facts and citations. The SO WHAT and CONSIDER text differs by audience. Each email also has a valuation table that keeps denominators separate, a dated trigger list and a grouped Works Cited.
 
 FILES (per version)
-  Gupshup_Watchlist_X.html              Review version. Works Cited groups are collapsible. Logo loads from assets/.
-  Gupshup_Watchlist_X_Hosted_Logo.html  Send version. Works Cited expanded. Upload assets/gupshup-logo.png to an approved HTTPS host and replace the relative logo path before importing.
+  Gupshup_Watchlist_X.html              Review version. [DETAILS] and Works Cited groups are collapsed until clicked. Logo loads from assets/.
+  Gupshup_Watchlist_X_Hosted_Logo.html  Send version. [DETAILS] and Works Cited expanded, because email clients do not reliably support collapsible sections. Upload assets/gupshup-logo.png to an approved HTTPS host and replace the relative logo path before importing.
   Gupshup_Watchlist_X.eml               Draft import. Logo embedded as a CID attachment. No sender or recipient set. X-Unsent header set.
   Gupshup_Watchlist_X.txt               Plain-text alternative with full URLs.
 
 VALIDATION (structural, no live inbox test)
-  A: 42 references, 62 superscript source links.  B: 43 / 64.  C: 42 / 60.
+  A: 47 references, 102 superscript source links.  B: 47 / 104.  C: 47 / 100.
   Every superscript opens its first listed source. Reference numbers are local to each email and assigned in order of first use.
   HTML tags balance; each .eml holds text, HTML and one CID image part. Rendering in Gmail, Outlook and Apple Mail has not been tested.
 
