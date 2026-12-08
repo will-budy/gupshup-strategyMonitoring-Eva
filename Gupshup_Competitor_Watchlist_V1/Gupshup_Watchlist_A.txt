@@ -11,131 +11,131 @@ WATCHLIST: SIGNAL, SO WHAT, WHAT TO CONSIDER
    Business Agent is global at $2 per 1M tokens; service messages beyond 1,000 free per number have been billable since 1 Oct. [7,8]
    SO WHAT? Meta is Gupshup's supplier and a competitor for the same enterprise agent budget; its price sets the ceiling for basic automation.
    CONSIDER: Draw the build/partner line: use Meta's agent where it is enough; keep context, tools, handoff and audit portable.
-   Watch: connector expansion, partner economics, and 1 Jan 2027 USD rate cuts for India and Indonesia. [1]
    DETAILS:
     - At 20-25k tokens, $2 per 1M tokens is about $0.04-0.05 a message (illustrative). Never compare token cost directly with an outcome price. [7]
     - The 2 Dec changelog adds enterprise connectors and partner attribution; it states no commercial terms. [9]
     - India: INR billing migration is due 31 Dec; non-INR accounts stop delivering from 1 Jan 2027, when USD rates for India and Indonesia fall and the INR card leaves India unchanged. [1]
     - List rate INR 0.115 per India service message after the allowance; confirm against Meta's rate card. Gupshup's support page says no free utility category remains. [10,8]
+    - Watch: connector expansion, partner economics, and 1 Jan 2027 USD rate cuts for India and Indonesia. [1]
 
 02. Sierra: sets the AI-agent bar
    $1.75B Series F at $30B on 23 Nov, six months after $950M at above $15B; run-rate revenue above $400M, unaudited. [2,11,12]
    SO WHAT? The best-funded direct rival in chat and voice agents. It prices per outcome, so it frames what buyers expect to pay.
    CONSIDER: Set triggers on India or Southeast Asia hiring, a voice product and partner wins; benchmark workflow reliability before it arrives.
-   Watch: regional hiring, voice launch, partner or vertical wins.
    DETAILS:
     - Run-rate revenue was reported at $100M in Nov 2025 and $150M in Feb 2026, all self-reported. [13]
     - Prices per outcome. Customers named include BNY, JPMorganChase, HSBC and Liberty Global; SoftBank is the exclusive Japan sales partner. [13]
     - Funding is earmarked for European and Asian expansion; India is not mentioned and no dedicated voice product appears in coverage read. [13]
     - Acquired Takeoff in July and Anon (date not given). [13]
+    - Watch: regional hiring, voice launch, partner or vertical wins.
 
 03. Decagon and Parloa: well funded, West-focused
    Decagon: $250M at $4.5B (Jan). Parloa: $350M at $3B (Jan). Both target the US and Europe; neither shows an India presence. [14,15]
    SO WHAT? Two more funded agent vendors raise the enterprise bar, but both aim at the US and Europe; India, Southeast Asia and the Gulf are less contested.
    CONSIDER: Treat them as product-expectation benchmarks; revisit if either opens a Bengaluru or Singapore office.
-   Watch: Decagon's next round (reported, unconfirmed), regional launches.
    DETAILS:
     - Decagon's round was led by Coatue and Index Ventures; its prior valuation was $1.5B (Jun 2025). Customers include Hertz, Avis, Chime and Deutsche Telekom. [14]
     - Decagon claims deflection above 80% on one engine across chat, email and voice. ARR is not disclosed; an aggregator's ~$35M is low confidence. [14,16]
     - A $5B Decagon round reported for Nov appears on one source only and is excluded. [14]
     - Parloa: led by General Catalyst; over $560M raised; 380 staff in New York, Berlin and Munich; customers include Allianz, Booking.com, SAP and Swiss Life. [15]
+    - Watch: Decagon's next round (reported, unconfirmed), regional launches.
 
 04. Salesforce: consolidating agents, engagement and CRM
    Bought Fin for about $3.6B (closed 10 Sep); signed Braze at about $5.66B and Cresta at about $2.7B, both pending. [17,18,3]
    SO WHAT? Independent agent vendors with channels and voice are getting scarce, and CRM-native bundles will pressure neutral platforms.
    CONSIDER: Build CRM-neutral integrations and decide, segment by segment, whether Salesforce is a distribution partner or a competitor.
-   Watch: Braze and Cresta closing; bundled pricing; restrictions on third-party integrations.
    DETAILS:
     - Fin: about $400M ARR, about $100M of it from the Fin agent, roughly 30,000 customers (secondary source). [19]
     - Fin's $0.99 per outcome counts a qualifying resolution or a procedural handoff, which blurs 'resolved'. [20]
     - Braze: $5.66B enterprise value on 20 Oct; the 10-Q shows about $5.7B EV ($6B equity). [18,3]
     - Cresta: about $2.7B cash per the 10-Q; close expected in Salesforce's fiscal Q1 2028; customers include Marriott, Comcast and Alaska Airlines. [3,21]
+    - Watch: Braze and Cresta closing; bundled pricing; restrictions on third-party integrations.
 
 05. ElevenLabs: the voice leader sells direct
    $500M at $11B (Feb); a $300M employee tender at $22B (30 Sep) is a secondary sale. Has a Bengaluru go-to-market team. [22,23]
    SO WHAT? It sets the voice-quality benchmark and has an India sales presence, so it can sell agents directly to Gupshup's voice customers.
    CONSIDER: Test landed cost and language quality against Gupshup voice on matched calls; decide partner or compete.
-   Watch: price cuts, Indic and Arabic language launches, enterprise agent products.
    DETAILS:
     - ARR was above $330M at end-2025. Later company posts cite higher figures ($350M, and over $500M in 2026); they conflict and are not used here. [22,23]
     - Enterprise is 55% of revenue, per the company. [23]
     - Other go-to-market teams sit in Singapore, Tokyo, Seoul and Sydney; ElevenAgents customers include Deutsche Telekom, Revolut and Square. [22]
+    - Watch: price cuts, Indic and Arabic language launches, enterprise agent products.
 
 06. Retell and Vapi: per-minute voice builders
    Retell reports a $100M run rate (12 Nov); Vapi raised $50M at about $500M (May). Both charge per minute. [24,25]
    SO WHAT? Developer-led voice builders set the per-minute price floor and win fast pilots.
    CONSIDER: Position Knowlarity as distribution for agents; avoid a per-minute price war.
-   Watch: per-minute price cuts, local-language quality, telephony distribution deals.
    DETAILS:
     - Retell has 4,000+ customers. Its funding total is unresolved: about $4.6M on its page, $46M on a linked article. [24]
     - Retell's $0.11 per minute is an illustration in its post, not a list price. [24]
     - Vapi: total funding $72M; Peak XV led; Amazon Ring routes all inbound calls through it; over 1B calls handled. [25]
     - Gupshup's voice platform offers selectable speech and language models; Knowlarity's ~500M monthly calls are telephony, not AI calls. [26,27]
+    - Watch: per-minute price cuts, local-language quality, telephony distribution deals.
 
 07. Twilio: the benchmark for communications economics
    Q3 revenue $1.56B, up 20% reported and 16% organic; $53.1M of the increase is A2P carrier-fee pass-through. [4]
    SO WHAT? The closest developer-first rival on WhatsApp, RCS and conversational AI, growing in the mid-teens organically.
    CONSIDER: Compare Gupshup's growth on net revenue, not gross billings.
-   Watch: software attach, gross margin, regional RCS and voice bundles.
    DETAILS:
     - GAAP gross margin 49%, flat; non-GAAP 49%, down from 50%. [4]
     - FY26 organic growth guidance is 15%, with Q4 at 11-12%. [4]
     - No named acquisitions or layoffs in the release; Gartner names Twilio a Leader. [4,28]
+    - Watch: software attach, gross margin, regional RCS and voice bundles.
 
 08. Infobip: profitable scale in Gupshup's markets
    2025 revenue $2.34B with its first net profit; outcome-priced AgentOS; RCS traffic up 571% over Cyber Weekend from an undisclosed base. [29,30]
    SO WHAT? The most direct overlap in emerging markets and a Gartner Leader, with outcome-priced agents arriving.
    CONSIDER: Track outcome-priced bundles in India and Southeast Asia.
-   Watch: outcome-priced bundles, regional RCS volume, further acquisitions.
    DETAILS:
     - Adjusted EBITDA $200.6M (+42%), about 8.6% of revenue by our arithmetic; Americas +17%, EMEA +15%. [29]
     - Holiday weekend: 8.83B interactions (+18.9%). H1 India RCS traffic rose 108% on its network, which is not total market share. [30,31]
     - Bought SocketLabs (email) in July, price undisclosed; IPO is a long-term option only. [32,29]
+    - Watch: outcome-priced bundles, regional RCS volume, further acquisitions.
 
 09. Sinch: messaging margins under pressure
    Q3 net sales SEK 7,085M, up 5% organic; gross margin about 34.6%; adjusted EBITDA margin 13.7%. [5]
    SO WHAT? A Gartner Leader growing 5% organically shows how hard pure messaging growth is. Gupshup faces the same pressure.
    CONSIDER: Do not compete on message volume; compete on workflow value.
-   Watch: North America RCS traffic, margin trend, Pathwire confirmation.
    DETAILS:
     - The Americas drove growth; North America Tier-1 RCS coverage is complete. [5]
     - CEO change: Jonas Dahlberg acting from 8 Jun, confirmed 16 Nov. 2027 targets are 7-9% organic growth and a 12-14% adjusted EBITDA margin. [33,5]
     - A Pathwire acquisition appears in one draft watchlist with no date or source; do not cite it externally.
+    - Watch: North America RCS traffic, margin trend, Pathwire confirmation.
 
 10. Route Mobile, Jio Haptik, Tanla: the India squeeze
    Route Mobile bought Heltar (13 Jul); Jio charges for iPhone RCS (1 Sep). Gupshup's India entity revenue fell 5.3% in FY25. [34,35,6]
    SO WHAT? Gupshup's home market is squeezed from below by Jio's small-business bundle and from the carrier side by roll-ups, and Gartner placement favors rivals.
    CONSIDER: Sell enterprise multilingual voice, consent tooling and RCS; leave small-business bots to Meta and Jio.
-   Watch: Airtel and Vi RCS pricing, further India roll-ups, Gartner coverage.
    DETAILS:
     - Route Mobile is a new Gartner Leader. Proximus Global Q3 revenue was EUR 369M, down 2.0%. [28,36]
     - Jio's reported iPhone RCS rates: INR 0.27-0.30 marketing, 0.25 transactional, 0.11-0.16 OTP; exclusivity and Airtel/Vi plans are unconfirmed. [35]
     - Jio Haptik: agents from INR 10,000 for about 2,000 conversations; Interakta has 50,000+ businesses. [37]
     - Tanla: Q2 FY27 revenue about INR 1,352 crore (+25.3%); digital platforms only 7.7%. Gartner places Tanla as a Visionary and does not list Gupshup. [38,28]
     - Gupshup India entity FY25: revenue INR 1,943 crore (-5.3%), profit INR 26 crore (-51.9%). [6]
+    - Watch: Airtel and Vi RCS pricing, further India roll-ups, Gartner coverage.
 
 11. Yellow.ai, Kore.ai, Cognigy, Ada: platforms folding into suites
    Yellow.ai agreed a $550M SPAC (3 Aug); NiCE bought Cognigy for $955M; Ada is merging with Dialpad (4 Nov). [39,40,41]
    SO WHAT? Standalone conversational platforms are being absorbed into suites or listed, so buyers will have fewer independent options.
    CONSIDER: Track the SPAC close and Yellow.ai's planned BPO acquisitions in India.
-   Watch: Yellow.ai SPAC close, Dialpad-Ada integration, new suite deals.
    DETAILS:
     - Yellow.ai: about $300M pre-money on $34.8M revenue (year to Jan 2026), forecast $37.3M; 650+ enterprise clients; plans per-resolution pricing and BPO acquisitions in the US, UK and India. [39]
     - Yellow.ai cut over 100 staff (about 30%) in Dec 2025. [42]
     - Cognigy launched speech-to-speech on 12 Nov; NiCE-wide AI ARR was $392M in Q3. [40]
     - Ada: revenue growth above 100% and voice ARR up 12x (company, Mar 2026); Singapore office; Malaysia Airlines and Cebu Pacific as customers. [41]
     - Kore.ai: AllianceBernstein investment on 27 Jan, amount undisclosed; reports Middle East and Southeast Asia growth. [43]
+    - Watch: Yellow.ai SPAC close, Dialpad-Ada integration, new suite deals.
 
 12. Bird, Bandwidth, Vonage, Plivo: price floor and possible exits
    Bird cut headcount from over 1,000 to about 120 and raised $450M of debt; Bandwidth Q3 revenue $234M, up 22%. [44,45]
    SO WHAT? Bird shows how a lean, AI-run operation can undercut incumbents. This group sets the SMS price floor and may supply exits.
    CONSIDER: Do not chase SMS price; watch Bird for a sale or asset sale.
-   Watch: Bird sale or exit, SMS price moves, Ericsson's Vonage decisions.
    DETAILS:
     - Bird: 2025 net revenue about $244-250M (sources differ); the $450M facility (JPMorgan, Capital One, Citi) funds shareholder liquidity; it now pitches an 'AI agentic harness'. [44]
     - Bandwidth: GAAP gross margin 36%, non-GAAP 61%; cloud communications $158M vs $142M; implied pass-through surcharge about $76M vs about $50M; FY26 guide $905-910M. [45]
     - Vonage (Ericsson) is back among Gartner's Leaders while Ericsson's Enterprise segment sales fell 10% in Q3. [28,46]
     - Plivo's reported $0.0077 per US SMS segment (May 2026) and its M&A-target label come from a draft watchlist with no source; unverified.
+    - Watch: Bird sale or exit, SMS price moves, Ericsson's Vonage decisions.
 
 VALUATION MARKS: KEEP DENOMINATORS SEPARATE
 - Sierra [11]: $30B Series F, Nov 2026 / >$400M run-rate revenue = < 75x
